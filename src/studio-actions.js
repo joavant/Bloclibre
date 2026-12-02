@@ -365,7 +365,7 @@ function initStudio() {
   $(".template-promo").innerHTML =
     `<span class="promo-icon">${icon("sparkles")}</span><span><strong>Pas besoin de partir de zéro.</strong><small>6 modèles pour lancer votre site</small></span><span>${icon("arrowRight")}</span>`;
   $(".open-source-note").innerHTML =
-    `${icon("unlock")}Studio 2.2.0 · Open source · À vous.`;
+    `${icon("unlock")}Studio 2.1.1 · Open source · À vous.`;
   $(".workspace-location").innerHTML =
     `<button class="icon-button mobile-add" id="open-left-panel" aria-label="Ouvrir les outils">${icon("panelLeft")}</button><span class="page-tag">PAGE</span><button id="studio-current-page" class="studio-current-page" title="Gérer les pages"></button>`;
   $("#open-left-panel").onclick = () => openPanel("left");
