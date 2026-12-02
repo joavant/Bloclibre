@@ -1,4 +1,4 @@
-/* Idées & soutien · bloclibre · Licence MIT. Polices système et SVG intégrés. */
+/* Idées & retours · bloclibre · Licence MIT. Polices système et SVG intégrés. */
 :root {
   --ink: #263b2e;
   --green: #2d684f;
@@ -276,7 +276,7 @@ main {
   background-size: 13px 13px;
   transform: rotate(-12deg);
 }
-.coffee-card {
+.idea-card {
   width: 168px;
   height: 192px;
   background: #dae7c4;
@@ -290,19 +290,19 @@ main {
   padding: 27px;
   color: #587e3a;
 }
-.coffee-card > svg {
+.idea-card > svg {
   height: 49px;
   width: 49px;
   margin: 2px 0 18px;
 }
-.coffee-card > span {
+.idea-card > span {
   font-size: 15px;
   font-weight: 600;
   line-height: 1.3;
   letter-spacing: -0.5px;
   display: block;
 }
-.coffee-card > i {
+.idea-card > i {
   font-style: normal;
   position: absolute;
   right: 16px;
@@ -703,93 +703,8 @@ main {
   padding-top: 16px;
   border-top: 1px solid var(--line);
 }
-.support-section {
-  border: 1px solid #e7e3d3;
-  border-radius: 14px;
-  background: #f5f2e6;
-  display: flex;
-  align-items: center;
-  gap: 45px;
-  padding: 43px 47px;
-  position: relative;
-  overflow: hidden;
-}
-.support-symbol {
-  height: 132px;
-  width: 132px;
-  flex-shrink: 0;
-  border: 1px solid #dfddc5;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  background: #edeccb;
-}
-.support-symbol > svg {
-  height: 63px;
-  width: 63px;
-  color: #8b8b58;
-  transform: rotate(-8deg);
-}
-.support-symbol > span {
-  position: absolute;
-  font-size: 34px;
-  right: -7px;
-  bottom: -6px;
-  color: #b8ac70;
-}
-.support-copy .eyebrow {
-  font-size: 7px;
-  color: #a29c7d;
-  margin-bottom: 13px;
-}
-.support-copy h2 {
-  font-size: 34px;
-  letter-spacing: -1.4px;
-  line-height: 1.1;
-  font-weight: 550;
-  color: #6b6b47;
-  margin: 0 0 15px;
-}
-.support-copy > p:not(.eyebrow) {
-  font-size: 12px;
-  line-height: 1.95;
-  color: #746f50;
-  margin: 0 0 21px;
-  max-width: 620px;
-}
-.support-copy .c-button.primary {
-  background: #787d4e;
-  border-color: #787d4e;
-}
-.payment-note {
-  display: block;
-  font-size: 9px;
-  color: #7a7250;
-  line-height: 1.8;
-  max-width: 540px;
-  margin-top: 13px;
-}
-.donation-unavailable {
-  display: grid;
-  grid-template-columns: 20px 1fr;
-  align-items: center;
-  gap: 5px 9px;
-  font-size: 11px;
-  line-height: 1.8;
-  color: #756d45;
-}
-.donation-unavailable > svg {
-  height: 16px;
-  width: 16px;
-}
-.donation-unavailable > span {
-  grid-column: 2;
-  font-size: 10px;
-  color: #807655;
-}
 .community-closing {
+  border-top: 1px solid var(--line);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -934,24 +849,6 @@ main {
   .form-actions {
     gap: 12px;
   }
-  .support-section {
-    padding: 36px;
-    gap: 35px;
-  }
-  .support-copy h2 {
-    font-size: 30px;
-  }
-  .support-copy > p:not(.eyebrow) {
-    font-size: 11px;
-  }
-  .support-symbol {
-    width: 108px;
-    height: 108px;
-  }
-  .support-symbol > svg {
-    width: 51px;
-    height: 51px;
-  }
   .page-footer {
     padding: 22px 28px;
     flex-wrap: wrap;
@@ -1041,7 +938,7 @@ main {
     transform-origin: center center;
     margin: -8px auto -13px;
   }
-  .coffee-card {
+  .idea-card {
     left: 124px;
     top: 75px;
   }
@@ -1192,49 +1089,6 @@ main {
   }
   .how-card li > span {
     font-size: 10px;
-  }
-  .support-section {
-    padding: 28px 23px;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 27px;
-    border-radius: 11px;
-  }
-  .support-symbol {
-    height: 77px;
-    width: 77px;
-  }
-  .support-symbol > svg {
-    height: 39px;
-    width: 39px;
-  }
-  .support-symbol > span {
-    font-size: 26px;
-    right: -6px;
-  }
-  .support-copy .eyebrow {
-    font-size: 6px;
-    line-height: 1.8;
-    letter-spacing: 0.9px;
-  }
-  .support-copy h2 {
-    font-size: 29px;
-    letter-spacing: -1px;
-  }
-  .support-copy > p:not(.eyebrow) {
-    font-size: 11px;
-    margin-bottom: 20px;
-  }
-  .donation-unavailable {
-    font-size: 10px;
-    grid-template-columns: 16px 1fr;
-    gap: 6px;
-  }
-  .donation-unavailable > span {
-    font-size: 9px;
-  }
-  .payment-note {
-    font-size: 8px;
   }
   .community-closing {
     padding: 41px 0;

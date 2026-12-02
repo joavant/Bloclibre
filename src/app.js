@@ -73,6 +73,7 @@
     grip: '<path d="M9 5h.01M15 5h.01M9 12h.01M15 12h.01M9 19h.01M15 19h.01" stroke-width="3"/>',
     folder: '<path d="M3 7V4h6l3 3h9v13H3V7Z"/>',
     external: '<path d="M14 3h7v7m0-7L10 14M10 3H3v18h18v-7"/>',
+    idea: '<path d="M9 18h6m-5 3h4M8.5 15a6 6 0 1 1 7 0c-1 .8-1 1.5-1 3h-5c0-1.5 0-2.2-1-3Z"/>',
     heart:
       '<path d="M20.5 4.5a5 5 0 0 0-7 0L12 6l-1.5-1.5a5 5 0 0 0-7 7L12 21l8.5-9.5a5 5 0 0 0 0-7Z"/>',
     info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v6m0-10h.01"/>',

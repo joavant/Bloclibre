@@ -1,4 +1,4 @@
-/* Signatures des sites et page Idées & soutien. Licence MIT. */
+/* Signatures des sites et page Idées & retours. Licence MIT. */
 const COMMUNITY_TEMPLATE = "__BLOCLIBRE_COMMUNITY_TEMPLATE__";
 const CREATOR_PREFERENCE_KEY = `bloclibre.creator.v1:${PROJECT_SCOPE}`;
 const compiledCreatorPreferences = BloclibreCommunity.preferences(
@@ -10,7 +10,13 @@ try {
   const saved = JSON.parse(
     localStorage.getItem(CREATOR_PREFERENCE_KEY) || "null",
   );
-  if (saved?.base === creatorConfigFingerprint)
+  // Les champs inconnus d’une ancienne configuration ne réapparaissent pas.
+  // Un changement réel des destinations publiées invalide toujours l’aperçu.
+  const savedBase =
+    typeof saved?.base === "string"
+      ? JSON.stringify(BloclibreCommunity.preferences(JSON.parse(saved.base)))
+      : "";
+  if (savedBase === creatorConfigFingerprint)
     creatorPreferences = BloclibreCommunity.preferences(saved.values);
 } catch (error) {
   /* La configuration publique et la détection restent utilisables. */
@@ -21,7 +27,7 @@ function creatorContext() {
 function updateStudioCreatorCredit() {
   const credit = $(".open-source-note");
   if (!credit) return;
-  const markup = `${icon("unlock")}<span>Studio 2.1.1 · MIT<br>Créé par ${BloclibreCommunity.creatorLink(creatorContext())}</span>`;
+  const markup = `${icon("unlock")}<span>Studio 2.2.0 · MIT<br>Créé par ${BloclibreCommunity.creatorLink(creatorContext())}</span>`;
   if (credit.innerHTML !== markup) credit.innerHTML = markup;
 }
 function publicCreatorScript(config = creatorPreferences) {
@@ -66,7 +72,7 @@ renderThemeInspector = function (el) {
   const wrapper = document.createElement("div");
   wrapper.innerHTML = section(
     "Nom & signature",
-    `<p class="inspector-help" style="margin-top:0">Le nom réel du projet est repris automatiquement sur toutes les pages. Ces deux mentions sont facultatives.</p><label class="checkbox-field"><input type="checkbox" data-setting="showSiteName"${doc.settings.showSiteName !== false ? " checked" : ""}>Afficher le nom de ce site</label><label class="checkbox-field"><input type="checkbox" data-setting="showAttribution"${doc.settings.showAttribution !== false ? " checked" : ""}>Afficher « Créé avec bloclibre »</label><div class="signature-inspector-preview"><strong${doc.settings.showSiteName === false ? " hidden" : ""}>${esc(doc.title || "Sans titre")}</strong><span data-signature-preview-credit${doc.settings.showAttribution === false ? " hidden" : ""}>Créé avec bloclibre</span><small data-signature-preview-empty${doc.settings.showSiteName === false && doc.settings.showAttribution === false ? "" : " hidden"}>Aucune mention affichée</small></div><p class="inspector-help">Décochez les deux options pour supprimer entièrement cette ligne. La signature n’est pas un filigrane imposé.</p><button class="button button-ghost button-small button-full" data-open-community>${icon("heart")}Idées & soutien du créateur</button>`,
+    `<p class="inspector-help" style="margin-top:0">Le nom réel du projet est repris automatiquement sur toutes les pages. Ces deux mentions sont facultatives.</p><label class="checkbox-field"><input type="checkbox" data-setting="showSiteName"${doc.settings.showSiteName !== false ? " checked" : ""}>Afficher le nom de ce site</label><label class="checkbox-field"><input type="checkbox" data-setting="showAttribution"${doc.settings.showAttribution !== false ? " checked" : ""}>Afficher « Créé avec bloclibre »</label><div class="signature-inspector-preview"><strong${doc.settings.showSiteName === false ? " hidden" : ""}>${esc(doc.title || "Sans titre")}</strong><span data-signature-preview-credit${doc.settings.showAttribution === false ? " hidden" : ""}>Créé avec bloclibre</span><small data-signature-preview-empty${doc.settings.showSiteName === false && doc.settings.showAttribution === false ? "" : " hidden"}>Aucune mention affichée</small></div><p class="inspector-help">Décochez les deux options pour supprimer entièrement cette ligne. La signature n’est pas un filigrane imposé.</p><button class="button button-ghost button-small button-full" data-open-community>${icon("idea")}Idées & retours</button>`,
   );
   const first = $(".inspector-section", el);
   if (first) first.after(...wrapper.childNodes);
@@ -113,9 +119,9 @@ function renderCommunityModal() {
   const context = creatorContext();
   $("#modal-root").innerHTML = modalShell(
     "Vos idées font grandir bloclibre.",
-    "Les suggestions d’abord. Le café, seulement si vous en avez envie.",
-    "heart",
-    `<div class="community-modal-body"><iframe id="community-frame" title="Idées et soutien de bloclibre" sandbox="allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer"></iframe></div>`,
+    "Une fonctionnalité, une amélioration, un bug : construisons la suite ensemble.",
+    "idea",
+    `<div class="community-modal-body"><iframe id="community-frame" title="Idées et retours de bloclibre" sandbox="allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer"></iframe></div>`,
     `<span class="modal-footer-note">${icon("shield")}${context.githubRepository ? "Vous relisez puis publiez votre proposition sur GitHub." : "Dépôt à configurer, ou détection automatique après hébergement sur github.io."}</span><button class="button button-light button-small" data-open-creator-settings>${icon("sliders")}Configurer mon installation</button>`,
     "studio-community-modal",
   );
@@ -134,7 +140,7 @@ function renderCreatorSettingsModal() {
     "L’espace du créateur.",
     "Configurez les vraies destinations publiques de votre installation, sans clé API.",
     "sliders",
-    `<div class="modal-body"><div class="creator-config-notice">${icon("info")}Ces réglages concernent <strong>le constructeur bloclibre</strong>, pas le site personnel en cours. Ils sont publics : aucun mot de passe, token ou projet privé ici.</div><form id="creator-settings-form">${creatorField("creatorName", "Votre nom ou signature", "Joavant", "Il apparaît dans les crédits du studio et sur la page de soutien.")}${creatorField("portfolioUrl", "Lien vers votre portfolio", "https://joavant.github.io/portfolio/", "Facultatif. Rend votre nom cliquable dans les crédits. Ce n’est ni l’URL du constructeur, ni le dépôt pour les idées, ni un lien de don.")}${creatorField("publicUrl", "URL publique du constructeur", "https://pseudo.github.io/constructeur/", "Pas l’URL du site créé. Laissez vide pour détecter l’adresse HTTPS courante ; les fichiers locaux ne deviennent jamais un faux lien public.")}${creatorField("githubRepository", "Dépôt GitHub pour les idées", "https://github.com/pseudo/bloclibre", "Laissez vide sur github.io pour détecter le dépôt correspondant. Activez Issues dans les réglages de ce dépôt. Les visiteurs doivent valider leur proposition sur GitHub.")}${creatorField("donationUrl", "Lien pour offrir un café", "https://buymeacoffee.com/votre-profil", "Facultatif. Tant qu’il est vide, aucun paiement n’est proposé. Utilisez votre vrai lien HTTPS de soutien ; la plateforme traite les dons, pas bloclibre.")}<div class="creator-detection"><strong>Destinations actuellement résolues</strong><dl><dt>Portfolio du créateur</dt><dd>${context.portfolioUrl ? esc(context.portfolioUrl) : "Aucun lien — nom affiché sans lien."}</dd><dt>Page communauté</dt><dd>${context.communityUrl ? esc(context.communityUrl) : "Non définie hors hébergement HTTPS / configuration manuelle."}</dd><dt>Demandes GitHub</dt><dd>${context.githubRepository ? esc(context.githubRepository) : "Non défini — aucun message n’est transmis."}</dd><dt>Dons</dt><dd>${context.donationUrl ? esc(context.donationUrl) : "Non activés."}</dd></dl></div><p id="creator-config-status" class="inspector-help" role="status">Appliquer ne modifie que l’aperçu et ce navigateur. Pour tous vos visiteurs, téléchargez le fichier public et remplacez bloclibre.config.js à la racine de votre dépôt. Pas de compilation nécessaire.</p></form><div class="creator-publish-help"><strong>Pour publier ces réglages</strong><ol><li>Appliquez les valeurs et vérifiez l’aperçu.</li><li>Téléchargez <code>bloclibre.config.js</code>, ou le petit pack public.</li><li>Remplacez le fichier sur votre hébergement, puis rechargez la page publique.</li></ol><p>Le pack contient uniquement la configuration publique, la page communauté et un mode d’emploi. Aucun projet JSON, média personnel ou historique n’est inclus.</p><button type="button" class="button button-light button-small" data-download-community-pack>${icon("download")}Télécharger le pack communauté .zip</button></div></div>`,
+    `<div class="modal-body"><div class="creator-config-notice">${icon("info")}Ces réglages concernent <strong>le constructeur bloclibre</strong>, pas le site personnel en cours. Ils sont publics : aucun mot de passe, token ou projet privé ici.</div><form id="creator-settings-form">${creatorField("creatorName", "Votre nom ou signature", "Joavant", "Il apparaît dans les crédits du studio et sur la page des idées.")}${creatorField("portfolioUrl", "Lien vers votre portfolio", "https://joavant.github.io/portfolio/", "Facultatif. Rend votre nom cliquable dans les crédits. Ce n’est ni l’URL du constructeur, ni le dépôt pour les idées.")}${creatorField("publicUrl", "URL publique du constructeur", "https://pseudo.github.io/constructeur/", "Pas l’URL du site créé. Laissez vide pour détecter l’adresse HTTPS courante ; les fichiers locaux ne deviennent jamais un faux lien public.")}${creatorField("githubRepository", "Dépôt GitHub pour les idées", "https://github.com/pseudo/bloclibre", "Laissez vide sur github.io pour détecter le dépôt correspondant. Activez Issues dans les réglages de ce dépôt. Les visiteurs doivent valider leur proposition sur GitHub.")}<div class="creator-detection"><strong>Destinations actuellement résolues</strong><dl><dt>Portfolio du créateur</dt><dd>${context.portfolioUrl ? esc(context.portfolioUrl) : "Aucun lien — nom affiché sans lien."}</dd><dt>Page communauté</dt><dd>${context.communityUrl ? esc(context.communityUrl) : "Non définie hors hébergement HTTPS / configuration manuelle."}</dd><dt>Demandes GitHub</dt><dd>${context.githubRepository ? esc(context.githubRepository) : "Non défini — aucun message n’est transmis."}</dd></dl></div><p id="creator-config-status" class="inspector-help" role="status">Appliquer ne modifie que l’aperçu et ce navigateur. Pour tous vos visiteurs, téléchargez le fichier public et remplacez bloclibre.config.js à la racine de votre dépôt. Pas de compilation nécessaire.</p></form><div class="creator-publish-help"><strong>Pour publier ces réglages</strong><ol><li>Appliquez les valeurs et vérifiez l’aperçu.</li><li>Téléchargez <code>bloclibre.config.js</code>, ou le petit pack public.</li><li>Remplacez le fichier sur votre hébergement, puis rechargez la page publique.</li></ol><p>Le pack contient uniquement la configuration publique, la page communauté et un mode d’emploi. Aucun projet JSON, média personnel ou historique n’est inclus.</p><button type="button" class="button button-light button-small" data-download-community-pack>${icon("download")}Télécharger le pack communauté .zip</button></div></div>`,
     `<button class="button button-light button-small" data-reset-creator>Réinitialiser l’aperçu</button><button class="button button-light button-small" data-download-creator-config>${icon("download")}Configuration .js</button><button class="button button-primary button-small" data-save-creator>${icon("check")}Appliquer</button>`,
     "studio-creator-modal",
   );
@@ -202,7 +208,7 @@ function downloadCreatorConfig() {
 }
 function downloadCommunityPack() {
   if (!captureCreatorSettings()) return;
-  const guide = `# Idées & soutien de bloclibre\n\nRemplacez bloclibre.config.js et communaute.html à la racine de votre installation du constructeur. Gardez votre index.html Studio 2.1 ou ultérieur. Aucun projet privé n’est inclus.\n\nActivez GitHub Issues dans le dépôt indiqué. Sans URL explicite, la détection fonctionne sur les adresses pseudo.github.io/depot/ (pas automatiquement sur un domaine personnalisé). Le visiteur ouvre un brouillon prérempli et doit le publier lui-même sur GitHub.\n\nUn lien de don vide laisse le soutien financier désactivé. Configurez votre vrai lien HTTPS de don lorsque votre compte est prêt. Aucun paiement n’est traité par le constructeur.\n\nLes paramètres sont publics, sans clé API ni token.\n`;
+  const guide = `# Idées & retours de bloclibre\n\nRemplacez bloclibre.config.js et communaute.html à la racine de votre installation du constructeur. Utilisez le constructeur Studio 2.2 ou ultérieur. Pour une installation antérieure, remplacez également index.html par celui de cette version. Aucun projet privé n’est inclus.\n\nActivez GitHub Issues dans le dépôt indiqué. Sans URL explicite, la détection fonctionne sur les adresses pseudo.github.io/depot/ (pas automatiquement sur un domaine personnalisé). Le visiteur ouvre un brouillon prérempli et doit le publier lui-même sur GitHub.\n\nCet espace est consacré aux fonctionnalités, améliorations, bugs et retours d’accessibilité. Le suivi reste sur les vraies issues GitHub, sans envoi automatique.\n\nLes paramètres sont publics, sans clé API ni token.\n`;
   download(
     zipArchive([
       ["bloclibre.config.js", publicCreatorScript()],
@@ -227,7 +233,7 @@ toggleMenu = function () {
   if (!menu.hidden && !$("[data-open-community]", menu))
     menu.insertAdjacentHTML(
       "beforeend",
-      `<hr><button data-open-community>${icon("heart")}Idées & soutien</button><button data-open-creator-settings>${icon("sliders")}Configurer mon installation</button>`,
+      `<hr><button data-open-community>${icon("idea")}Idées & retours</button><button data-open-creator-settings>${icon("sliders")}Configurer mon installation</button>`,
     );
 };
 const communityInitStudio = initStudio;
@@ -237,7 +243,7 @@ initStudio = function () {
   const guide = $(".studio-rail [data-open-guide]");
   guide?.insertAdjacentHTML(
     "beforebegin",
-    `<button data-open-community class="rail-community" title="Idées & soutien" aria-label="Proposer une idée et soutenir le créateur de bloclibre">${icon("heart")}<span>Idées & soutien</span></button>`,
+    `<button data-open-community class="rail-community" title="Idées & retours" aria-label="Proposer une idée pour améliorer bloclibre">${icon("idea")}<span>Idées & retours</span></button>`,
   );
   document.addEventListener("click", (event) => {
     if (event.target.closest("[data-open-community]")) openModal("community");
@@ -294,9 +300,9 @@ buildCommands = function () {
   const extras = [
     {
       id: "community",
-      ico: "heart",
-      label: "Proposer une idée ou soutenir bloclibre",
-      desc: "GitHub Issues et café facultatif",
+      ico: "idea",
+      label: "Proposer une idée pour bloclibre",
+      desc: "Fonctionnalités, améliorations et bugs sur GitHub",
       group: "Communauté",
       run: () => openModal("community"),
     },
@@ -304,7 +310,7 @@ buildCommands = function () {
       id: "creator-settings",
       ico: "sliders",
       label: "Configurer les liens du créateur",
-      desc: "Dépôt GitHub, page publique et dons",
+      desc: "Dépôt GitHub, page publique et portfolio",
       group: "Communauté",
       run: () => openModal("creator-settings"),
     },
