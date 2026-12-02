@@ -1,0 +1,1484 @@
+<!doctype html>
+<!--
+MIT License
+
+Copyright (c) 2026 Joavant (https://joavant.github.io/portfolio/)
+Copyright (c) 2026 bloclibre contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+-->
+
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Proposez vos idées pour améliorer bloclibre : fonctionnalités, améliorations, bugs et accessibilité. Retrouvez les échanges sur GitHub."
+    />
+    <meta name="theme-color" content="#2d684f" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>Idées & retours — bloclibre</title>
+    <style>
+      /* Idées & retours · bloclibre · Licence MIT. Polices système et SVG intégrés. */
+:root {
+  --ink: #263b2e;
+  --green: #2d684f;
+  --muted: #70836a;
+  --line: #dfe7d7;
+  --cream: #fafbf5;
+  --soft: #eff4e7;
+  --serif: Georgia, "Times New Roman", serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--cream);
+  font-synthesis: none;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 30px;
+}
+body {
+  margin: 0;
+}
+a {
+  color: inherit;
+}
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+button,
+a,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+a,
+button {
+  touch-action: manipulation;
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid #8daf69;
+  outline-offset: 4px;
+}
+button {
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+svg {
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+}
+main {
+  max-width: 1110px;
+  margin: auto;
+  padding: 0 30px;
+}
+.page-header {
+  max-width: 1290px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 29px 38px;
+  border-bottom: 1px solid var(--line);
+  gap: 28px;
+}
+.community-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+}
+.community-brand > strong {
+  font-size: 24px;
+  letter-spacing: -1.3px;
+  font-weight: 700;
+}
+.community-brand > strong > span {
+  color: #84a65f;
+}
+.community-brand > small {
+  font-size: 7px;
+  letter-spacing: 1.3px;
+  color: #7b916a;
+  margin: 3px 0 0 7px;
+  border-left: 1px solid var(--line);
+  padding-left: 14px;
+}
+.brand-mark {
+  height: 31px;
+  width: 31px;
+  background: var(--green);
+  border-radius: 9px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px;
+  padding: 8px;
+  transform: rotate(-4deg);
+}
+.brand-mark i {
+  background: #d8e8bd;
+  border-radius: 1px;
+}
+.brand-mark i:nth-child(2) {
+  opacity: 0.7;
+}
+.brand-mark i:nth-child(3) {
+  opacity: 0.8;
+}
+.page-header nav {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  font-size: 11px;
+  color: #6e8264;
+}
+.page-header nav a {
+  text-decoration: none;
+}
+.page-header nav a:hover {
+  color: var(--green);
+}
+.page-header nav .header-studio {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  border: 1px solid #cedbc1;
+  border-radius: 6px;
+  padding: 11px 13px;
+  color: var(--green);
+  font-size: 10px;
+}
+.header-studio svg {
+  width: 14px;
+  height: 14px;
+}
+.community-hero {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  align-items: center;
+  gap: 40px;
+  padding: 83px 0 75px;
+}
+.eyebrow {
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 1.45px;
+  color: #637d52;
+  line-height: 1.8;
+  margin: 0 0 20px;
+}
+.eyebrow > span {
+  width: 5px;
+  height: 5px;
+  background: #8dad66;
+  display: inline-block;
+  border-radius: 50%;
+  margin-right: 7px;
+  vertical-align: middle;
+}
+.community-hero h1 {
+  font-size: clamp(48px, 5.6vw, 78px);
+  line-height: 0.99;
+  letter-spacing: -4.7px;
+  font-weight: 650;
+  margin: 0 0 25px;
+}
+.community-hero h1 em {
+  font-family: var(--serif);
+  font-weight: 400;
+  color: #738d58;
+  letter-spacing: -5px;
+}
+.hero-description {
+  font-size: 14px;
+  line-height: 1.95;
+  color: #617356;
+  max-width: 500px;
+  margin: 0 0 26px;
+}
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.c-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 43px;
+  padding: 12px 17px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 550;
+  line-height: 1.4;
+  text-decoration: none;
+  border: 1px solid transparent;
+  transition:
+    background 0.15s,
+    transform 0.15s;
+}
+.c-button.primary {
+  background: var(--green);
+  color: #f0f6df;
+  border-color: var(--green);
+}
+.c-button.primary:hover:not(:disabled) {
+  background: #24573f;
+  transform: translateY(-1px);
+}
+.c-button svg {
+  height: 15px;
+  width: 15px;
+}
+.c-button svg:last-child {
+  margin-left: 5px;
+  width: 14px;
+}
+.c-button.outline {
+  border-color: #c9d8ba;
+  background: transparent;
+  color: #597b42;
+}
+.c-button.outline:hover {
+  background: #eaf2df;
+}
+.hero-secondary {
+  font-size: 10px;
+  color: #647e51;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  text-decoration: none;
+}
+.hero-secondary svg {
+  width: 15px;
+  height: 15px;
+}
+.hero-note {
+  font-size: 9px;
+  color: #687e59;
+  margin: 16px 0 0;
+  line-height: 1.8;
+}
+.idea-illustration {
+  position: relative;
+  height: 315px;
+  max-width: 400px;
+  width: 100%;
+  margin-left: auto;
+}
+.idea-orbit {
+  position: absolute;
+  height: 276px;
+  width: 276px;
+  border-radius: 50%;
+  border: 1px dashed #cfddbc;
+  right: 25px;
+  top: 5px;
+  background: radial-gradient(#b4cba181 0.65px, transparent 0.65px);
+  background-size: 13px 13px;
+  transform: rotate(-12deg);
+}
+.idea-card {
+  width: 168px;
+  height: 192px;
+  background: #dae7c4;
+  border: 1px solid #c7d8ac;
+  border-radius: 17px;
+  box-shadow: 0 15px 45px #4a6e3010;
+  position: absolute;
+  top: 83px;
+  left: 141px;
+  transform: rotate(8deg);
+  padding: 27px;
+  color: #587e3a;
+}
+.idea-card > svg {
+  height: 49px;
+  width: 49px;
+  margin: 2px 0 18px;
+}
+.idea-card > span {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.5px;
+  display: block;
+}
+.idea-card > i {
+  font-style: normal;
+  position: absolute;
+  right: 16px;
+  bottom: 20px;
+  font-size: 35px;
+  color: #91af69;
+}
+.floating-note {
+  position: absolute;
+  background: #fffef4;
+  border: 1px solid #e3e9d6;
+  border-radius: 9px;
+  box-shadow: 0 8px 28px #405d2910;
+  z-index: 2;
+}
+.floating-note > span {
+  font-size: 6px;
+  letter-spacing: 1.2px;
+  color: #9cab83;
+  display: block;
+  margin-bottom: 12px;
+}
+.note-one {
+  width: 190px;
+  top: 34px;
+  left: 24px;
+  transform: rotate(-8deg);
+  padding: 21px 20px 23px;
+}
+.note-one > b {
+  font-size: 20px;
+  letter-spacing: -0.8px;
+  font-weight: 550;
+  display: block;
+  white-space: nowrap;
+  color: #597246;
+}
+.note-one > i {
+  display: block;
+  width: 80%;
+  height: 3px;
+  border-radius: 3px;
+  background: #e4eacf;
+  margin-top: 12px;
+}
+.note-one > i:last-child {
+  width: 61%;
+  margin-top: 7px;
+}
+.note-two {
+  right: 2px;
+  bottom: 11px;
+  width: 200px;
+  transform: rotate(-3deg);
+  padding: 17px;
+  background: #eee9f7;
+  border-color: #e1d9ef;
+}
+.note-two > span {
+  color: #aca0c0;
+}
+.note-two > b {
+  font-size: 11px;
+  font-weight: 550;
+  color: #817194;
+}
+.note-two > svg {
+  width: 17px;
+  height: 17px;
+  vertical-align: middle;
+  margin-right: 6px;
+  color: #ad9ac2;
+}
+.note-two > span {
+  margin-bottom: 10px;
+}
+.hand-star {
+  position: absolute;
+  right: 13px;
+  top: 24px;
+  font-size: 39px;
+  color: #c6a878;
+  transform: rotate(9deg);
+}
+.community-values {
+  display: flex;
+  gap: 30px;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  font-size: 9px;
+  color: #647c54;
+}
+.community-values > span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.community-values svg {
+  width: 15px;
+  height: 15px;
+  color: #97ac84;
+}
+.ideas-section {
+  padding: 76px 0 79px;
+}
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 45px;
+  margin-bottom: 33px;
+}
+.section-heading .eyebrow {
+  margin-bottom: 15px;
+}
+.section-heading h2 {
+  font-size: 42px;
+  letter-spacing: -1.8px;
+  line-height: 1.07;
+  font-weight: 600;
+  margin: 0;
+}
+.section-heading > p {
+  font-size: 12px;
+  color: #647950;
+  line-height: 1.9;
+  max-width: 295px;
+  margin: 0 0 4px;
+}
+.ideas-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  gap: 25px;
+}
+.idea-form {
+  border: 1px solid #dfe9d2;
+  border-radius: 12px;
+  background: #fffefa;
+  padding: 29px;
+}
+.form-heading {
+  display: flex;
+  gap: 13px;
+  align-items: center;
+  padding-bottom: 23px;
+  border-bottom: 1px solid #eaf0e0;
+  margin-bottom: 23px;
+}
+.form-heading > span {
+  height: 38px;
+  width: 38px;
+  background: #edf4e2;
+  border: 1px solid #e2ecd6;
+  border-radius: 9px;
+  color: #8da970;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.form-heading h3 {
+  font-size: 16px;
+  font-weight: 550;
+  letter-spacing: -0.45px;
+  margin: 0 0 6px;
+}
+.form-heading p {
+  font-size: 10px;
+  line-height: 1.5;
+  color: #6b7e5a;
+  margin: 0;
+}
+.idea-form label {
+  display: block;
+  font-size: 10px;
+  font-weight: 500;
+  color: #5c734b;
+  line-height: 1.6;
+  margin-bottom: 18px;
+}
+.idea-form label > small {
+  font-size: 8px;
+  color: #6e805d;
+  font-weight: 400;
+  margin-left: 5px;
+}
+.idea-form label > span {
+  color: #92a778;
+}
+.idea-form input,
+.idea-form textarea,
+.idea-form select {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dce6cf;
+  border-radius: 6px;
+  margin-top: 8px;
+  background: #fdfef9;
+  color: #4e6840;
+  font-size: 12px;
+  line-height: 1.7;
+  min-width: 0;
+}
+.idea-form input::placeholder,
+.idea-form textarea::placeholder {
+  color: #6e7d61;
+}
+.idea-form select {
+  padding: 12px 9px;
+  height: 46px;
+  font-size: 11px;
+}
+.idea-form textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1.45fr;
+  gap: 15px;
+}
+.privacy-note {
+  display: block;
+  padding: 13px 15px;
+  border-radius: 6px;
+  background: #f4f7ed;
+  border: 1px solid #e6eedb;
+  font-size: 9px;
+  line-height: 1.9;
+  color: #5f754c;
+  margin: 8px 0 23px;
+}
+.privacy-note svg {
+  width: 12px;
+  height: 12px;
+  vertical-align: middle;
+  margin-right: 5px;
+}
+.privacy-note strong {
+  font-weight: 650;
+}
+.form-actions {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.form-actions .c-button {
+  font-size: 10px;
+}
+.copy-draft {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 10px;
+  color: #667f50;
+  background: none;
+  border: 0;
+  padding: 8px 0;
+}
+.copy-draft svg {
+  width: 13px;
+  height: 13px;
+}
+.copy-draft:hover {
+  color: var(--green);
+}
+.form-explanation {
+  font-size: 9px;
+  color: #657b55;
+  line-height: 1.9;
+  margin: 16px 0 0;
+}
+.form-status {
+  font-size: 10px;
+  color: #4e7a3c;
+  line-height: 1.9;
+  margin: 12px 0 0;
+}
+.form-status:empty {
+  display: none;
+}
+.fallback-link {
+  font-size: 10px;
+  display: block;
+  margin-top: 10px;
+  color: #4b7737;
+}
+.fallback-link[hidden] {
+  display: none;
+}
+.ideas-aside {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+.follow-card {
+  background: #edf3e3;
+  border: 1px solid #dce7ce;
+  border-radius: 12px;
+  padding: 28px;
+}
+.card-icon {
+  display: inline-flex;
+  height: 38px;
+  width: 38px;
+  border: 1px solid #d5e3c4;
+  border-radius: 9px;
+  align-items: center;
+  justify-content: center;
+  color: #8aa571;
+  background: #f6faef;
+  margin-bottom: 23px;
+}
+.card-icon svg {
+  width: 19px;
+  height: 19px;
+}
+.follow-card .eyebrow {
+  font-size: 7px;
+  margin-bottom: 13px;
+}
+.follow-card h3 {
+  font-size: 28px;
+  letter-spacing: -1px;
+  line-height: 1.08;
+  font-weight: 550;
+  margin: 0 0 16px;
+}
+.follow-card > p:not(.eyebrow) {
+  font-size: 11px;
+  color: #60774c;
+  line-height: 1.9;
+  margin: 0 0 21px;
+}
+.follow-card .c-button {
+  font-size: 10px;
+  padding: 11px 13px;
+  gap: 11px;
+}
+.repo-label {
+  display: block;
+  font-size: 8px;
+  color: #637f50;
+  margin-top: 13px;
+  overflow-wrap: anywhere;
+}
+.unconfigured-label {
+  display: inline-block;
+  font-size: 9px;
+  border: 1px dashed #c7d9b3;
+  padding: 10px 12px;
+  border-radius: 5px;
+  color: #617b4e;
+  background: #f7faef;
+  line-height: 1.7;
+}
+.how-card {
+  padding: 9px 10px 0;
+}
+.how-card h3 {
+  font-size: 13px;
+  font-weight: 550;
+  color: #788e65;
+  margin: 0 0 17px;
+}
+.how-card ol {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.how-card li {
+  display: flex;
+  gap: 13px;
+  align-items: flex-start;
+  margin: 0 0 16px;
+}
+.how-card li > b {
+  font-size: 9px;
+  font-weight: 500;
+  color: #9db38a;
+  padding-top: 3px;
+}
+.how-card li > span {
+  font-size: 11px;
+  color: #657d50;
+  line-height: 1.8;
+}
+.how-card > p {
+  font-size: 9px;
+  line-height: 1.9;
+  color: #738463;
+  margin: 20px 0 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+.community-closing {
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  padding: 61px 0 58px;
+}
+.community-closing > p {
+  font-size: 32px;
+  line-height: 1.15;
+  letter-spacing: -1.2px;
+  font-weight: 500;
+  margin: 0;
+}
+.community-closing em {
+  font-family: var(--serif);
+  font-weight: 400;
+  color: #889b72;
+}
+.community-closing > a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #809b67;
+  text-decoration: none;
+  font-size: 11px;
+  white-space: nowrap;
+}
+.community-closing svg {
+  width: 17px;
+  height: 17px;
+}
+.page-footer {
+  max-width: 1290px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  padding: 23px 38px;
+  border-top: 1px solid var(--line);
+  font-size: 8px;
+  color: #718362;
+  line-height: 1.7;
+}
+.skip-link {
+  position: fixed;
+  left: 20px;
+  top: -100px;
+  z-index: 10;
+  background: var(--green);
+  color: #fff;
+  padding: 13px 17px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+.skip-link:focus {
+  top: 15px;
+}
+.fallback-content {
+  min-height: 100vh;
+  padding: 15vh 30px;
+  max-width: 760px;
+  line-height: 1.9;
+}
+.fallback-content h1 {
+  font-size: 44px;
+  letter-spacing: -2px;
+  line-height: 1.1;
+}
+@media (max-width: 1000px) {
+  .page-header {
+    padding: 24px 28px;
+  }
+  .page-header nav {
+    gap: 20px;
+  }
+  .community-hero {
+    gap: 20px;
+    padding-top: 65px;
+  }
+  .community-hero h1 {
+    font-size: 63px;
+    letter-spacing: -3.8px;
+  }
+  .community-hero h1 em {
+    letter-spacing: -3px;
+  }
+  .hero-description {
+    font-size: 12px;
+  }
+  .idea-illustration {
+    transform: scale(0.88);
+    transform-origin: right center;
+    margin-left: -30px;
+  }
+  .hero-actions {
+    gap: 18px;
+  }
+  .hero-actions .c-button {
+    font-size: 10px;
+    padding: 12px;
+  }
+  .hero-secondary {
+    font-size: 9px;
+  }
+  .community-values {
+    gap: 20px;
+    font-size: 8px;
+  }
+  .community-values > span {
+    gap: 7px;
+  }
+  .section-heading h2 {
+    font-size: 38px;
+  }
+  .section-heading > p {
+    max-width: 260px;
+    font-size: 11px;
+  }
+  .ideas-layout {
+    grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+    gap: 20px;
+  }
+  .idea-form {
+    padding: 23px;
+  }
+  .form-heading h3 {
+    font-size: 14px;
+  }
+  .follow-card {
+    padding: 23px;
+  }
+  .follow-card h3 {
+    font-size: 25px;
+  }
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  .form-row label {
+    margin-bottom: 15px;
+  }
+  .form-actions {
+    gap: 12px;
+  }
+  .page-footer {
+    padding: 22px 28px;
+    flex-wrap: wrap;
+  }
+}
+@media (max-width: 700px) {
+  main {
+    padding: 0 22px;
+  }
+  .page-header {
+    padding: 20px 22px;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .community-brand > small {
+    font-size: 6px;
+    letter-spacing: 1px;
+  }
+  .community-brand > strong {
+    font-size: 23px;
+  }
+  .page-header nav {
+    width: 100%;
+    gap: 24px;
+    font-size: 10px;
+  }
+  .page-header nav .header-studio {
+    margin-left: auto;
+    border: 0;
+    padding: 0;
+    font-size: 9px;
+    gap: 6px;
+  }
+  .header-studio svg {
+    width: 12px;
+    height: 12px;
+  }
+  .community-hero {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 46px 0 33px;
+  }
+  .eyebrow {
+    font-size: 7px;
+    letter-spacing: 1px;
+    margin-bottom: 19px;
+  }
+  .community-hero h1 {
+    font-size: 65px;
+    letter-spacing: -3.9px;
+    line-height: 1.01;
+    margin-bottom: 22px;
+  }
+  .community-hero h1 em {
+    letter-spacing: -3px;
+  }
+  .hero-description {
+    font-size: 12px;
+    line-height: 1.95;
+    max-width: 100%;
+    margin-bottom: 23px;
+  }
+  .hero-description br {
+    display: none;
+  }
+  .hero-actions {
+    gap: 17px;
+  }
+  .hero-actions .c-button {
+    font-size: 10px;
+    gap: 8px;
+    padding: 12px 13px;
+    min-height: 43px;
+  }
+  .hero-secondary {
+    font-size: 9px;
+  }
+  .hero-note {
+    font-size: 8px;
+    max-width: 270px;
+    line-height: 1.9;
+  }
+  .idea-illustration {
+    height: 263px;
+    max-width: 340px;
+    transform: scale(0.84);
+    transform-origin: center center;
+    margin: -8px auto -13px;
+  }
+  .idea-card {
+    left: 124px;
+    top: 75px;
+  }
+  .idea-orbit {
+    height: 255px;
+    width: 255px;
+    top: -6px;
+    right: 8px;
+  }
+  .note-one {
+    left: 4px;
+    top: 20px;
+  }
+  .note-two {
+    bottom: -1px;
+    right: -2px;
+  }
+  .hand-star {
+    right: -3px;
+    top: 9px;
+  }
+  .community-values {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 20px 0;
+    font-size: 9px;
+  }
+  .community-values > span {
+    gap: 11px;
+  }
+  .community-values svg {
+    width: 14px;
+    height: 14px;
+  }
+  .ideas-section {
+    padding: 45px 0 43px;
+  }
+  .section-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 19px;
+    margin-bottom: 24px;
+  }
+  .section-heading .eyebrow {
+    font-size: 6.5px;
+    letter-spacing: 0.8px;
+    margin-bottom: 14px;
+  }
+  .section-heading h2 {
+    font-size: 37px;
+    letter-spacing: -1.6px;
+  }
+  .section-heading > p {
+    font-size: 11px;
+    max-width: 290px;
+    line-height: 1.9;
+    margin: 0;
+  }
+  .ideas-layout {
+    grid-template-columns: 1fr;
+    gap: 23px;
+  }
+  .idea-form {
+    padding: 22px 19px;
+    border-radius: 10px;
+  }
+  .form-heading {
+    gap: 10px;
+    padding-bottom: 19px;
+    margin-bottom: 20px;
+  }
+  .form-heading > span {
+    height: 34px;
+    width: 34px;
+    border-radius: 8px;
+  }
+  .form-heading h3 {
+    font-size: 13px;
+    letter-spacing: -0.25px;
+  }
+  .form-heading p {
+    font-size: 8px;
+    line-height: 1.7;
+    max-width: 205px;
+  }
+  .idea-form label {
+    font-size: 10px;
+  }
+  .idea-form input,
+  .idea-form textarea {
+    font-size: 12px;
+    padding: 11px;
+  }
+  .idea-form select {
+    height: 43px;
+    padding: 10px;
+    font-size: 11px;
+  }
+  .form-row {
+    gap: 0;
+  }
+  .privacy-note {
+    font-size: 8px;
+    line-height: 1.9;
+    padding: 12px;
+    margin: 5px 0 18px;
+  }
+  .form-actions {
+    gap: 9px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .form-actions .c-button {
+    font-size: 10px;
+  }
+  .copy-draft {
+    font-size: 10px;
+    justify-content: center;
+    padding: 12px 0 0;
+  }
+  .form-explanation {
+    font-size: 8px;
+    line-height: 1.9;
+  }
+  .form-status {
+    font-size: 9px;
+  }
+  .follow-card {
+    padding: 24px;
+    border-radius: 10px;
+  }
+  .card-icon {
+    margin-bottom: 20px;
+  }
+  .follow-card h3 {
+    font-size: 28px;
+  }
+  .follow-card > p:not(.eyebrow) {
+    font-size: 11px;
+    max-width: 300px;
+  }
+  .how-card {
+    padding: 5px 8px 0;
+  }
+  .how-card li {
+    margin-bottom: 13px;
+  }
+  .how-card li > span {
+    font-size: 10px;
+  }
+  .community-closing {
+    padding: 41px 0;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .community-closing > p {
+    font-size: 28px;
+    letter-spacing: -0.8px;
+  }
+  .community-closing > a {
+    font-size: 10px;
+    gap: 11px;
+  }
+  .page-footer {
+    padding: 22px;
+    align-items: flex-start;
+    gap: 11px;
+    flex-direction: column;
+    font-size: 8px;
+  }
+  .fallback-content {
+    padding: 13vh 22px;
+  }
+  .fallback-content h1 {
+    font-size: 37px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    transition: none !important;
+  }
+}
+
+.creator-profile-link {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.creator-profile-link:hover {
+  text-decoration-thickness: 2px;
+}
+.page-footer .creator-profile-link {
+  color: var(--green);
+}
+.fallback-creator {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#community-main">Aller aux idées</a>
+    <div id="community-root">
+      <main class="fallback-content">
+        <p class="eyebrow">BLOCLIBRE · IDÉES & RETOURS</p>
+        <h1>La suite ? Vos idées.</h1>
+        <p>
+          Cette page permet de préparer une idée, une amélioration ou un
+          signalement de bug, puis de le relire et de le publier sur GitHub.
+        </p>
+        <p class="fallback-creator">
+          Un outil libre créé par
+          <a
+            href="https://joavant.github.io/portfolio/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Joavant</a
+          >
+          · Licence MIT.
+        </p>
+        <noscript
+          ><p>
+            Activez JavaScript pour préparer votre brouillon. Aucun message
+            n’est envoyé automatiquement. Le propriétaire peut indiquer son
+            dépôt dans le fichier public bloclibre.config.js.
+          </p></noscript
+        >
+      </main>
+    </div>
+    <script id="bloclibre-public-config" src="bloclibre.config.js"></script>
+    <script>
+      /* Page communauté de bloclibre · Licence MIT · Aucune API ni collecte cachée. */
+const BloclibreCommunity = (() => {
+  "use strict";
+  const DEFAULT_CREATOR = Object.freeze({
+    creatorName: "Joavant",
+    portfolioUrl: "https://joavant.github.io/portfolio/",
+  });
+  const escape = (value) =>
+    String(value ?? "").replace(
+      /[&<>"']/g,
+      (char) =>
+        ({
+          "&": "&amp;",
+          "<": "&lt;",
+          ">": "&gt;",
+          '"': "&quot;",
+          "'": "&#39;",
+        })[char],
+    );
+  const text = (value, max = 1000) =>
+    typeof value === "string" ? value.trim().slice(0, max) : "";
+  const art = {
+    arrow: '<path d="M5 12h14m-5-5 5 5-5 5"/>',
+    idea: '<path d="M9 18h6m-5 3h4M8.5 15a6 6 0 1 1 7 0c-1 .8-1 1.5-1 3h-5c0-1.5 0-2.2-1-3Z"/>',
+    github:
+      '<path d="M9 20c-5 1.5-5-2.5-7-3m14 6v-4a3.5 3.5 0 0 0-1-3c3-.4 6-1.5 6-6a5 5 0 0 0-1.5-3.5A4.5 4.5 0 0 0 19 3s-1.5-.5-4 1.5a12 12 0 0 0-6 0C6.5 2.5 5 3 5 3a4.5 4.5 0 0 0-.5 3.5A5 5 0 0 0 3 10c0 4.5 3 5.6 6 6a3.5 3.5 0 0 0-1 3v4"/>',
+    copy: '<rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V3H3v13h5"/>',
+    check: '<path d="m5 12 4 4L19 6"/>',
+  };
+  const icon = (name) =>
+    `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${art[name] || art.arrow}</svg>`;
+  function httpsUrl(raw) {
+    try {
+      const url = new URL(text(raw, 1500));
+      if (url.protocol !== "https:" || url.username || url.password) return "";
+      return url.href;
+    } catch (error) {
+      return "";
+    }
+  }
+  function repositoryUrl(raw) {
+    try {
+      const url = new URL(text(raw, 1000));
+      const parts = url.pathname.split("/").filter(Boolean);
+      if (
+        url.protocol !== "https:" ||
+        url.hostname !== "github.com" ||
+        url.username ||
+        url.password ||
+        parts.length < 2
+      )
+        return "";
+      const owner = parts[0],
+        repo = parts[1].replace(/\.git$/i, "");
+      if (
+        !/^[a-z0-9](?:[a-z0-9-]{0,38})$/i.test(owner) ||
+        !/^[a-z0-9_.-]{1,100}$/i.test(repo) ||
+        [".", ".."].includes(repo)
+      )
+        return "";
+      if (
+        parts.length > 2 &&
+        !["issues", "discussions", "pulls"].includes(parts[2])
+      )
+        return "";
+      return `https://github.com/${owner}/${repo}`;
+    } catch (error) {
+      return "";
+    }
+  }
+  function inferRepository(href) {
+    try {
+      const url = new URL(href),
+        match = url.hostname.match(/^([a-z0-9-]+)\.github\.io$/i);
+      if (!match || url.protocol !== "https:") return "";
+      const segments = url.pathname.split("/").filter(Boolean);
+      const first = segments[0] || "";
+      const rootFile =
+        segments.length === 1 &&
+        /\.html?$/i.test(first) &&
+        !url.pathname.endsWith("/");
+      const repo = !first || rootFile ? `${match[1]}.github.io` : first;
+      return repositoryUrl(`https://github.com/${match[1]}/${repo}`);
+    } catch (error) {
+      return "";
+    }
+  }
+  function publicBase(raw, href = "") {
+    let candidate = text(raw, 1500);
+    if (!candidate) {
+      try {
+        const here = new URL(href);
+        if (
+          here.protocol !== "https:" ||
+          /^(localhost|127\.0\.0\.1|0\.0\.0\.0|\[::1\])$/i.test(
+            here.hostname,
+          ) ||
+          /(?:\.local|\.e2b\.app)$/i.test(here.hostname)
+        )
+          return "";
+        candidate = here.href;
+      } catch (error) {
+        return "";
+      }
+    }
+    const safe = httpsUrl(candidate);
+    if (!safe) return "";
+    const url = new URL(safe);
+    url.search = "";
+    url.hash = "";
+    if (/\.html$/i.test(url.pathname))
+      url.pathname = url.pathname.slice(0, url.pathname.lastIndexOf("/") + 1);
+    else if (!url.pathname.endsWith("/")) url.pathname += "/";
+    return url.href;
+  }
+  function preferences(raw = DEFAULT_CREATOR) {
+    if (!raw || typeof raw !== "object" || Array.isArray(raw))
+      raw = DEFAULT_CREATOR;
+    return {
+      creatorName: text(raw.creatorName, 80),
+      portfolioUrl: text(raw.portfolioUrl, 1500),
+      publicUrl: text(raw.publicUrl, 1500),
+      githubRepository: text(raw.githubRepository, 1000),
+    };
+  }
+  function resolve(raw = DEFAULT_CREATOR, href = "") {
+    const saved = preferences(raw),
+      base = publicBase(saved.publicUrl, href);
+    const repository = saved.githubRepository
+      ? repositoryUrl(saved.githubRepository)
+      : inferRepository(base || href);
+    return {
+      ...saved,
+      creatorName: saved.creatorName || "le créateur de bloclibre",
+      portfolioUrl: httpsUrl(saved.portfolioUrl),
+      publicUrl: base,
+      githubRepository: repository,
+      communityUrl: base ? new URL("communaute.html", base).href : "",
+      detectedRepository: !saved.githubRepository && !!repository,
+    };
+  }
+  function creatorLink(config = DEFAULT_CREATOR) {
+    const name = text(config?.creatorName, 80) || "le créateur de bloclibre";
+    const url = httpsUrl(config?.portfolioUrl);
+    return url
+      ? `<a class="creator-profile-link" href="${escape(url)}" target="_blank" rel="noopener noreferrer" aria-label="Portfolio de ${escape(name)} (nouvel onglet)">${escape(name)}<span aria-hidden="true"> ↗</span></a>`
+      : `<span class="creator-profile-name">${escape(name)}</span>`;
+  }
+  function draft(values = {}) {
+    const kinds = {
+      feature: "Nouvelle fonctionnalité",
+      improvement: "Amélioration",
+      bug: "Bug",
+      accessibility: "Accessibilité",
+    };
+    const kind = kinds[values.kind] || kinds.feature;
+    const title = text(values.title, 100);
+    const body = `## ${kind}\n\n### Le besoin ou le problème\n${text(values.need, 1000) || "À compléter"}\n\n### Ce que j’aimerais pouvoir faire\n${text(values.solution, 1000) || "À discuter ensemble"}\n\n${text(values.context, 250) ? `### Contexte / exemple\n${text(values.context, 250)}\n\n` : ""}---\nBrouillon préparé depuis la page Idées & retours de bloclibre. À relire avant publication. Ne pas partager de mot de passe, token ou donnée privée.`;
+    return {
+      title: `[${values.kind === "bug" ? "Bug" : "Idée"}] ${title || "Une idée pour bloclibre"}`,
+      body,
+    };
+  }
+  function issueUrl(repository, values) {
+    const repo = repositoryUrl(repository);
+    if (!repo) return "";
+    const d = draft(values),
+      url = new URL(`${repo}/issues/new`);
+    url.searchParams.set("title", d.title);
+    url.searchParams.set("body", d.body);
+    return url.href;
+  }
+  async function copyText(value) {
+    try {
+      await navigator.clipboard.writeText(value);
+      return true;
+    } catch (error) {
+      const textarea = document.createElement("textarea");
+      textarea.value = value;
+      textarea.style.cssText = "position:fixed;left:-9999px;top:0";
+      document.body.append(textarea);
+      textarea.select();
+      let ok = false;
+      try {
+        ok = document.execCommand("copy");
+      } catch (error) {}
+      textarea.remove();
+      return ok;
+    }
+  }
+  function mount(root, raw = DEFAULT_CREATOR, href = location.href) {
+    const cfg = resolve(raw, href),
+      repo = cfg.githubRepository;
+    const repoLabel = repo
+      ? repo.replace("https://github.com/", "")
+      : "Dépôt GitHub à configurer";
+    root.innerHTML = `
+    <header class="page-header"><a class="community-brand" ${cfg.publicUrl ? `href="${escape(cfg.publicUrl)}" target="_blank" rel="noopener noreferrer"` : 'href="#community-main"'}><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><strong>bloclibre<span>.</span></strong><small>LE STUDIO LIBRE</small></a><nav aria-label="Navigation communauté"><a href="#ideas">Proposer une idée</a>${cfg.publicUrl ? `<a class="header-studio" href="${escape(cfg.publicUrl)}" target="_blank" rel="noopener noreferrer">Ouvrir le studio ${icon("arrow")}</a>` : ""}</nav></header>
+    <main id="community-main">
+      <section class="community-hero"><div><p class="eyebrow"><span></span>FAISONS GRANDIR BLOCLIBRE, ENSEMBLE</p><h1>La suite ?<br><em>Vos idées.</em></h1><p class="hero-description">Un bloc qui manque, une étape qui coince, une idée à explorer : racontez-nous.<br>Vos usages nous aident à faire évoluer le studio.</p><div class="hero-actions"><a class="c-button primary" href="#ideas">${icon("idea")}Proposer une idée ${icon("arrow")}</a><a class="hero-secondary" href="#how-it-works">Comment ça marche ? ${icon("arrow")}</a></div><p class="hero-note">Un brouillon, puis une vraie discussion sur GitHub. Vous gardez la main.</p></div><div class="idea-illustration" aria-hidden="true"><div class="idea-orbit"></div><div class="floating-note note-one"><span>UNE PISTE À EXPLORER</span><b>Et si on pouvait…</b><i></i><i></i></div><div class="idea-card">${icon("idea")}<span>Vos idées<br>font la suite.</span><i>✳</i></div><div class="floating-note note-two"><span>À CONSTRUIRE ENSEMBLE</span>${icon("check")}<b>Plus utile. Plus libre.</b></div><span class="hand-star">✳</span></div></section>
+      <div class="community-values"><span>${icon("idea")}Des idées concrètes</span><span>${icon("github")}Des échanges publics sur GitHub</span><span>${icon("check")}Un studio libre, construit ensemble</span></div>
+      <section id="ideas" class="ideas-section"><div class="section-heading"><div><p class="eyebrow">01 · LES BONNES IDÉES N’ARRIVENT PAS TOUTES SEULES</p><h2>Qu’est-ce qu’on<br>améliore ensuite ?</h2></div><p>Décrivez ce que vous cherchez à faire, plutôt qu’une solution parfaite. On pourra en discuter sur GitHub.</p></div><div class="ideas-layout"><form id="idea-form" class="idea-form"><div class="form-heading"><span>${icon("idea")}</span><div><h3>Votre idée, en quelques mots.</h3><p>Un brouillon clair, que vous relirez avant de le publier.</p></div></div><div class="form-row"><label for="idea-kind">De quoi s’agit-il ?<select id="idea-kind" name="kind"><option value="feature">Nouvelle fonctionnalité</option><option value="improvement">Amélioration</option><option value="bug">Un bug à corriger</option><option value="accessibility">Accessibilité</option></select></label><label class="title-field" for="idea-title">Un titre simple<input id="idea-title" name="title" maxlength="100" required placeholder="Ex. Ajouter un bloc avant / après"></label></div><label for="idea-need">Quel besoin ou problème rencontrez-vous ? <span>*</span><textarea id="idea-need" name="need" rows="4" maxlength="1000" required placeholder="Aujourd’hui, quand j’essaie de…"></textarea></label><label for="idea-solution">Qu’aimeriez-vous pouvoir faire ? <small>Facultatif</small><textarea id="idea-solution" name="solution" rows="3" maxlength="1000" placeholder="Ce serait utile de pouvoir…"></textarea></label><label for="idea-context">Un exemple ou un contexte <small>Facultatif · public</small><input id="idea-context" name="context" maxlength="250" placeholder="Un cas d’usage, un navigateur, une URL publique…"></label><div class="privacy-note">${icon("github")}La proposition sera <strong>publique</strong> sur GitHub. Ne mettez ni mot de passe, ni token, ni donnée personnelle sensible.</div><div class="form-actions"><button class="c-button primary" id="submit-idea" type="submit" ${repo ? "" : "disabled"}>${icon("github")}Préparer sur GitHub ${icon("arrow")}</button><button class="copy-draft" id="copy-idea" type="button">${icon("copy")}Copier le brouillon</button></div><p class="form-explanation">${repo ? "Un compte GitHub est nécessaire pour publier. Ce formulaire ouvre une issue préremplie ; vous devrez la relire et la valider sur GitHub. Rien n’est envoyé automatiquement." : "Aucun dépôt n’est encore configuré. Le créateur peut renseigner son URL dans bloclibre.config.js. En attendant, le brouillon peut être copié : il n’est pas transmis."}</p><p class="form-status" id="idea-status" role="status" aria-live="polite"></p><a id="idea-fallback-link" class="fallback-link" target="_blank" rel="noopener noreferrer" hidden>Ouvrir le brouillon sur GitHub ↗</a></form><aside class="ideas-aside"><div class="follow-card"><span class="card-icon">${icon("github")}</span><p class="eyebrow">AVANT DE PROPOSER</p><h3>L’idée existe<br>peut-être déjà.</h3><p>Parcourez les demandes. Une réaction 👍 sur une idée existante aide à montrer ce qui vous serait utile.</p>${repo ? `<a class="c-button outline" href="${escape(repo)}/issues" target="_blank" rel="noopener noreferrer">Voir les demandes ${icon("arrow")}</a><small class="repo-label">${escape(repoLabel)}</small>` : '<span class="unconfigured-label">Lien GitHub pas encore configuré</span>'}</div><div class="how-card" id="how-it-works"><h3>Et après ?</h3><ol><li><b>01</b><span>Vous publiez votre proposition sur GitHub.</span></li><li><b>02</b><span>La discussion permet de préciser le besoin.</span></li><li><b>03</b><span>Les améliorations se construisent selon le temps et les contributions disponibles.</span></li></ol><p>Pas de vote fictif, pas de délai promis. Le suivi se fait dans les vraies discussions GitHub.</p></div></aside></div></section>
+      <section class="community-closing"><p>Un outil libre est meilleur<br><em>quand il vous ressemble.</em></p><a href="#ideas">Raconter mon idée ${icon("arrow")}</a></section>
+    </main><footer class="page-footer"><span>bloclibre Studio · Libre, ouvert, à construire ensemble.<br>Créé par ${creatorLink(cfg)}</span><span>Vous relisez et publiez vous-même sur GitHub.</span><span>© ${new Date().getFullYear()} · MIT</span></footer>`;
+    const form = root.querySelector("#idea-form"),
+      status = root.querySelector("#idea-status"),
+      fallback = root.querySelector("#idea-fallback-link");
+    const values = () => Object.fromEntries(new FormData(form));
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (!repo || !form.reportValidity()) return;
+      const url = issueUrl(repo, values());
+      if (url.length > 8000) {
+        status.textContent =
+          "Le brouillon est trop long pour être transmis dans une URL. Copiez-le puis collez-le dans une nouvelle issue GitHub.";
+        fallback.href = `${repo}/issues/new`;
+        fallback.textContent = "Ouvrir une nouvelle issue vide sur GitHub ↗";
+        fallback.hidden = false;
+        return;
+      }
+      fallback.href = url;
+      fallback.textContent = "Ouvrir le brouillon sur GitHub ↗";
+      fallback.hidden = false;
+      const link = document.createElement("a");
+      link.href = url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      document.body.append(link);
+      link.click();
+      link.remove();
+      status.textContent =
+        "GitHub doit s’ouvrir avec votre brouillon. Connectez-vous, relisez-le puis cliquez sur le bouton de publication sur GitHub. Rien n’a été envoyé automatiquement.";
+    });
+    root.querySelector("#copy-idea").addEventListener("click", async () => {
+      const d = draft(values()),
+        ok = await copyText(`${d.title}\n\n${d.body}`);
+      status.textContent = ok
+        ? "Brouillon copié. Il reste à le publier sur GitHub pour qu’il soit reçu."
+        : "La copie n’est pas autorisée ici. Sélectionnez vos textes pour les conserver ; aucune proposition n’a été envoyée.";
+    });
+    if (window.parent !== window)
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape")
+          window.parent.postMessage({ type: "bloclibre:close-community" }, "*");
+      });
+    return cfg;
+  }
+  return {
+    escape,
+    creatorLink,
+    preferences,
+    resolve,
+    httpsUrl,
+    repositoryUrl,
+    inferRepository,
+    publicBase,
+    draft,
+    issueUrl,
+    mount,
+  };
+})();
+
+BloclibreCommunity.mount(document.getElementById("community-root"), window.BLOCLIBRE_CREATOR);
+
+    </script>
+  </body>
+</html>
