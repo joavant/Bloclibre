@@ -1,4 +1,4 @@
-# Validation de bloclibre Studio 2
+# Validation de bloclibre Studio 2.1.1
 
 Vérifications réalisées sur la livraison du 19 novembre 2026, avec Chromium automatisé via Playwright, Node 20 et Python 3.13.
 
@@ -6,14 +6,14 @@ Ce document décrit des tests réellement exécutés. Il ne constitue pas une ga
 
 ## Assemblage et analyse statique
 
-- Reconstruction du fichier `index.html` à partir des sources.
+- Reconstruction de `index.html` et de `communaute.html` à partir des sources ; configuration publique optionnelle locale préservée.
 - Syntaxe du JavaScript assemblé et de chaque source vérifiée avec `node --check`.
 - Recherche des références non définies, doublons de clés / paramètres et branches inaccessibles avec ESLint, sur le bundle assemblé : aucune erreur après déclaration des API navigateur.
 - Pas de CDN, police distante, requête d’API ou compte nécessaire au démarrage.
 
 ## Parcours utilisateur — 19 scénarios
 
-1. Démarrage Studio, 31 blocs disponibles et absence de dépendance réseau.
+1. Démarrage Studio, 31 blocs disponibles et absence de dépendance réseau tierce.
 2. Édition depuis l’inspecteur et historique des modifications.
 3. Navigation, renommage des pages et réécriture des liens internes.
 4. Ajout, duplication, suppression et annulation d’une suppression de page.
@@ -67,7 +67,41 @@ Ce document décrit des tests réellement exécutés. Il ne constitue pas une ga
 - Import local d’un SVG nettoyé, encodage base64 borné et persistance après rechargement.
 - JavaScript désactivé sur le site final : les contenus d’onglets sont lisibles, la navigation reste visible et le formulaire ne fait pas de requête HTTP de soumission.
 
-Les 44 scénarios / groupes principaux ci-dessus ont terminé sans erreur JavaScript. Le dossier `tests/` contient en complément un test de fumée portable pour relancer les fonctions essentielles sur votre hébergement ; il n’exige pas les fichiers de test internes utilisés pendant la réalisation.
+## Nouveautés 2.1 — 17 groupes reproductibles
+
+Tous figurent dans **`tests/community.cjs`**. Les navigations vers GitHub et les destinations de don sont interceptées : aucun compte, issue ou paiement n’est créé par les tests.
+
+1. Détection du dépôt sous `github.io` (dépôt de projet, site utilisateur, URL directe), priorité manuelle, domaines personnalisés, refus d’URL actives / identifiants et encodage des paramètres d’issue.
+2. Vrai nom du projet, actualisation immédiate depuis l’en-tête et Thème ; nom et attribution activés par défaut.
+3. Suppression indépendante des deux mentions : aucun conteneur résiduel dans le canevas, HTML, fragment, ZIP et après rechargement.
+4. Annulation / rétablissement, aller-retour JSON, migration d’un ancien projet Studio 2 sans ces options.
+5. Même nom réel sur toutes les pages, distinct du titre SEO, dans l’aperçu, le fragment et le ZIP ; 404 comprise. Aucun fichier de configuration du créateur ni JSON privé ajouté aux exports du site client.
+6. Accès depuis le studio, absence de faux envoi sans dépôt, dons inactifs sans URL, copie locale et Échap depuis l’iframe.
+7. Configuration HTTPS validée, caractères HTML neutralisés dans le JS téléchargeable, pack communauté limité aux fichiers publics et lien d’attribution vers le créateur.
+8. Persistance séparée du projet, URL du client ignorée pour le soutien, issue réellement préremplie avec invitation explicite à relire et publier sur GitHub.
+9. Brouillon trop long : copie / issue vide sans faux préremplissage ; activation puis révocation d’une véritable destination HTTPS de don, aucune transaction locale.
+10. Accès depuis le rail, le menu, Thème et la palette de commandes.
+11. Page publique servie sur un sous-chemin `github.io` simulé : détection, dons inactifs et absence de débordement à 320, 390, 768 et 1 280 px.
+12. Fichier public de configuration pris en compte sans recompilation dans le studio et la page publique ; ancien aperçu local invalidé après modification des valeurs publiées.
+13. Régression corrigée : suppression de l’accueil, successeur effectivement publié, réécriture vers `index.html` avec ancres et annulation.
+14. Migration v1 avec vrai nom, clic sur la signature vers Thème, indépendance des options d’un projet à l’autre et page blanche.
+15. Ouverture locale hors ligne et fichier de configuration optionnel absent : studio fonctionnel, aucun lien public fabriqué.
+16. Stockage local bloqué : état limité à la session clairement affiché ; page communauté et réglages utilisables à 390 px tactile.
+17. JavaScript désactivé : explication visible, aucun faux formulaire ; aucun POST ni erreur JavaScript.
+
+## Crédits Joavant — 5 groupes reproductibles (2.1.1)
+
+Vérifiés avec **`tests/creator.cjs`** :
+
+1. Portfolio indépendant du dépôt d’idées, de l’URL du constructeur et des dons ; aucune URL déduite à tort à partir du portfolio. Ancienne configuration sans portfolio et URL malveillantes correctement traitées.
+2. **Créé par Joavant** avec `https://joavant.github.io/portfolio/` dans le studio, À propos et Idées & soutien ; lien dans un nouvel onglet avec `noopener noreferrer`. Aucune requête externe avant le clic ; navigation de test interceptée.
+3. Portfolio configurable, retirable et réinitialisable ; validation HTTPS, persistance et téléchargement public sans modifier les autres destinations.
+4. Joavant ajouté aux notices, crédit des contributeurs conservé, conditions MIT inchangées ; notes techniques présentes dans les HTML, fragments, ZIP et 404, signatures visibles toujours facultatives et JSON de travail distinct.
+5. Page publique responsive à 320, 390, 768 et 1 280 px ; valeurs par défaut utilisables sans fichier de configuration ; nom et lien visibles dans la page de secours sans JavaScript ; aucune erreur JS.
+
+**66 scénarios / groupes principaux** (19 + 18 + 3 + 4 + 17 + 5) ont terminé sans erreur JavaScript. Les suites initiales et les cas limites ont été réexécutés sur la version 2.1.1. Les crédits ont aussi été relus sur captures ordinateur et mobile.
+
+Le dossier `tests/` contient **11 scénarios de fumée + 17 groupes communauté + 5 groupes crédits**, portables et sans fichier personnel. `npm test` assemble, analyse puis lance ces trois suites ; elles ne dépendent pas des autres scripts internes utilisés pendant la réalisation.
 
 ## Ce qui n’est pas couvert
 
