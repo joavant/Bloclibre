@@ -4,6 +4,7 @@
 bloclibre — Éditeur de pages par blocs.
 MIT License
 
+Copyright (c) 2026 Joavant (https://joavant.github.io/portfolio/)
 Copyright (c) 2026 bloclibre contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
@@ -5709,6 +5710,285 @@ body[data-ui="dark"] .control {
   }
 }
 
+/* Intégration communauté / créateur dans Studio · Licence MIT. */
+.studio-rail > .rail-community {
+  color: #849961;
+}
+.studio-rail > .rail-community:hover {
+  background: #edf4e2;
+  color: #587c3b;
+}
+.studio-community-modal {
+  width: 1160px;
+  height: min(91dvh, 1000px);
+  max-height: 94dvh;
+}
+.community-modal-body {
+  min-height: 0;
+  flex: 1;
+  background: #fafbf5;
+  overflow: hidden;
+}
+.community-modal-body iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+  min-height: 480px;
+}
+.studio-community-modal > .modal-header {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+.studio-community-modal > .modal-footer {
+  padding: 13px 22px;
+}
+.studio-community-modal .modal-footer-note {
+  font-size: 9px;
+  line-height: 1.8;
+}
+.studio-community-modal .modal-footer .button {
+  font-size: 10px;
+}
+.studio-creator-modal {
+  width: 770px;
+}
+.studio-creator-modal .modal-footer {
+  gap: 8px;
+}
+.studio-creator-modal .modal-footer .button {
+  font-size: 10px;
+}
+.creator-config-notice {
+  border: 1px solid #dae6ce;
+  background: #f4f8ec;
+  border-radius: 7px;
+  padding: 15px;
+  font-size: 11px;
+  color: #7e966b;
+  line-height: 1.9;
+  margin: 0 0 23px;
+}
+.creator-config-notice > .icon {
+  width: 15px;
+  height: 15px;
+  vertical-align: middle;
+  margin-right: 5px;
+}
+.creator-config-notice > strong {
+  font-weight: 600;
+}
+.creator-detection {
+  background: #f8fbf3;
+  border: 1px solid #e2ebd8;
+  border-radius: 7px;
+  padding: 17px;
+  margin: 24px 0 18px;
+}
+.creator-detection > strong {
+  font-size: 10px;
+  font-weight: 550;
+  color: #77935f;
+}
+.creator-detection dl {
+  margin: 15px 0 0;
+  display: grid;
+  grid-template-columns: 135px minmax(0, 1fr);
+  gap: 10px;
+  font-size: 10px;
+  line-height: 1.8;
+  color: #8da379;
+}
+.creator-detection dt {
+  color: #a1b28f;
+}
+.creator-detection dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.creator-publish-help {
+  border-top: 1px solid #e2ead8;
+  padding-top: 21px;
+  margin-top: 23px;
+  color: #8c9f7b;
+  font-size: 10px;
+  line-height: 1.9;
+}
+.creator-publish-help > strong {
+  font-size: 11px;
+  font-weight: 550;
+  color: #6b8755;
+}
+.creator-publish-help ol {
+  padding-left: 18px;
+}
+.creator-publish-help p {
+  font-size: 9px;
+  color: #9aa98c;
+}
+.signature-inspector-preview {
+  border: 1px solid #e0ead4;
+  background: #f9fbf4;
+  border-radius: 7px;
+  padding: 13px;
+  margin: 14px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.signature-inspector-preview > strong {
+  font-size: 10px;
+  font-weight: 550;
+  color: #799362;
+  overflow-wrap: anywhere;
+}
+.signature-inspector-preview > span {
+  font-size: 8px;
+  color: #9cad88;
+}
+body[data-ui="dark"] .creator-config-notice,
+body[data-ui="dark"] .creator-detection,
+body[data-ui="dark"] .signature-inspector-preview {
+  background: #293b25;
+  border-color: #3e542f;
+  color: #b2c89d;
+}
+body[data-ui="dark"] .creator-detection > strong,
+body[data-ui="dark"] .signature-inspector-preview > strong {
+  color: #bad0a6;
+}
+body[data-ui="dark"] .creator-publish-help {
+  border-color: #3a4d2f;
+}
+body[data-ui="dark"] .studio-rail > .rail-community {
+  color: #a3bf8b;
+}
+@media (max-width: 740px) {
+  .studio-community-modal {
+    height: 94dvh;
+    max-height: 94dvh;
+  }
+  .community-modal-body iframe {
+    min-height: 0;
+  }
+  .studio-community-modal > .modal-header {
+    padding: 18px 17px;
+  }
+  .studio-community-modal .modal-heading h2 {
+    font-size: 16px;
+    line-height: 1.3;
+  }
+  .studio-community-modal .modal-heading p {
+    font-size: 9px;
+    line-height: 1.8;
+    max-width: 235px;
+  }
+  .studio-community-modal > .modal-footer {
+    padding: 12px 15px;
+    gap: 10px;
+  }
+  .studio-community-modal .modal-footer-note {
+    font-size: 8px;
+    max-width: 100%;
+  }
+  .studio-community-modal .modal-footer .button {
+    font-size: 9px;
+    width: 100%;
+  }
+  .studio-creator-modal .modal-footer {
+    gap: 7px;
+  }
+  .studio-creator-modal .modal-footer .button {
+    font-size: 9px;
+    flex: 1;
+    min-width: 90px;
+  }
+  .creator-config-notice {
+    font-size: 10px;
+    padding: 13px;
+  }
+  .creator-detection {
+    padding: 14px;
+  }
+  .creator-detection dl {
+    grid-template-columns: 1fr;
+    gap: 5px;
+    font-size: 9px;
+  }
+  .creator-detection dd {
+    margin-bottom: 9px;
+  }
+  .creator-detection dt {
+    font-size: 8px;
+  }
+  .creator-publish-help {
+    font-size: 9px;
+  }
+  .creator-publish-help p {
+    font-size: 8px;
+  }
+  .creator-publish-help > strong {
+    font-size: 10px;
+  }
+}
+
+.signature-inspector-preview [hidden] {
+  display: none !important;
+}
+.signature-inspector-preview > small {
+  font-size: 10px;
+  color: #758768;
+}
+@media (max-height: 700px) {
+  .community-modal-body iframe {
+    min-height: 0;
+  }
+}
+
+/* Crédits du créateur : un vrai lien vers son portfolio, sans requête au chargement. */
+.open-source-note {
+  color: #76866c;
+  line-height: 1.7;
+  padding-top: 11px;
+}
+.open-source-note > span {
+  text-align: center;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.open-source-note > .icon {
+  flex-shrink: 0;
+}
+.open-source-note .creator-profile-link,
+.about-creator-credit .creator-profile-link {
+  color: #38684c;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.creator-profile-link:focus-visible {
+  outline: 2px solid #81a66b;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+.about-creator-credit {
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 18px 0 25px;
+  color: #617653;
+}
+body[data-ui="dark"] .open-source-note,
+body[data-ui="dark"] .about-creator-credit {
+  color: #afc39f;
+}
+body[data-ui="dark"] .open-source-note .creator-profile-link,
+body[data-ui="dark"] .about-creator-credit .creator-profile-link {
+  color: #bdd8a3;
+}
+
     </style>
   </head>
   <body>
@@ -5982,11 +6262,13 @@ body[data-ui="dark"] .control {
         l’utilisent.
       </div></noscript
     >
+    <script id="bloclibre-public-config" src="bloclibre.config.js"></script>
     <script>
       /*
  * bloclibre — Éditeur statique de pages par blocs.
+ * Copyright (c) 2026 Joavant (https://joavant.github.io/portfolio/)
  * Copyright (c) 2026 bloclibre contributors · Licence MIT.
- * JavaScript natif : aucune dépendance, aucun appel réseau, aucun traceur.
+ * JavaScript natif : aucune bibliothèque externe, aucun service imposé, aucun traceur.
  */
 (() => {
   "use strict";
@@ -6975,7 +7257,278 @@ body[data-ui="dark"] .control {
     return `<!doctype html>\n<html lang="fr">\n<head>\n  <meta charset="UTF-8">\n  <meta name="viewport" content="width=device-width, initial-scale=1.0">\n  <meta name="description" content="${esc(d.description)}">\n  <meta name="generator" content="bloclibre">\n  <title>${esc(d.title)}</title>\n  <style>\n${css}\n  </style>\n</head>\n<body>\n${body}\n</body>\n</html>`;
   }
 
-  /* bloclibre Studio 2 — modèle multipage, composants et modèles. Licence MIT. */
+  /* Page communauté de bloclibre · Licence MIT · Aucune API ni collecte cachée. */
+const BloclibreCommunity = (() => {
+  "use strict";
+  const DEFAULT_CREATOR = Object.freeze({
+    creatorName: "Joavant",
+    portfolioUrl: "https://joavant.github.io/portfolio/",
+  });
+  const escape = (value) =>
+    String(value ?? "").replace(
+      /[&<>"']/g,
+      (char) =>
+        ({
+          "&": "&amp;",
+          "<": "&lt;",
+          ">": "&gt;",
+          '"': "&quot;",
+          "'": "&#39;",
+        })[char],
+    );
+  const text = (value, max = 1000) =>
+    typeof value === "string" ? value.trim().slice(0, max) : "";
+  const art = {
+    arrow: '<path d="M5 12h14m-5-5 5 5-5 5"/>',
+    idea: '<path d="M9 18h6m-5 3h4M8.5 15a6 6 0 1 1 7 0c-1 .8-1 1.5-1 3h-5c0-1.5 0-2.2-1-3Z"/>',
+    github:
+      '<path d="M9 20c-5 1.5-5-2.5-7-3m14 6v-4a3.5 3.5 0 0 0-1-3c3-.4 6-1.5 6-6a5 5 0 0 0-1.5-3.5A4.5 4.5 0 0 0 19 3s-1.5-.5-4 1.5a12 12 0 0 0-6 0C6.5 2.5 5 3 5 3a4.5 4.5 0 0 0-.5 3.5A5 5 0 0 0 3 10c0 4.5 3 5.6 6 6a3.5 3.5 0 0 0-1 3v4"/>',
+    coffee:
+      '<path d="M4 8h13v6a6.5 6.5 0 0 1-13 0V8Zm13 1h2a3 3 0 0 1 0 6h-2M3 21h16M7 2v3m4-3v3m4-3v3"/>',
+    copy: '<rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V3H3v13h5"/>',
+    check: '<path d="m5 12 4 4L19 6"/>',
+    heart:
+      '<path d="M20 5a5 5 0 0 0-7 0l-1 1-1-1a5 5 0 0 0-7 7l8 9 8-9a5 5 0 0 0 0-7Z"/>',
+  };
+  const icon = (name) =>
+    `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${art[name] || art.arrow}</svg>`;
+  function httpsUrl(raw) {
+    try {
+      const url = new URL(text(raw, 1500));
+      if (url.protocol !== "https:" || url.username || url.password) return "";
+      return url.href;
+    } catch (error) {
+      return "";
+    }
+  }
+  function repositoryUrl(raw) {
+    try {
+      const url = new URL(text(raw, 1000));
+      const parts = url.pathname.split("/").filter(Boolean);
+      if (
+        url.protocol !== "https:" ||
+        url.hostname !== "github.com" ||
+        url.username ||
+        url.password ||
+        parts.length < 2
+      )
+        return "";
+      const owner = parts[0],
+        repo = parts[1].replace(/\.git$/i, "");
+      if (
+        !/^[a-z0-9](?:[a-z0-9-]{0,38})$/i.test(owner) ||
+        !/^[a-z0-9_.-]{1,100}$/i.test(repo) ||
+        [".", ".."].includes(repo)
+      )
+        return "";
+      if (
+        parts.length > 2 &&
+        !["issues", "discussions", "pulls"].includes(parts[2])
+      )
+        return "";
+      return `https://github.com/${owner}/${repo}`;
+    } catch (error) {
+      return "";
+    }
+  }
+  function inferRepository(href) {
+    try {
+      const url = new URL(href),
+        match = url.hostname.match(/^([a-z0-9-]+)\.github\.io$/i);
+      if (!match || url.protocol !== "https:") return "";
+      const segments = url.pathname.split("/").filter(Boolean);
+      const first = segments[0] || "";
+      const rootFile =
+        segments.length === 1 &&
+        /\.html?$/i.test(first) &&
+        !url.pathname.endsWith("/");
+      const repo = !first || rootFile ? `${match[1]}.github.io` : first;
+      return repositoryUrl(`https://github.com/${match[1]}/${repo}`);
+    } catch (error) {
+      return "";
+    }
+  }
+  function publicBase(raw, href = "") {
+    let candidate = text(raw, 1500);
+    if (!candidate) {
+      try {
+        const here = new URL(href);
+        if (
+          here.protocol !== "https:" ||
+          /^(localhost|127\.0\.0\.1|0\.0\.0\.0|\[::1\])$/i.test(
+            here.hostname,
+          ) ||
+          /(?:\.local|\.e2b\.app)$/i.test(here.hostname)
+        )
+          return "";
+        candidate = here.href;
+      } catch (error) {
+        return "";
+      }
+    }
+    const safe = httpsUrl(candidate);
+    if (!safe) return "";
+    const url = new URL(safe);
+    url.search = "";
+    url.hash = "";
+    if (/\.html$/i.test(url.pathname))
+      url.pathname = url.pathname.slice(0, url.pathname.lastIndexOf("/") + 1);
+    else if (!url.pathname.endsWith("/")) url.pathname += "/";
+    return url.href;
+  }
+  function preferences(raw = DEFAULT_CREATOR) {
+    if (!raw || typeof raw !== "object" || Array.isArray(raw))
+      raw = DEFAULT_CREATOR;
+    return {
+      creatorName: text(raw.creatorName, 80),
+      portfolioUrl: text(raw.portfolioUrl, 1500),
+      publicUrl: text(raw.publicUrl, 1500),
+      githubRepository: text(raw.githubRepository, 1000),
+      donationUrl: text(raw.donationUrl, 1500),
+    };
+  }
+  function resolve(raw = DEFAULT_CREATOR, href = "") {
+    const saved = preferences(raw),
+      base = publicBase(saved.publicUrl, href);
+    const repository = saved.githubRepository
+      ? repositoryUrl(saved.githubRepository)
+      : inferRepository(base || href);
+    return {
+      ...saved,
+      creatorName: saved.creatorName || "le créateur de bloclibre",
+      portfolioUrl: httpsUrl(saved.portfolioUrl),
+      publicUrl: base,
+      githubRepository: repository,
+      donationUrl: httpsUrl(saved.donationUrl),
+      communityUrl: base ? new URL("communaute.html", base).href : "",
+      detectedRepository: !saved.githubRepository && !!repository,
+    };
+  }
+  function creatorLink(config = DEFAULT_CREATOR) {
+    const name = text(config?.creatorName, 80) || "le créateur de bloclibre";
+    const url = httpsUrl(config?.portfolioUrl);
+    return url
+      ? `<a class="creator-profile-link" href="${escape(url)}" target="_blank" rel="noopener noreferrer" aria-label="Portfolio de ${escape(name)} (nouvel onglet)">${escape(name)}<span aria-hidden="true"> ↗</span></a>`
+      : `<span class="creator-profile-name">${escape(name)}</span>`;
+  }
+  function draft(values = {}) {
+    const kinds = {
+      feature: "Nouvelle fonctionnalité",
+      improvement: "Amélioration",
+      bug: "Bug",
+      accessibility: "Accessibilité",
+    };
+    const kind = kinds[values.kind] || kinds.feature;
+    const title = text(values.title, 100);
+    const body = `## ${kind}\n\n### Le besoin ou le problème\n${text(values.need, 1000) || "À compléter"}\n\n### Ce que j’aimerais pouvoir faire\n${text(values.solution, 1000) || "À discuter ensemble"}\n\n${text(values.context, 250) ? `### Contexte / exemple\n${text(values.context, 250)}\n\n` : ""}---\nBrouillon préparé depuis la page Idées & soutien de bloclibre. À relire avant publication. Ne pas partager de mot de passe, token ou donnée privée.`;
+    return {
+      title: `[${values.kind === "bug" ? "Bug" : "Idée"}] ${title || "Une idée pour bloclibre"}`,
+      body,
+    };
+  }
+  function issueUrl(repository, values) {
+    const repo = repositoryUrl(repository);
+    if (!repo) return "";
+    const d = draft(values),
+      url = new URL(`${repo}/issues/new`);
+    url.searchParams.set("title", d.title);
+    url.searchParams.set("body", d.body);
+    return url.href;
+  }
+  async function copyText(value) {
+    try {
+      await navigator.clipboard.writeText(value);
+      return true;
+    } catch (error) {
+      const textarea = document.createElement("textarea");
+      textarea.value = value;
+      textarea.style.cssText = "position:fixed;left:-9999px;top:0";
+      document.body.append(textarea);
+      textarea.select();
+      let ok = false;
+      try {
+        ok = document.execCommand("copy");
+      } catch (error) {}
+      textarea.remove();
+      return ok;
+    }
+  }
+  function mount(root, raw = DEFAULT_CREATOR, href = location.href) {
+    const cfg = resolve(raw, href),
+      repo = cfg.githubRepository,
+      support = cfg.donationUrl;
+    const repoLabel = repo
+      ? repo.replace("https://github.com/", "")
+      : "Dépôt GitHub à configurer";
+    root.innerHTML = `
+    <header class="page-header"><a class="community-brand" ${cfg.publicUrl ? `href="${escape(cfg.publicUrl)}" target="_blank" rel="noopener noreferrer"` : 'href="#community-main"'}><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><strong>bloclibre<span>.</span></strong><small>LE STUDIO LIBRE</small></a><nav aria-label="Navigation communauté"><a href="#ideas">Proposer une idée</a><a href="#support">Soutenir</a>${cfg.publicUrl ? `<a class="header-studio" href="${escape(cfg.publicUrl)}" target="_blank" rel="noopener noreferrer">Ouvrir le studio ${icon("arrow")}</a>` : ""}</nav></header>
+    <main id="community-main">
+      <section class="community-hero"><div><p class="eyebrow"><span></span>FAISONS GRANDIR BLOCLIBRE, ENSEMBLE</p><h1>Une idée vaut<br>déjà un <em>café.</em></h1><p class="hero-description">Le meilleur soutien, c’est de raconter ce qu’il vous manque.<br>Une petite friction, une grande envie : la suite du studio commence aussi avec vous.</p><div class="hero-actions"><a class="c-button primary" href="#ideas">${icon("idea")}Proposer une fonctionnalité ${icon("arrow")}</a><a class="hero-secondary" href="#support">Ou offrir un café ${icon("coffee")}</a></div><p class="hero-note">Libre et gratuit. Donner n’est jamais obligatoire pour proposer une idée.</p></div><div class="idea-illustration" aria-hidden="true"><div class="idea-orbit"></div><div class="floating-note note-one"><span>UNE PETITE ENVIE</span><b>Et si on pouvait…</b><i></i><i></i></div><div class="coffee-card">${icon("coffee")}<span>Vos idées<br>font le reste.</span><i>✳</i></div><div class="floating-note note-two"><span>À CONSTRUIRE ENSEMBLE</span>${icon("check")}<b>Plus utile. Plus libre.</b></div><span class="hand-star">✳</span></div></section>
+      <div class="community-values"><span>${icon("idea")}Les idées avant les dons</span><span>${icon("github")}Des échanges publics sur GitHub</span><span>${icon("heart")}Aucun service payant requis par le studio</span></div>
+      <section id="ideas" class="ideas-section"><div class="section-heading"><div><p class="eyebrow">01 · LES BONNES IDÉES N’ARRIVENT PAS TOUTES SEULES</p><h2>Qu’est-ce qu’on<br>améliore ensuite ?</h2></div><p>Décrivez ce que vous cherchez à faire, plutôt qu’une solution parfaite. On pourra en discuter sur GitHub.</p></div><div class="ideas-layout"><form id="idea-form" class="idea-form"><div class="form-heading"><span>${icon("idea")}</span><div><h3>Votre idée, en quelques mots.</h3><p>Un brouillon clair, que vous relirez avant de le publier.</p></div></div><div class="form-row"><label for="idea-kind">De quoi s’agit-il ?<select id="idea-kind" name="kind"><option value="feature">Nouvelle fonctionnalité</option><option value="improvement">Amélioration</option><option value="bug">Un bug à corriger</option><option value="accessibility">Accessibilité</option></select></label><label class="title-field" for="idea-title">Un titre simple<input id="idea-title" name="title" maxlength="100" required placeholder="Ex. Ajouter un bloc avant / après"></label></div><label for="idea-need">Quel besoin ou problème rencontrez-vous ? <span>*</span><textarea id="idea-need" name="need" rows="4" maxlength="1000" required placeholder="Aujourd’hui, quand j’essaie de…"></textarea></label><label for="idea-solution">Qu’aimeriez-vous pouvoir faire ? <small>Facultatif</small><textarea id="idea-solution" name="solution" rows="3" maxlength="1000" placeholder="Ce serait utile de pouvoir…"></textarea></label><label for="idea-context">Un exemple ou un contexte <small>Facultatif · public</small><input id="idea-context" name="context" maxlength="250" placeholder="Un cas d’usage, un navigateur, une URL publique…"></label><div class="privacy-note">${icon("github")}La proposition sera <strong>publique</strong> sur GitHub. Ne mettez ni mot de passe, ni token, ni donnée personnelle sensible.</div><div class="form-actions"><button class="c-button primary" id="submit-idea" type="submit" ${repo ? "" : "disabled"}>${icon("github")}Préparer sur GitHub ${icon("arrow")}</button><button class="copy-draft" id="copy-idea" type="button">${icon("copy")}Copier le brouillon</button></div><p class="form-explanation">${repo ? "Un compte GitHub est nécessaire pour publier. Ce formulaire ouvre une issue préremplie ; vous devrez la relire et la valider sur GitHub. Rien n’est envoyé automatiquement." : "Aucun dépôt n’est encore configuré. Le créateur peut renseigner son URL dans bloclibre.config.js. En attendant, le brouillon peut être copié : il n’est pas transmis."}</p><p class="form-status" id="idea-status" role="status" aria-live="polite"></p><a id="idea-fallback-link" class="fallback-link" target="_blank" rel="noopener noreferrer" hidden>Ouvrir le brouillon sur GitHub ↗</a></form><aside class="ideas-aside"><div class="follow-card"><span class="card-icon">${icon("github")}</span><p class="eyebrow">AVANT DE PROPOSER</p><h3>L’idée existe<br>peut-être déjà.</h3><p>Parcourez les demandes. Une réaction 👍 sur une idée existante aide à montrer ce qui vous serait utile.</p>${repo ? `<a class="c-button outline" href="${escape(repo)}/issues" target="_blank" rel="noopener noreferrer">Voir les demandes ${icon("arrow")}</a><small class="repo-label">${escape(repoLabel)}</small>` : '<span class="unconfigured-label">Lien GitHub pas encore configuré</span>'}</div><div class="how-card"><h3>Et après ?</h3><ol><li><b>01</b><span>Vous publiez votre proposition sur GitHub.</span></li><li><b>02</b><span>La discussion permet de préciser le besoin.</span></li><li><b>03</b><span>Les améliorations se construisent selon le temps et les contributions disponibles.</span></li></ol><p>Pas de vote fictif, pas de délai promis. Le suivi se fait dans les vraies discussions GitHub.</p></div></aside></div></section>
+      <section class="support-section" id="support"><div class="support-symbol">${icon("coffee")}<span>✳</span></div><div class="support-copy"><p class="eyebrow">02 · SI VOUS AVEZ ENVIE D’ALLER PLUS LOIN</p><h2>Un café pour la route ?</h2><p>Si bloclibre vous a fait gagner du temps, vous pouvez aussi soutenir ${creatorLink(cfg)}. C’est facultatif : vos idées restent les bienvenues, avec ou sans don.</p>${support ? `<a id="donation-link" class="c-button primary" href="${escape(support)}" target="_blank" rel="noopener noreferrer">${icon("coffee")}Offrir un café ${icon("arrow")}</a><small class="payment-note">Vous serez redirigé vers ${escape(new URL(support).hostname)}. Les montants, frais et conditions sont ceux de cette plateforme. Aucune carte ni transaction n’est traitée ici.</small>` : `<div class="donation-unavailable" role="note">${icon("coffee")}Le soutien financier n’est pas encore ouvert.<span>En attendant, une bonne idée est déjà un très beau merci.</span></div>`}</div></section>
+      <section class="community-closing"><p>Un outil libre est meilleur<br><em>quand il vous ressemble.</em></p><a href="#ideas">Raconter mon idée ${icon("arrow")}</a></section>
+    </main><footer class="page-footer"><span>bloclibre Studio · Libre, ouvert, sans abonnement.<br>Créé par ${creatorLink(cfg)}</span><span>Aucun paiement ni message envoyé à votre insu.</span><span>© ${new Date().getFullYear()} · MIT</span></footer>`;
+    const form = root.querySelector("#idea-form"),
+      status = root.querySelector("#idea-status"),
+      fallback = root.querySelector("#idea-fallback-link");
+    const values = () => Object.fromEntries(new FormData(form));
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      if (!repo || !form.reportValidity()) return;
+      const url = issueUrl(repo, values());
+      if (url.length > 8000) {
+        status.textContent =
+          "Le brouillon est trop long pour être transmis dans une URL. Copiez-le puis collez-le dans une nouvelle issue GitHub.";
+        fallback.href = `${repo}/issues/new`;
+        fallback.textContent = "Ouvrir une nouvelle issue vide sur GitHub ↗";
+        fallback.hidden = false;
+        return;
+      }
+      fallback.href = url;
+      fallback.textContent = "Ouvrir le brouillon sur GitHub ↗";
+      fallback.hidden = false;
+      const link = document.createElement("a");
+      link.href = url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      document.body.append(link);
+      link.click();
+      link.remove();
+      status.textContent =
+        "GitHub doit s’ouvrir avec votre brouillon. Connectez-vous, relisez-le puis cliquez sur le bouton de publication sur GitHub. Rien n’a été envoyé automatiquement.";
+    });
+    root.querySelector("#copy-idea").addEventListener("click", async () => {
+      const d = draft(values()),
+        ok = await copyText(`${d.title}\n\n${d.body}`);
+      status.textContent = ok
+        ? "Brouillon copié. Il reste à le publier sur GitHub pour qu’il soit reçu."
+        : "La copie n’est pas autorisée ici. Sélectionnez vos textes pour les conserver ; aucune proposition n’a été envoyée.";
+    });
+    if (window.parent !== window)
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape")
+          window.parent.postMessage({ type: "bloclibre:close-community" }, "*");
+      });
+    return cfg;
+  }
+  return {
+    escape,
+    creatorLink,
+    preferences,
+    resolve,
+    httpsUrl,
+    repositoryUrl,
+    inferRepository,
+    publicBase,
+    draft,
+    issueUrl,
+    mount,
+  };
+})();
+
+
+/* bloclibre Studio 2 — modèle multipage, composants et modèles. Licence MIT. */
 Object.assign(PATHS, {
   pages: '<path d="M14 2H5v20h14V7l-5-5Z"/><path d="M14 2v6h5M8 12h8m-8 4h6"/>',
   grid: '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
@@ -7283,10 +7836,12 @@ const STUDIO_DEFAULTS = {
   customCSS: "",
   lang: "fr",
   backToTop: false,
+  showSiteName: true,
+  showAttribution: true,
 };
 const STUDIO_LICENSE =
-  'MIT License\n\nCopyright (c) 2026 bloclibre contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n';
-const STUDIO_SITE_CSS = "/* Composants publics de bloclibre Studio. Licence MIT. */\n:root {\n  --bl-radius: 12px;\n  --bl-heading-font: var(--bl-font);\n}\n.bl-page {\n  overflow: clip;\n}\n.bl-heading {\n  font-family: var(--bl-heading-font);\n}\n.bl-navigation {\n  z-index: 20;\n}\n.bl-nav-toggle {\n  display: none;\n  border: 1px solid currentColor;\n  border-radius: 6px;\n  color: inherit;\n  background: none;\n  padding: 7px;\n  font: inherit;\n  line-height: 1;\n  cursor: pointer;\n}\n.bl-nav-toggle svg {\n  width: 21px;\n  height: 21px;\n  display: block;\n}\n.bl-nav-links a.bl-nav-active {\n  opacity: 1;\n  font-weight: 650;\n}\n.bl-navigation.bl-nav-sticky {\n  position: sticky !important;\n  top: 0;\n  backdrop-filter: blur(18px);\n  background: var(--bl-background);\n  border-bottom: 1px solid #899b7b20;\n}\n.bl-badge-inner {\n  display: inline-flex;\n  align-items: center;\n  gap: 8px;\n  font-size: inherit;\n  font-weight: 650;\n  line-height: 1.45;\n  letter-spacing: 1.4px;\n  text-transform: uppercase;\n  padding: 8px 13px;\n  border: 1px solid #879d752e;\n  border-radius: 30px;\n}\n.bl-badge-inner:before {\n  content: \"\";\n  height: 5px;\n  width: 5px;\n  background: var(--bl-accent);\n  border-radius: 50%;\n  flex-shrink: 0;\n}\n.bl-badge-soft {\n  background: color-mix(in srgb, var(--bl-accent) 7%, transparent);\n  color: inherit;\n}\n.bl-badge-outline {\n  border-color: currentColor;\n}\n.bl-buttons {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  gap: 12px;\n}\n.bl-buttons > .bl-button {\n  margin: 0 !important;\n  flex-shrink: 0;\n}\n.bl-project {\n  border: 1px solid #81957225;\n  border-radius: var(--bl-radius);\n  overflow: hidden;\n  background: color-mix(in srgb, var(--bl-background) 96%, var(--bl-text));\n  transition:\n    transform 0.2s,\n    box-shadow 0.2s;\n}\n.bl-project:hover {\n  transform: translateY(-4px);\n  box-shadow: 0 16px 36px #25332210;\n}\n.bl-project-img {\n  overflow: hidden;\n  background: #b6c6a1;\n}\n.bl-project-img img {\n  width: 100%;\n  height: 285px;\n  object-fit: cover;\n  transition: transform 0.5s;\n}\n.bl-project:hover img {\n  transform: scale(1.035);\n}\n.bl-project-body {\n  padding: 27px;\n}\n.bl-project-overline {\n  font-size: 9px;\n  letter-spacing: 1.5px;\n  font-weight: 650;\n  opacity: 0.53;\n  display: flex;\n  justify-content: space-between;\n  gap: 12px;\n}\n.bl-project h3 {\n  font-size: 23px;\n  letter-spacing: -1px;\n  line-height: 1.2;\n  margin: 16px 0 13px;\n}\n.bl-project h3 a {\n  text-decoration: none;\n}\n.bl-project p {\n  font-size: 14px;\n  line-height: 1.8;\n  opacity: 0.65;\n  margin: 0 0 20px;\n}\n.bl-tags {\n  display: flex;\n  align-items: center;\n  flex-wrap: wrap;\n  gap: 7px;\n}\n.bl-tag {\n  padding: 6px 10px;\n  border: 1px solid #80956c30;\n  border-radius: 5px;\n  font-size: 10px;\n  line-height: 1.3;\n  opacity: 0.75;\n}\n.bl-project-link {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  text-decoration: none;\n  font-size: 12px;\n  font-weight: 650;\n  margin-top: 25px;\n  padding-top: 17px;\n  border-top: 1px solid #81957225;\n}\n.bl-project-link span:last-child {\n  font-size: 21px;\n  font-weight: 400;\n}\n.bl-skills-tags {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 13px;\n}\n.bl-skills-tags > span {\n  font-size: 16px;\n  padding: 17px 22px;\n  border: 1px solid #81957230;\n  border-radius: 8px;\n  font-weight: 550;\n  background: color-mix(in srgb, var(--bl-accent) 4%, transparent);\n}\n.bl-skill {\n  margin-bottom: 23px;\n}\n.bl-skill-label {\n  display: flex;\n  justify-content: space-between;\n  font-size: 13px;\n  margin-bottom: 11px;\n}\n.bl-skill-label span:last-child {\n  opacity: 0.5;\n  font-size: 11px;\n}\n.bl-skill-track {\n  height: 5px;\n  border-radius: 4px;\n  background: #80966c20;\n  overflow: hidden;\n}\n.bl-skill-track > span {\n  display: block;\n  height: 100%;\n  background: var(--bl-accent);\n  border-radius: 4px;\n}\n.bl-timeline {\n  padding-left: 22px;\n}\n.bl-timeline-item {\n  padding: 0 0 33px 29px;\n  border-left: 1px solid #7b936140;\n  position: relative;\n}\n.bl-timeline-item:last-child {\n  padding-bottom: 0;\n}\n.bl-timeline-item:before {\n  content: \"\";\n  position: absolute;\n  left: -5px;\n  top: 0;\n  width: 9px;\n  height: 9px;\n  border-radius: 50%;\n  background: var(--bl-accent);\n  outline: 6px solid var(--bl-background);\n}\n.bl-timeline-date {\n  font-size: 10px;\n  letter-spacing: 0.8px;\n  opacity: 0.5;\n}\n.bl-timeline-item h3 {\n  margin: 9px 0;\n  font-size: 21px;\n  letter-spacing: -0.7px;\n  line-height: 1.25;\n}\n.bl-timeline-item p {\n  font-size: 14px;\n  line-height: 1.8;\n  opacity: 0.65;\n  margin: 0;\n  max-width: 630px;\n}\n.bl-social-links {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 9px;\n}\n.bl-social-links a {\n  display: flex;\n  align-items: center;\n  gap: 16px;\n  font-size: 12px;\n  text-decoration: none;\n  padding: 11px 15px;\n  border: 1px solid #7c956b40;\n  border-radius: 7px;\n}\n.bl-social-links a:hover {\n  background: #80966c15;\n}\n.bl-social-links.bl-social-minimal a {\n  border: 0;\n  padding-left: 0;\n  margin-right: 12px;\n}\n.bl-gallery-grid {\n  display: grid;\n  grid-template-columns: repeat(var(--gallery-cols, 3), minmax(0, 1fr));\n  gap: 16px;\n}\n.bl-gallery-grid figure {\n  margin: 0;\n  min-width: 0;\n}\n.bl-gallery-grid button {\n  padding: 0;\n  border: 0;\n  background: none;\n  width: 100%;\n  color: inherit;\n  cursor: zoom-in;\n  display: block;\n}\n.bl-gallery-grid img {\n  width: 100%;\n  object-fit: cover;\n}\n.bl-gallery-grid figcaption {\n  font-size: 11px;\n  opacity: 0.6;\n  margin-top: 9px;\n  line-height: 1.6;\n}\n.bl-empty-media {\n  background: #8aa16d10;\n  border: 1px dashed #8aa16d60;\n  border-radius: 10px;\n  padding: 65px 22px;\n  text-align: center;\n  font-size: 13px;\n  line-height: 1.8;\n  opacity: 0.6;\n}\n.bl-video video {\n  width: 100%;\n  display: block;\n  background: #17291f;\n  max-height: 680px;\n}\n.bl-video figcaption {\n  font-size: 12px;\n  opacity: 0.6;\n  margin-top: 10px;\n}\n.bl-embed-shell {\n  aspect-ratio: 16/9;\n  background: color-mix(in srgb, var(--bl-text) 8%, var(--bl-background));\n  overflow: hidden;\n}\n.bl-embed-shell iframe {\n  width: 100%;\n  height: 100%;\n  border: 0;\n  display: block;\n}\n.bl-embed-play {\n  width: 100%;\n  height: 100%;\n  border: 0;\n  background: none;\n  color: inherit;\n  font: inherit;\n  cursor: pointer;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  flex-direction: column;\n  gap: 14px;\n  padding: 25px;\n  text-align: center;\n}\n.bl-embed-play i {\n  height: 62px;\n  width: 62px;\n  background: var(--bl-accent);\n  color: var(--bl-on-accent);\n  border-radius: 50%;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  font-size: 20px;\n  font-style: normal;\n  padding-left: 4px;\n}\n.bl-embed-play strong {\n  font-size: 18px;\n  letter-spacing: -0.5px;\n}\n.bl-embed-play small {\n  font-size: 11px;\n  opacity: 0.5;\n  line-height: 1.6;\n}\n.bl-code {\n  background: #17251f !important;\n  color: #d9e9d0 !important;\n  border-radius: 12px;\n  overflow: hidden;\n  font-family: ui-monospace, Consolas, monospace;\n}\n.bl-code-head {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  padding: 15px 20px;\n  border-bottom: 1px solid #cbe4b418;\n  font-size: 10px;\n  color: #a4b99a;\n}\n.bl-code-head button {\n  background: #a2c28b15;\n  border: 1px solid #adc69625;\n  border-radius: 5px;\n  color: #c2d6b5;\n  padding: 6px 9px;\n  font: inherit;\n  cursor: pointer;\n}\n.bl-code pre {\n  padding: 23px;\n  margin: 0;\n  overflow: auto;\n  font-size: 13px;\n  line-height: 1.8;\n  white-space: pre;\n  tab-size: 2;\n}\n.bl-faq details {\n  border-bottom: 1px solid #7c956b40;\n  padding: 21px 0;\n}\n.bl-faq details:first-child {\n  border-top: 1px solid #7c956b40;\n}\n.bl-faq summary {\n  list-style: none;\n  cursor: pointer;\n  display: flex;\n  justify-content: space-between;\n  gap: 20px;\n  font-size: 16px;\n  font-weight: 600;\n  line-height: 1.5;\n}\n.bl-faq summary::-webkit-details-marker {\n  display: none;\n}\n.bl-faq summary:after {\n  content: \"+\";\n  font-size: 22px;\n  font-weight: 400;\n  opacity: 0.5;\n}\n.bl-faq details[open] summary:after {\n  content: \"−\";\n}\n.bl-faq details p {\n  font-size: 14px;\n  line-height: 1.9;\n  opacity: 0.65;\n  max-width: 790px;\n  margin: 16px 0 0;\n}\n.bl-tabs-list {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 6px;\n  border-bottom: 1px solid #7c956b30;\n  margin-bottom: 24px;\n}\n.bl-tabs-list button {\n  border: 0;\n  background: none;\n  color: inherit;\n  font: 600 13px var(--bl-font);\n  padding: 13px 18px;\n  border-bottom: 2px solid transparent;\n  opacity: 0.5;\n  cursor: pointer;\n}\n.bl-tabs-list button[aria-selected=\"true\"] {\n  border-bottom-color: var(--bl-accent);\n  opacity: 1;\n}\n.bl-tabs-panel {\n  font-size: 16px;\n  line-height: 1.9;\n  opacity: 0.75;\n}\n.bl-tabs-panel[hidden] {\n  display: none;\n}\n.bl-stat-value {\n  font-weight: 700;\n  letter-spacing: -3px;\n  line-height: 1.15;\n}\n.bl-stat-value small {\n  font-size: 0.52em;\n  letter-spacing: -1.2px;\n  margin-left: 3px;\n  opacity: 0.7;\n}\n.bl-stat p {\n  font-size: 12px;\n  line-height: 1.8;\n  opacity: 0.6;\n  max-width: 270px;\n  margin: 13px 0 0;\n}\n.bl-countdown-text {\n  font-size: 13px;\n  opacity: 0.55;\n  margin: 0 0 20px;\n}\n.bl-countdown-grid {\n  display: flex;\n  align-items: center;\n  gap: 15px;\n  flex-wrap: wrap;\n  font-size: 26px;\n}\n.bl-countdown-cell {\n  padding: 23px 26px;\n  background: #89a96c0d;\n  border: 1px solid #8a9d7a35;\n  border-radius: 10px;\n  min-width: 95px;\n  text-align: center;\n}\n.bl-countdown-cell strong {\n  font-size: 42px;\n  letter-spacing: -2px;\n  font-weight: 650;\n  line-height: 1.1;\n  display: block;\n  font-variant-numeric: tabular-nums;\n}\n.bl-countdown-cell small {\n  font-size: 9px;\n  text-transform: uppercase;\n  letter-spacing: 1.2px;\n  opacity: 0.5;\n  margin-top: 10px;\n  display: block;\n}\n.bl-pricing {\n  padding: 30px;\n  border: 1px solid #7c956b40;\n  background: color-mix(in srgb, var(--bl-background) 96%, var(--bl-text));\n  position: relative;\n}\n.bl-pricing-featured {\n  border-color: var(--bl-accent);\n  box-shadow: 0 0 0 1px var(--bl-accent);\n}\n.bl-pricing-label {\n  font-size: 9px;\n  font-weight: 650;\n  letter-spacing: 1px;\n  color: var(--bl-accent);\n  margin-bottom: 20px;\n}\n.bl-pricing h3 {\n  font-size: 22px;\n  letter-spacing: -0.8px;\n  margin: 0 0 25px;\n}\n.bl-pricing-price {\n  font-size: 42px;\n  font-weight: 650;\n  letter-spacing: -1.7px;\n  line-height: 1.15;\n}\n.bl-pricing-period {\n  font-size: 12px;\n  opacity: 0.5;\n  margin: 9px 0 25px;\n}\n.bl-pricing ul {\n  padding: 20px 0 0;\n  margin: 0 0 27px;\n  list-style: none;\n  border-top: 1px solid #7c956b30;\n}\n.bl-pricing li {\n  font-size: 13px;\n  line-height: 1.8;\n  margin-bottom: 10px;\n  display: flex;\n  gap: 10px;\n}\n.bl-pricing li:before {\n  content: \"✓\";\n  color: var(--bl-accent);\n}\n.bl-contact {\n  padding: 30px;\n  border: 1px solid #7c956b35;\n  border-radius: var(--bl-radius);\n  background: color-mix(in srgb, var(--bl-background) 97%, var(--bl-text));\n}\n.bl-contact h3 {\n  font-size: 25px;\n  margin: 0 0 27px;\n  letter-spacing: -0.8px;\n}\n.bl-contact label {\n  display: block;\n  font-size: 11px;\n  margin-bottom: 18px;\n  line-height: 1.6;\n}\n.bl-contact input,\n.bl-contact textarea {\n  width: 100%;\n  display: block;\n  font: 14px/1.6 var(--bl-font);\n  border: 1px solid #7c956b40;\n  background: var(--bl-background);\n  border-radius: 6px;\n  padding: 11px 12px;\n  color: inherit;\n  margin-top: 7px;\n}\n.bl-contact textarea {\n  resize: vertical;\n  min-height: 125px;\n}\n.bl-contact input:focus,\n.bl-contact textarea:focus {\n  outline: 2px solid var(--bl-accent);\n  outline-offset: 2px;\n}\n.bl-contact button {\n  cursor: pointer;\n  font-family: inherit;\n  font-size: 13px;\n  border-radius: 6px;\n}\n.bl-contact-notice {\n  font-size: 10px;\n  line-height: 1.8;\n  opacity: 0.5;\n  margin: 15px 0 0;\n}\n.bl-contact-direct {\n  font-size: 11px;\n  opacity: 0.7;\n  line-height: 1.8;\n  margin: 16px 0 0;\n}\n.bl-footer-inner {\n  max-width: var(--bl-width);\n  margin: 0 auto;\n}\n.bl-footer.bl-root {\n  width: 100%;\n  max-width: none;\n  padding-left: 44px;\n  padding-right: 44px;\n}\n.bl-footer-top {\n  display: flex;\n  align-items: flex-start;\n  justify-content: space-between;\n  gap: 30px;\n}\n.bl-footer-brand {\n  font-size: 29px;\n  font-weight: 750;\n  letter-spacing: -1.5px;\n  margin: 0 0 12px;\n}\n.bl-footer-tagline {\n  font-size: 12px;\n  opacity: 0.58;\n  line-height: 1.8;\n  max-width: 340px;\n}\n.bl-footer-links {\n  display: flex;\n  gap: 23px;\n  flex-wrap: wrap;\n  padding-top: 11px;\n}\n.bl-footer-links a {\n  font-size: 11px;\n  text-decoration: none;\n  opacity: 0.7;\n}\n.bl-footer-bottom {\n  border-top: 1px solid #7c956b30;\n  margin-top: 35px;\n  padding-top: 20px;\n  font-size: 10px;\n  opacity: 0.5;\n  display: flex;\n  justify-content: space-between;\n  gap: 20px;\n}\n.bl-back-top {\n  position: fixed;\n  bottom: 24px;\n  right: 24px;\n  z-index: 40;\n  border-radius: 50%;\n  width: 42px;\n  height: 42px;\n  background: var(--bl-accent);\n  color: var(--bl-on-accent);\n  text-decoration: none;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  font-size: 20px;\n  box-shadow: 0 4px 20px #102d1a18;\n}\n.bl-lightbox {\n  background: transparent;\n  border: 0;\n  padding: 35px;\n  max-width: 96vw;\n  max-height: 96dvh;\n  color: white;\n}\n.bl-lightbox::backdrop {\n  background: #09190eef;\n  backdrop-filter: blur(5px);\n}\n.bl-lightbox img {\n  max-height: 80dvh;\n  max-width: 90vw;\n  object-fit: contain;\n  border-radius: 5px;\n}\n.bl-lightbox p {\n  font: 12px/1.5 var(--bl-font);\n  opacity: 0.7;\n  text-align: center;\n}\n.bl-lightbox-close {\n  position: fixed;\n  top: 14px;\n  right: 22px;\n  width: 40px;\n  height: 40px;\n  font-size: 28px;\n  color: #fff;\n  border: 1px solid #fff4;\n  border-radius: 50%;\n  background: #ffffff12;\n  cursor: pointer;\n}\n.bl-js .bl-animate {\n  opacity: 0;\n  transition:\n    opacity 0.6s,\n    transform 0.6s;\n}\n.bl-js .bl-animate[data-bl-animation=\"rise\"] {\n  transform: translateY(24px);\n}\n.bl-js .bl-animate[data-bl-animation=\"zoom\"] {\n  transform: scale(0.96);\n}\n.bl-js .bl-animate.bl-visible {\n  opacity: 1;\n  transform: none;\n}\n.bl-skip-link {\n  position: fixed;\n  left: 15px;\n  top: -100px;\n  z-index: 1000;\n  background: var(--bl-accent);\n  color: var(--bl-on-accent);\n  padding: 12px 18px;\n  border-radius: 6px;\n  font: 13px var(--bl-font);\n}\n.bl-skip-link:focus {\n  top: 15px;\n}\n@media (min-width: 1001px) {\n  .bl-hide-desktop {\n    display: none !important;\n  }\n}\n@media (min-width: 701px) and (max-width: 1000px) {\n  .bl-hide-tablet {\n    display: none !important;\n  }\n  .bl-gallery-grid {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n  }\n  .bl-project-img img {\n    height: 230px;\n  }\n}\n@media (max-width: 700px) {\n  .bl-hide-mobile {\n    display: none !important;\n  }\n  .bl-navigation .bl-nav-inner {\n    align-items: center;\n    position: relative;\n    flex-wrap: wrap;\n    gap: 0;\n  }\n  .bl-nav-toggle {\n    display: inline-flex;\n  }\n  .bl-js .bl-nav-links {\n    display: none;\n    width: 100%;\n    padding-top: 22px;\n    padding-bottom: 5px;\n    gap: 18px;\n  }\n  .bl-js .bl-nav-links.bl-menu-open {\n    display: flex;\n    flex-direction: column;\n    align-items: stretch;\n  }\n  .bl-nav-links {\n    margin-top: 12px;\n  }\n  .bl-nav-links a {\n    font-size: 13px;\n  }\n  .bl-nav-links a:last-child {\n    align-self: flex-start;\n  }\n  .bl-buttons {\n    gap: 10px !important;\n  }\n  .bl-buttons > .bl-button .bl-cta {\n    font-size: 12px !important;\n  }\n  .bl-project-img img {\n    height: 240px;\n  }\n  .bl-project-body {\n    padding: 23px;\n  }\n  .bl-project h3 {\n    font-size: 22px;\n  }\n  .bl-gallery-grid {\n    grid-template-columns: 1fr !important;\n  }\n  .bl-gallery-grid img {\n    max-height: 350px;\n  }\n  .bl-stat-value {\n    font-size: 48px !important;\n  }\n  .bl-stat p {\n    max-width: none;\n  }\n  .bl-countdown-grid {\n    gap: 8px;\n  }\n  .bl-countdown-cell {\n    min-width: 64px;\n    padding: 17px 12px;\n    flex: 1;\n  }\n  .bl-countdown-cell strong {\n    font-size: 30px;\n  }\n  .bl-countdown-cell small {\n    font-size: 7px;\n    letter-spacing: 0.5px;\n  }\n  .bl-pricing {\n    padding: 25px;\n  }\n  .bl-contact {\n    padding: 23px;\n  }\n  .bl-contact h3 {\n    font-size: 22px;\n  }\n  .bl-skills-tags {\n    gap: 9px;\n  }\n  .bl-skills-tags > span {\n    padding: 13px 17px;\n    font-size: 13px;\n  }\n  .bl-footer.bl-root {\n    padding-left: 20px;\n    padding-right: 20px;\n  }\n  .bl-footer-top {\n    flex-direction: column;\n    gap: 15px;\n  }\n  .bl-footer-links {\n    gap: 20px;\n    padding-top: 0;\n  }\n  .bl-footer-bottom {\n    margin-top: 25px;\n    flex-wrap: wrap;\n    line-height: 1.7;\n  }\n  .bl-faq summary {\n    font-size: 15px;\n  }\n  .bl-tabs-list button {\n    font-size: 11px;\n    padding: 11px 12px;\n  }\n  .bl-embed-play i {\n    height: 48px;\n    width: 48px;\n    font-size: 16px;\n  }\n  .bl-embed-play strong {\n    font-size: 15px;\n  }\n  .bl-embed-play small {\n    font-size: 9px;\n  }\n  .bl-code pre {\n    font-size: 11px;\n    padding: 18px;\n  }\n  .bl-lightbox {\n    padding: 15px;\n  }\n  .bl-timeline-item {\n    padding-left: 22px;\n  }\n  .bl-timeline-item h3 {\n    font-size: 19px;\n  }\n}\n@media (prefers-reduced-motion: reduce) {\n  .bl-js .bl-animate {\n    opacity: 1 !important;\n    transform: none !important;\n    transition: none !important;\n  }\n  .bl-project:hover,\n  .bl-project:hover img {\n    transform: none;\n  }\n}\n\n.bl-file-link {\n  display: flex;\n  gap: 15px;\n  align-items: center;\n  padding: 20px 23px;\n  border: 1px solid #7c956b40;\n  border-radius: 10px;\n  text-decoration: none;\n  background: color-mix(in srgb, var(--bl-accent) 4%, transparent);\n}\n.bl-file-symbol {\n  height: 39px;\n  width: 39px;\n  border-radius: 50%;\n  background: var(--bl-accent);\n  color: var(--bl-on-accent);\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  font-size: 20px;\n  flex-shrink: 0;\n}\n.bl-file-link > span:nth-child(2) {\n  flex: 1;\n  min-width: 0;\n}\n.bl-file-link strong {\n  font-size: 14px;\n  font-weight: 600;\n  display: block;\n}\n.bl-file-link small {\n  font-size: 10px;\n  opacity: 0.5;\n  display: block;\n  margin-top: 8px;\n  overflow-wrap: anywhere;\n}\n.bl-file-link > i {\n  font-style: normal;\n  font-size: 23px;\n  opacity: 0.5;\n}\n.bl-file-link:hover {\n  border-color: var(--bl-accent);\n}\n\n.bl-page {\n  overflow: clip;\n}\n.bl-file-link:focus-visible,\n.bl-nav-toggle:focus-visible {\n  outline: 2px solid var(--bl-accent);\n  outline-offset: 4px;\n}\n\n/* Navigation accessible et contenu des onglets lisible même sans script. */\n@media (max-width: 700px) {\n  .bl-nav-toggle {\n    display: none;\n  }\n  .bl-js .bl-nav-toggle {\n    display: inline-flex;\n  }\n  .bl-editor .bl-nav-links {\n    width: 100%;\n    padding-top: 14px;\n  }\n}\n.bl-tabs-panel:not([hidden]) + .bl-tabs-panel:not([hidden]) {\n  margin-top: 20px;\n}\n";
+  'MIT License\n\nCopyright (c) 2026 Joavant (https://joavant.github.io/portfolio/)\nCopyright (c) 2026 bloclibre contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the "Software"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n';
+const STUDIO_SITE_CSS = "/* Composants publics de bloclibre Studio. Licence MIT. */\n:root {\n  --bl-radius: 12px;\n  --bl-heading-font: var(--bl-font);\n}\n.bl-page {\n  overflow: clip;\n}\n.bl-site-signature {\n  color: var(--bl-text);\n  background: var(--bl-background);\n  border-top: 1px solid color-mix(in srgb, var(--bl-text) 13%, transparent);\n  padding: 22px 44px;\n  font: 12px/1.8 var(--bl-font);\n}\n.bl-site-signature-inner {\n  max-width: var(--bl-width);\n  margin: 0 auto;\n  display: flex;\n  flex-wrap: wrap;\n  align-items: baseline;\n  gap: 7px 13px;\n}\n.bl-site-name {\n  font-weight: 600;\n  overflow-wrap: anywhere;\n}\n.bl-site-attribution {\n  color: inherit;\n  font-size: 11px;\n  text-decoration: none;\n  opacity: 0.75;\n}\na.bl-site-attribution:hover {\n  opacity: 1;\n  text-decoration: underline;\n  text-underline-offset: 4px;\n}\na.bl-site-attribution:focus-visible {\n  outline: 2px solid var(--bl-accent);\n  outline-offset: 5px;\n  border-radius: 2px;\n}\n.bl-site-attribution strong {\n  font-weight: 600;\n}\n.bl-signature-dot {\n  opacity: 0.4;\n}\n.bl-editor [data-site-signature] {\n  cursor: pointer;\n}\n.bl-editor [data-site-signature]:hover {\n  outline: 1px dashed var(--bl-accent);\n  outline-offset: -5px;\n}\n@media (max-width: 700px) {\n  .bl-site-signature {\n    padding: 19px 20px;\n  }\n  .bl-site-signature-inner {\n    gap: 4px 10px;\n  }\n}\n.bl-heading {\n  font-family: var(--bl-heading-font);\n}\n.bl-navigation {\n  z-index: 20;\n}\n.bl-nav-toggle {\n  display: none;\n  border: 1px solid currentColor;\n  border-radius: 6px;\n  color: inherit;\n  background: none;\n  padding: 7px;\n  font: inherit;\n  line-height: 1;\n  cursor: pointer;\n}\n.bl-nav-toggle svg {\n  width: 21px;\n  height: 21px;\n  display: block;\n}\n.bl-nav-links a.bl-nav-active {\n  opacity: 1;\n  font-weight: 650;\n}\n.bl-navigation.bl-nav-sticky {\n  position: sticky !important;\n  top: 0;\n  backdrop-filter: blur(18px);\n  background: var(--bl-background);\n  border-bottom: 1px solid #899b7b20;\n}\n.bl-badge-inner {\n  display: inline-flex;\n  align-items: center;\n  gap: 8px;\n  font-size: inherit;\n  font-weight: 650;\n  line-height: 1.45;\n  letter-spacing: 1.4px;\n  text-transform: uppercase;\n  padding: 8px 13px;\n  border: 1px solid #879d752e;\n  border-radius: 30px;\n}\n.bl-badge-inner:before {\n  content: \"\";\n  height: 5px;\n  width: 5px;\n  background: var(--bl-accent);\n  border-radius: 50%;\n  flex-shrink: 0;\n}\n.bl-badge-soft {\n  background: color-mix(in srgb, var(--bl-accent) 7%, transparent);\n  color: inherit;\n}\n.bl-badge-outline {\n  border-color: currentColor;\n}\n.bl-buttons {\n  display: flex;\n  flex-wrap: wrap;\n  align-items: center;\n  gap: 12px;\n}\n.bl-buttons > .bl-button {\n  margin: 0 !important;\n  flex-shrink: 0;\n}\n.bl-project {\n  border: 1px solid #81957225;\n  border-radius: var(--bl-radius);\n  overflow: hidden;\n  background: color-mix(in srgb, var(--bl-background) 96%, var(--bl-text));\n  transition:\n    transform 0.2s,\n    box-shadow 0.2s;\n}\n.bl-project:hover {\n  transform: translateY(-4px);\n  box-shadow: 0 16px 36px #25332210;\n}\n.bl-project-img {\n  overflow: hidden;\n  background: #b6c6a1;\n}\n.bl-project-img img {\n  width: 100%;\n  height: 285px;\n  object-fit: cover;\n  transition: transform 0.5s;\n}\n.bl-project:hover img {\n  transform: scale(1.035);\n}\n.bl-project-body {\n  padding: 27px;\n}\n.bl-project-overline {\n  font-size: 9px;\n  letter-spacing: 1.5px;\n  font-weight: 650;\n  opacity: 0.53;\n  display: flex;\n  justify-content: space-between;\n  gap: 12px;\n}\n.bl-project h3 {\n  font-size: 23px;\n  letter-spacing: -1px;\n  line-height: 1.2;\n  margin: 16px 0 13px;\n}\n.bl-project h3 a {\n  text-decoration: none;\n}\n.bl-project p {\n  font-size: 14px;\n  line-height: 1.8;\n  opacity: 0.65;\n  margin: 0 0 20px;\n}\n.bl-tags {\n  display: flex;\n  align-items: center;\n  flex-wrap: wrap;\n  gap: 7px;\n}\n.bl-tag {\n  padding: 6px 10px;\n  border: 1px solid #80956c30;\n  border-radius: 5px;\n  font-size: 10px;\n  line-height: 1.3;\n  opacity: 0.75;\n}\n.bl-project-link {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  text-decoration: none;\n  font-size: 12px;\n  font-weight: 650;\n  margin-top: 25px;\n  padding-top: 17px;\n  border-top: 1px solid #81957225;\n}\n.bl-project-link span:last-child {\n  font-size: 21px;\n  font-weight: 400;\n}\n.bl-skills-tags {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 13px;\n}\n.bl-skills-tags > span {\n  font-size: 16px;\n  padding: 17px 22px;\n  border: 1px solid #81957230;\n  border-radius: 8px;\n  font-weight: 550;\n  background: color-mix(in srgb, var(--bl-accent) 4%, transparent);\n}\n.bl-skill {\n  margin-bottom: 23px;\n}\n.bl-skill-label {\n  display: flex;\n  justify-content: space-between;\n  font-size: 13px;\n  margin-bottom: 11px;\n}\n.bl-skill-label span:last-child {\n  opacity: 0.5;\n  font-size: 11px;\n}\n.bl-skill-track {\n  height: 5px;\n  border-radius: 4px;\n  background: #80966c20;\n  overflow: hidden;\n}\n.bl-skill-track > span {\n  display: block;\n  height: 100%;\n  background: var(--bl-accent);\n  border-radius: 4px;\n}\n.bl-timeline {\n  padding-left: 22px;\n}\n.bl-timeline-item {\n  padding: 0 0 33px 29px;\n  border-left: 1px solid #7b936140;\n  position: relative;\n}\n.bl-timeline-item:last-child {\n  padding-bottom: 0;\n}\n.bl-timeline-item:before {\n  content: \"\";\n  position: absolute;\n  left: -5px;\n  top: 0;\n  width: 9px;\n  height: 9px;\n  border-radius: 50%;\n  background: var(--bl-accent);\n  outline: 6px solid var(--bl-background);\n}\n.bl-timeline-date {\n  font-size: 10px;\n  letter-spacing: 0.8px;\n  opacity: 0.5;\n}\n.bl-timeline-item h3 {\n  margin: 9px 0;\n  font-size: 21px;\n  letter-spacing: -0.7px;\n  line-height: 1.25;\n}\n.bl-timeline-item p {\n  font-size: 14px;\n  line-height: 1.8;\n  opacity: 0.65;\n  margin: 0;\n  max-width: 630px;\n}\n.bl-social-links {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 9px;\n}\n.bl-social-links a {\n  display: flex;\n  align-items: center;\n  gap: 16px;\n  font-size: 12px;\n  text-decoration: none;\n  padding: 11px 15px;\n  border: 1px solid #7c956b40;\n  border-radius: 7px;\n}\n.bl-social-links a:hover {\n  background: #80966c15;\n}\n.bl-social-links.bl-social-minimal a {\n  border: 0;\n  padding-left: 0;\n  margin-right: 12px;\n}\n.bl-gallery-grid {\n  display: grid;\n  grid-template-columns: repeat(var(--gallery-cols, 3), minmax(0, 1fr));\n  gap: 16px;\n}\n.bl-gallery-grid figure {\n  margin: 0;\n  min-width: 0;\n}\n.bl-gallery-grid button {\n  padding: 0;\n  border: 0;\n  background: none;\n  width: 100%;\n  color: inherit;\n  cursor: zoom-in;\n  display: block;\n}\n.bl-gallery-grid img {\n  width: 100%;\n  object-fit: cover;\n}\n.bl-gallery-grid figcaption {\n  font-size: 11px;\n  opacity: 0.6;\n  margin-top: 9px;\n  line-height: 1.6;\n}\n.bl-empty-media {\n  background: #8aa16d10;\n  border: 1px dashed #8aa16d60;\n  border-radius: 10px;\n  padding: 65px 22px;\n  text-align: center;\n  font-size: 13px;\n  line-height: 1.8;\n  opacity: 0.6;\n}\n.bl-video video {\n  width: 100%;\n  display: block;\n  background: #17291f;\n  max-height: 680px;\n}\n.bl-video figcaption {\n  font-size: 12px;\n  opacity: 0.6;\n  margin-top: 10px;\n}\n.bl-embed-shell {\n  aspect-ratio: 16/9;\n  background: color-mix(in srgb, var(--bl-text) 8%, var(--bl-background));\n  overflow: hidden;\n}\n.bl-embed-shell iframe {\n  width: 100%;\n  height: 100%;\n  border: 0;\n  display: block;\n}\n.bl-embed-play {\n  width: 100%;\n  height: 100%;\n  border: 0;\n  background: none;\n  color: inherit;\n  font: inherit;\n  cursor: pointer;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  flex-direction: column;\n  gap: 14px;\n  padding: 25px;\n  text-align: center;\n}\n.bl-embed-play i {\n  height: 62px;\n  width: 62px;\n  background: var(--bl-accent);\n  color: var(--bl-on-accent);\n  border-radius: 50%;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  font-size: 20px;\n  font-style: normal;\n  padding-left: 4px;\n}\n.bl-embed-play strong {\n  font-size: 18px;\n  letter-spacing: -0.5px;\n}\n.bl-embed-play small {\n  font-size: 11px;\n  opacity: 0.5;\n  line-height: 1.6;\n}\n.bl-code {\n  background: #17251f !important;\n  color: #d9e9d0 !important;\n  border-radius: 12px;\n  overflow: hidden;\n  font-family: ui-monospace, Consolas, monospace;\n}\n.bl-code-head {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  padding: 15px 20px;\n  border-bottom: 1px solid #cbe4b418;\n  font-size: 10px;\n  color: #a4b99a;\n}\n.bl-code-head button {\n  background: #a2c28b15;\n  border: 1px solid #adc69625;\n  border-radius: 5px;\n  color: #c2d6b5;\n  padding: 6px 9px;\n  font: inherit;\n  cursor: pointer;\n}\n.bl-code pre {\n  padding: 23px;\n  margin: 0;\n  overflow: auto;\n  font-size: 13px;\n  line-height: 1.8;\n  white-space: pre;\n  tab-size: 2;\n}\n.bl-faq details {\n  border-bottom: 1px solid #7c956b40;\n  padding: 21px 0;\n}\n.bl-faq details:first-child {\n  border-top: 1px solid #7c956b40;\n}\n.bl-faq summary {\n  list-style: none;\n  cursor: pointer;\n  display: flex;\n  justify-content: space-between;\n  gap: 20px;\n  font-size: 16px;\n  font-weight: 600;\n  line-height: 1.5;\n}\n.bl-faq summary::-webkit-details-marker {\n  display: none;\n}\n.bl-faq summary:after {\n  content: \"+\";\n  font-size: 22px;\n  font-weight: 400;\n  opacity: 0.5;\n}\n.bl-faq details[open] summary:after {\n  content: \"−\";\n}\n.bl-faq details p {\n  font-size: 14px;\n  line-height: 1.9;\n  opacity: 0.65;\n  max-width: 790px;\n  margin: 16px 0 0;\n}\n.bl-tabs-list {\n  display: flex;\n  flex-wrap: wrap;\n  gap: 6px;\n  border-bottom: 1px solid #7c956b30;\n  margin-bottom: 24px;\n}\n.bl-tabs-list button {\n  border: 0;\n  background: none;\n  color: inherit;\n  font: 600 13px var(--bl-font);\n  padding: 13px 18px;\n  border-bottom: 2px solid transparent;\n  opacity: 0.5;\n  cursor: pointer;\n}\n.bl-tabs-list button[aria-selected=\"true\"] {\n  border-bottom-color: var(--bl-accent);\n  opacity: 1;\n}\n.bl-tabs-panel {\n  font-size: 16px;\n  line-height: 1.9;\n  opacity: 0.75;\n}\n.bl-tabs-panel[hidden] {\n  display: none;\n}\n.bl-stat-value {\n  font-weight: 700;\n  letter-spacing: -3px;\n  line-height: 1.15;\n}\n.bl-stat-value small {\n  font-size: 0.52em;\n  letter-spacing: -1.2px;\n  margin-left: 3px;\n  opacity: 0.7;\n}\n.bl-stat p {\n  font-size: 12px;\n  line-height: 1.8;\n  opacity: 0.6;\n  max-width: 270px;\n  margin: 13px 0 0;\n}\n.bl-countdown-text {\n  font-size: 13px;\n  opacity: 0.55;\n  margin: 0 0 20px;\n}\n.bl-countdown-grid {\n  display: flex;\n  align-items: center;\n  gap: 15px;\n  flex-wrap: wrap;\n  font-size: 26px;\n}\n.bl-countdown-cell {\n  padding: 23px 26px;\n  background: #89a96c0d;\n  border: 1px solid #8a9d7a35;\n  border-radius: 10px;\n  min-width: 95px;\n  text-align: center;\n}\n.bl-countdown-cell strong {\n  font-size: 42px;\n  letter-spacing: -2px;\n  font-weight: 650;\n  line-height: 1.1;\n  display: block;\n  font-variant-numeric: tabular-nums;\n}\n.bl-countdown-cell small {\n  font-size: 9px;\n  text-transform: uppercase;\n  letter-spacing: 1.2px;\n  opacity: 0.5;\n  margin-top: 10px;\n  display: block;\n}\n.bl-pricing {\n  padding: 30px;\n  border: 1px solid #7c956b40;\n  background: color-mix(in srgb, var(--bl-background) 96%, var(--bl-text));\n  position: relative;\n}\n.bl-pricing-featured {\n  border-color: var(--bl-accent);\n  box-shadow: 0 0 0 1px var(--bl-accent);\n}\n.bl-pricing-label {\n  font-size: 9px;\n  font-weight: 650;\n  letter-spacing: 1px;\n  color: var(--bl-accent);\n  margin-bottom: 20px;\n}\n.bl-pricing h3 {\n  font-size: 22px;\n  letter-spacing: -0.8px;\n  margin: 0 0 25px;\n}\n.bl-pricing-price {\n  font-size: 42px;\n  font-weight: 650;\n  letter-spacing: -1.7px;\n  line-height: 1.15;\n}\n.bl-pricing-period {\n  font-size: 12px;\n  opacity: 0.5;\n  margin: 9px 0 25px;\n}\n.bl-pricing ul {\n  padding: 20px 0 0;\n  margin: 0 0 27px;\n  list-style: none;\n  border-top: 1px solid #7c956b30;\n}\n.bl-pricing li {\n  font-size: 13px;\n  line-height: 1.8;\n  margin-bottom: 10px;\n  display: flex;\n  gap: 10px;\n}\n.bl-pricing li:before {\n  content: \"✓\";\n  color: var(--bl-accent);\n}\n.bl-contact {\n  padding: 30px;\n  border: 1px solid #7c956b35;\n  border-radius: var(--bl-radius);\n  background: color-mix(in srgb, var(--bl-background) 97%, var(--bl-text));\n}\n.bl-contact h3 {\n  font-size: 25px;\n  margin: 0 0 27px;\n  letter-spacing: -0.8px;\n}\n.bl-contact label {\n  display: block;\n  font-size: 11px;\n  margin-bottom: 18px;\n  line-height: 1.6;\n}\n.bl-contact input,\n.bl-contact textarea {\n  width: 100%;\n  display: block;\n  font: 14px/1.6 var(--bl-font);\n  border: 1px solid #7c956b40;\n  background: var(--bl-background);\n  border-radius: 6px;\n  padding: 11px 12px;\n  color: inherit;\n  margin-top: 7px;\n}\n.bl-contact textarea {\n  resize: vertical;\n  min-height: 125px;\n}\n.bl-contact input:focus,\n.bl-contact textarea:focus {\n  outline: 2px solid var(--bl-accent);\n  outline-offset: 2px;\n}\n.bl-contact button {\n  cursor: pointer;\n  font-family: inherit;\n  font-size: 13px;\n  border-radius: 6px;\n}\n.bl-contact-notice {\n  font-size: 10px;\n  line-height: 1.8;\n  opacity: 0.5;\n  margin: 15px 0 0;\n}\n.bl-contact-direct {\n  font-size: 11px;\n  opacity: 0.7;\n  line-height: 1.8;\n  margin: 16px 0 0;\n}\n.bl-footer-inner {\n  max-width: var(--bl-width);\n  margin: 0 auto;\n}\n.bl-footer.bl-root {\n  width: 100%;\n  max-width: none;\n  padding-left: 44px;\n  padding-right: 44px;\n}\n.bl-footer-top {\n  display: flex;\n  align-items: flex-start;\n  justify-content: space-between;\n  gap: 30px;\n}\n.bl-footer-brand {\n  font-size: 29px;\n  font-weight: 750;\n  letter-spacing: -1.5px;\n  margin: 0 0 12px;\n}\n.bl-footer-tagline {\n  font-size: 12px;\n  opacity: 0.58;\n  line-height: 1.8;\n  max-width: 340px;\n}\n.bl-footer-links {\n  display: flex;\n  gap: 23px;\n  flex-wrap: wrap;\n  padding-top: 11px;\n}\n.bl-footer-links a {\n  font-size: 11px;\n  text-decoration: none;\n  opacity: 0.7;\n}\n.bl-footer-bottom {\n  border-top: 1px solid #7c956b30;\n  margin-top: 35px;\n  padding-top: 20px;\n  font-size: 10px;\n  opacity: 0.5;\n  display: flex;\n  justify-content: space-between;\n  gap: 20px;\n}\n.bl-back-top {\n  position: fixed;\n  bottom: 24px;\n  right: 24px;\n  z-index: 40;\n  border-radius: 50%;\n  width: 42px;\n  height: 42px;\n  background: var(--bl-accent);\n  color: var(--bl-on-accent);\n  text-decoration: none;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  font-size: 20px;\n  box-shadow: 0 4px 20px #102d1a18;\n}\n.bl-lightbox {\n  background: transparent;\n  border: 0;\n  padding: 35px;\n  max-width: 96vw;\n  max-height: 96dvh;\n  color: white;\n}\n.bl-lightbox::backdrop {\n  background: #09190eef;\n  backdrop-filter: blur(5px);\n}\n.bl-lightbox img {\n  max-height: 80dvh;\n  max-width: 90vw;\n  object-fit: contain;\n  border-radius: 5px;\n}\n.bl-lightbox p {\n  font: 12px/1.5 var(--bl-font);\n  opacity: 0.7;\n  text-align: center;\n}\n.bl-lightbox-close {\n  position: fixed;\n  top: 14px;\n  right: 22px;\n  width: 40px;\n  height: 40px;\n  font-size: 28px;\n  color: #fff;\n  border: 1px solid #fff4;\n  border-radius: 50%;\n  background: #ffffff12;\n  cursor: pointer;\n}\n.bl-js .bl-animate {\n  opacity: 0;\n  transition:\n    opacity 0.6s,\n    transform 0.6s;\n}\n.bl-js .bl-animate[data-bl-animation=\"rise\"] {\n  transform: translateY(24px);\n}\n.bl-js .bl-animate[data-bl-animation=\"zoom\"] {\n  transform: scale(0.96);\n}\n.bl-js .bl-animate.bl-visible {\n  opacity: 1;\n  transform: none;\n}\n.bl-skip-link {\n  position: fixed;\n  left: 15px;\n  top: -100px;\n  z-index: 1000;\n  background: var(--bl-accent);\n  color: var(--bl-on-accent);\n  padding: 12px 18px;\n  border-radius: 6px;\n  font: 13px var(--bl-font);\n}\n.bl-skip-link:focus {\n  top: 15px;\n}\n@media (min-width: 1001px) {\n  .bl-hide-desktop {\n    display: none !important;\n  }\n}\n@media (min-width: 701px) and (max-width: 1000px) {\n  .bl-hide-tablet {\n    display: none !important;\n  }\n  .bl-gallery-grid {\n    grid-template-columns: repeat(2, minmax(0, 1fr));\n  }\n  .bl-project-img img {\n    height: 230px;\n  }\n}\n@media (max-width: 700px) {\n  .bl-hide-mobile {\n    display: none !important;\n  }\n  .bl-navigation .bl-nav-inner {\n    align-items: center;\n    position: relative;\n    flex-wrap: wrap;\n    gap: 0;\n  }\n  .bl-nav-toggle {\n    display: inline-flex;\n  }\n  .bl-js .bl-nav-links {\n    display: none;\n    width: 100%;\n    padding-top: 22px;\n    padding-bottom: 5px;\n    gap: 18px;\n  }\n  .bl-js .bl-nav-links.bl-menu-open {\n    display: flex;\n    flex-direction: column;\n    align-items: stretch;\n  }\n  .bl-nav-links {\n    margin-top: 12px;\n  }\n  .bl-nav-links a {\n    font-size: 13px;\n  }\n  .bl-nav-links a:last-child {\n    align-self: flex-start;\n  }\n  .bl-buttons {\n    gap: 10px !important;\n  }\n  .bl-buttons > .bl-button .bl-cta {\n    font-size: 12px !important;\n  }\n  .bl-project-img img {\n    height: 240px;\n  }\n  .bl-project-body {\n    padding: 23px;\n  }\n  .bl-project h3 {\n    font-size: 22px;\n  }\n  .bl-gallery-grid {\n    grid-template-columns: 1fr !important;\n  }\n  .bl-gallery-grid img {\n    max-height: 350px;\n  }\n  .bl-stat-value {\n    font-size: 48px !important;\n  }\n  .bl-stat p {\n    max-width: none;\n  }\n  .bl-countdown-grid {\n    gap: 8px;\n  }\n  .bl-countdown-cell {\n    min-width: 64px;\n    padding: 17px 12px;\n    flex: 1;\n  }\n  .bl-countdown-cell strong {\n    font-size: 30px;\n  }\n  .bl-countdown-cell small {\n    font-size: 7px;\n    letter-spacing: 0.5px;\n  }\n  .bl-pricing {\n    padding: 25px;\n  }\n  .bl-contact {\n    padding: 23px;\n  }\n  .bl-contact h3 {\n    font-size: 22px;\n  }\n  .bl-skills-tags {\n    gap: 9px;\n  }\n  .bl-skills-tags > span {\n    padding: 13px 17px;\n    font-size: 13px;\n  }\n  .bl-footer.bl-root {\n    padding-left: 20px;\n    padding-right: 20px;\n  }\n  .bl-footer-top {\n    flex-direction: column;\n    gap: 15px;\n  }\n  .bl-footer-links {\n    gap: 20px;\n    padding-top: 0;\n  }\n  .bl-footer-bottom {\n    margin-top: 25px;\n    flex-wrap: wrap;\n    line-height: 1.7;\n  }\n  .bl-faq summary {\n    font-size: 15px;\n  }\n  .bl-tabs-list button {\n    font-size: 11px;\n    padding: 11px 12px;\n  }\n  .bl-embed-play i {\n    height: 48px;\n    width: 48px;\n    font-size: 16px;\n  }\n  .bl-embed-play strong {\n    font-size: 15px;\n  }\n  .bl-embed-play small {\n    font-size: 9px;\n  }\n  .bl-code pre {\n    font-size: 11px;\n    padding: 18px;\n  }\n  .bl-lightbox {\n    padding: 15px;\n  }\n  .bl-timeline-item {\n    padding-left: 22px;\n  }\n  .bl-timeline-item h3 {\n    font-size: 19px;\n  }\n}\n@media (prefers-reduced-motion: reduce) {\n  .bl-js .bl-animate {\n    opacity: 1 !important;\n    transform: none !important;\n    transition: none !important;\n  }\n  .bl-project:hover,\n  .bl-project:hover img {\n    transform: none;\n  }\n}\n\n.bl-file-link {\n  display: flex;\n  gap: 15px;\n  align-items: center;\n  padding: 20px 23px;\n  border: 1px solid #7c956b40;\n  border-radius: 10px;\n  text-decoration: none;\n  background: color-mix(in srgb, var(--bl-accent) 4%, transparent);\n}\n.bl-file-symbol {\n  height: 39px;\n  width: 39px;\n  border-radius: 50%;\n  background: var(--bl-accent);\n  color: var(--bl-on-accent);\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  font-size: 20px;\n  flex-shrink: 0;\n}\n.bl-file-link > span:nth-child(2) {\n  flex: 1;\n  min-width: 0;\n}\n.bl-file-link strong {\n  font-size: 14px;\n  font-weight: 600;\n  display: block;\n}\n.bl-file-link small {\n  font-size: 10px;\n  opacity: 0.5;\n  display: block;\n  margin-top: 8px;\n  overflow-wrap: anywhere;\n}\n.bl-file-link > i {\n  font-style: normal;\n  font-size: 23px;\n  opacity: 0.5;\n}\n.bl-file-link:hover {\n  border-color: var(--bl-accent);\n}\n\n.bl-page {\n  overflow: clip;\n}\n.bl-file-link:focus-visible,\n.bl-nav-toggle:focus-visible {\n  outline: 2px solid var(--bl-accent);\n  outline-offset: 4px;\n}\n\n/* Navigation accessible et contenu des onglets lisible même sans script. */\n@media (max-width: 700px) {\n  .bl-nav-toggle {\n    display: none;\n  }\n  .bl-js .bl-nav-toggle {\n    display: inline-flex;\n  }\n  .bl-editor .bl-nav-links {\n    width: 100%;\n    padding-top: 14px;\n  }\n}\n.bl-tabs-panel:not([hidden]) + .bl-tabs-panel:not([hidden]) {\n  margin-top: 20px;\n}\n";
 const STUDIO_RUNTIME = "/* Interactions des sites exportés avec bloclibre Studio · Licence MIT · Zéro dépendance. */\n(() => {\n  \"use strict\";\n  const $ = (s, r = document) => r.querySelector(s),\n    $$ = (s, r = document) => [...r.querySelectorAll(s)];\n  const reduced = matchMedia(\"(prefers-reduced-motion: reduce)\").matches;\n  document.documentElement.classList.add(\"bl-js\");\n  $$(\"[data-bl-menu]\").forEach((button) =>\n    button.addEventListener(\"click\", () => {\n      const menu = document.getElementById(\n        button.getAttribute(\"aria-controls\"),\n      );\n      if (!menu) return;\n      const open = button.getAttribute(\"aria-expanded\") !== \"true\";\n      button.setAttribute(\"aria-expanded\", String(open));\n      menu.classList.toggle(\"bl-menu-open\", open);\n    }),\n  );\n  $$(\"nav a\").forEach((a) =>\n    a.addEventListener(\"click\", () => {\n      const nav = a.closest(\"nav\");\n      nav?.classList.remove(\"bl-menu-open\");\n      const button = nav?.parentElement.querySelector(\"[data-bl-menu]\");\n      button?.setAttribute(\"aria-expanded\", \"false\");\n    }),\n  );\n  async function copy(value) {\n    try {\n      await navigator.clipboard.writeText(value);\n      return true;\n    } catch (error) {\n      const el = document.createElement(\"textarea\");\n      el.value = value;\n      el.style.cssText = \"position:fixed;left:-9999px;top:0\";\n      document.body.append(el);\n      el.select();\n      let result = false;\n      try {\n        result = document.execCommand(\"copy\");\n      } catch (e) {}\n      el.remove();\n      return result;\n    }\n  }\n  $$(\"[data-bl-copy]\").forEach((button) =>\n    button.addEventListener(\"click\", async () => {\n      const text =\n        $(\"code\", button.closest(\".bl-code\"))?.textContent ||\n        button.dataset.blCopy;\n      const old = button.textContent;\n      button.textContent = (await copy(text))\n        ? \"Copié !\"\n        : \"Copie indisponible\";\n      setTimeout(() => (button.textContent = old), 1800);\n    }),\n  );\n  $$(\"[data-bl-tabs]\").forEach((container) => {\n    const tabs = $$('[role=\"tab\"]', container),\n      panels = $$('[role=\"tabpanel\"]', container);\n    function activate(index) {\n      tabs.forEach((tab, i) => {\n        tab.setAttribute(\"aria-selected\", String(i === index));\n        tab.tabIndex = i === index ? 0 : -1;\n        panels[i].hidden = i !== index;\n      });\n    }\n    activate(0);\n    tabs.forEach((tab, index) => {\n      tab.addEventListener(\"click\", () => activate(index));\n      tab.addEventListener(\"keydown\", (e) => {\n        let next = index;\n        if (e.key === \"ArrowRight\") next = (index + 1) % tabs.length;\n        else if (e.key === \"ArrowLeft\")\n          next = (index - 1 + tabs.length) % tabs.length;\n        else if (e.key === \"Home\") next = 0;\n        else if (e.key === \"End\") next = tabs.length - 1;\n        else return;\n        e.preventDefault();\n        activate(next);\n        tabs[next].focus();\n      });\n    });\n  });\n  const timers = $$(\"[data-bl-countdown]\");\n  function tick() {\n    timers.forEach((container) => {\n      const target = Date.parse(container.dataset.blCountdown);\n      const total = Math.max(0, Math.floor((target - Date.now()) / 1000));\n      if (!Number.isFinite(target)) {\n        container.textContent = \"Date à configurer\";\n        return;\n      }\n      if (total === 0) {\n        container.textContent = container.dataset.blDone || \"C’est parti !\";\n        return;\n      }\n      const values = [\n        Math.floor(total / 86400),\n        Math.floor(total / 3600) % 24,\n        Math.floor(total / 60) % 60,\n        total % 60,\n      ];\n      $$(\"[data-bl-time]\", container).forEach(\n        (el, i) => (el.textContent = String(values[i]).padStart(2, \"0\")),\n      );\n    });\n  }\n  if (timers.length) {\n    tick();\n    setInterval(tick, 1000);\n  }\n  $$(\"[data-bl-contact]\").forEach((form) =>\n    form.addEventListener(\"submit\", (event) => {\n      event.preventDefault();\n      if (!form.reportValidity()) return;\n      if (!form.dataset.blContact) {\n        $('[role=\"status\"]', form).textContent =\n          \"L’adresse de réception doit être configurée par le propriétaire du site.\";\n        return;\n      }\n      const fields = new FormData(form),\n        subject = form.dataset.blSubject || \"Un nouveau message\";\n      const body = `Bonjour,\\n\\n${fields.get(\"message\")}\\n\\n${fields.get(\"name\")}\\n${fields.get(\"email\")}`;\n      const url = `mailto:${encodeURIComponent(form.dataset.blContact)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;\n      const notice = $('[role=\"status\"]', form);\n      notice.textContent =\n        \"Votre messagerie va s’ouvrir. Le message n’a pas encore été envoyé.\";\n      window.location.href = url;\n    }),\n  );\n  $$(\"[data-bl-embed]\").forEach((button) =>\n    button.addEventListener(\"click\", () => {\n      const url = button.dataset.blEmbed;\n      if (\n        !/^https:\\/\\/(www\\.youtube-nocookie\\.com\\/embed\\/|player\\.vimeo\\.com\\/video\\/)/.test(\n          url,\n        )\n      )\n        return;\n      const iframe = document.createElement(\"iframe\");\n      iframe.src = url;\n      iframe.title = button.dataset.blTitle || \"Vidéo\";\n      iframe.allow = \"fullscreen; picture-in-picture; encrypted-media\";\n      iframe.allowFullscreen = true;\n      iframe.referrerPolicy = \"strict-origin-when-cross-origin\";\n      iframe.loading = \"lazy\";\n      button.replaceWith(iframe);\n    }),\n  );\n  $$(\"[data-bl-lightbox]\").forEach((button) =>\n    button.addEventListener(\"click\", () => {\n      let dialog = $(\"#bl-lightbox\");\n      if (!dialog) {\n        dialog = document.createElement(\"dialog\");\n        dialog.id = \"bl-lightbox\";\n        dialog.className = \"bl-lightbox\";\n        dialog.innerHTML =\n          '<button aria-label=\"Fermer l’image\" class=\"bl-lightbox-close\">×</button><img alt=\"\"><p></p>';\n        document.body.append(dialog);\n        $(\".bl-lightbox-close\", dialog).onclick = () => dialog.close();\n        dialog.addEventListener(\"click\", (e) => {\n          if (e.target === dialog) dialog.close();\n        });\n      }\n      const source = $(\"img\", button),\n        image = $(\"img\", dialog);\n      image.src = source.src;\n      image.alt = source.alt;\n      $(\"p\", dialog).textContent = source.alt;\n      if (dialog.showModal) dialog.showModal();\n      else window.open(source.src, \"_blank\", \"noopener\");\n    }),\n  );\n  if (!reduced && \"IntersectionObserver\" in window) {\n    const observer = new IntersectionObserver(\n      (entries) =>\n        entries.forEach((entry) => {\n          if (entry.isIntersecting) {\n            entry.target.classList.add(\"bl-visible\");\n            observer.unobserve(entry.target);\n          }\n        }),\n      { threshold: 0.08 },\n    );\n    $$(\".bl-animate\").forEach((el) => observer.observe(el));\n  } else $$(\".bl-animate\").forEach((el) => el.classList.add(\"bl-visible\"));\n  if ($('meta[name=\"bl-preview\"]')) {\n    const anchor = $('meta[name=\"bl-preview-anchor\"]')?.content;\n    if (anchor)\n      requestAnimationFrame(() => {\n        try {\n          document.getElementById(decodeURIComponent(anchor))?.scrollIntoView();\n        } catch (error) {}\n      });\n    document.addEventListener(\"keydown\", (event) => {\n      if (event.key === \"Escape\" && !document.querySelector(\"dialog[open]\"))\n        parent.postMessage({ type: \"bloclibre:close-preview\" }, \"*\");\n    });\n    let pages = {};\n    try {\n      pages = JSON.parse($(\"#bl-page-map\")?.textContent || \"{}\");\n    } catch (error) {}\n    document.addEventListener(\"click\", (event) => {\n      const a = event.target.closest(\"a[href]\");\n      if (!a) return;\n      const href = a.getAttribute(\"href\");\n      const [rawFile, anchor] = href.split(\"#\"),\n        file = rawFile.replace(/^\\.\\//, \"\");\n      if (Object.hasOwn(pages, file)) {\n        event.preventDefault();\n        parent.postMessage(\n          {\n            type: \"bloclibre:navigate\",\n            pageId: pages[file],\n            anchor: anchor || \"\",\n          },\n          \"*\",\n        );\n      }\n    });\n  }\n})();\n";
 const PROJECT_SCOPE =
   location.pathname.replace(/index\.html$/i, "").replace(/\/$/, "") || "/";
@@ -7428,6 +7983,8 @@ function normalizeProject(raw) {
       ? settings.lang
       : "fr",
     backToTop: !!settings.backToTop,
+    showSiteName: settings.showSiteName !== false,
+    showAttribution: settings.showAttribution !== false,
   };
   const ids = new Set(),
     slugs = new Set(["index", "404", "assets", "robots", "sitemap"]);
@@ -9478,7 +10035,13 @@ function deletePage(id) {
         () => {
           syncActivePage();
           doc.pages = doc.pages.filter((pg) => pg.id !== id);
-          if (doc.homePageId === id) doc.homePageId = doc.pages[0].id;
+          if (doc.homePageId === id) {
+            const home = doc.pages[0],
+              previousFilename = pageFilename(home);
+            doc.homePageId = home.id;
+            home.published = true;
+            rewritePageLinks({ [previousFilename]: "index.html" });
+          }
           if (doc.activePageId === id) {
             doc.activePageId = doc.homePageId;
             const next = activePage();
@@ -10090,7 +10653,10 @@ async function buildSiteArchive() {
     ]);
   files.push([
     "404.html",
-    `<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page introuvable</title><style>body{font:18px/1.7 system-ui;text-align:center;padding:15vh 25px;background:${project.settings.background};color:${project.settings.text}}h1{font-size:80px;letter-spacing:-5px;margin:0}a{color:inherit}</style><h1>404.</h1><p>Cette page a pris un autre chemin.</p><a href="${esc(base || "./index.html")}">Revenir à l’accueil ↗</a></html>`,
+    `<!doctype html>
+<!--
+${STUDIO_LICENSE}-->
+<html lang="${esc(project.settings.lang || "fr")}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Page introuvable — ${esc(project.title)}</title><style>body{font:18px/1.7 system-ui;text-align:center;padding:15vh 25px;background:${project.settings.background};color:${project.settings.text}}h1{font-size:80px;letter-spacing:-5px;margin:0}a{color:inherit}.bl-site-signature{font:12px/1.9 system-ui;margin:32px auto 0;overflow-wrap:anywhere}.bl-site-name{font-weight:600}.bl-site-attribution{font-size:11px;text-decoration:none;opacity:.8}.bl-signature-dot{margin:0 10px;opacity:.5}</style></head><body><main><h1>404.</h1><p>Cette page a pris un autre chemin.</p><a href="${esc(base || "./index.html")}">Revenir à l’accueil ↗</a></main>${siteSignature(project)}</body></html>`,
   ]);
   files.push([
     "LIRE-AVANT-PUBLICATION.md",
@@ -11319,7 +11885,7 @@ renderAboutModal = function () {
   const p = $(".about-license");
   if (p)
     p.innerHTML =
-      "bloclibre Studio 2.0 · Licence MIT · Icônes et illustrations originales.<br>Multipage, projets locaux et export ZIP natif.<br>Indépendant, non affilié à WordPress.";
+      "bloclibre Studio 2.1.1 · Licence MIT · Icônes et illustrations originales.<br>Multipage, projets locaux et export ZIP natif.<br>Indépendant, non affilié à WordPress.";
 };
 const coreShortcuts = renderShortcutsModal;
 renderShortcutsModal = function () {
@@ -11767,7 +12333,7 @@ function initStudio() {
   $(".template-promo").innerHTML =
     `<span class="promo-icon">${icon("sparkles")}</span><span><strong>Pas besoin de partir de zéro.</strong><small>6 modèles pour lancer votre site</small></span><span>${icon("arrowRight")}</span>`;
   $(".open-source-note").innerHTML =
-    `${icon("unlock")}Studio 2.0 · Open source · À vous.`;
+    `${icon("unlock")}Studio 2.1.1 · Open source · À vous.`;
   $(".workspace-location").innerHTML =
     `<button class="icon-button mobile-add" id="open-left-panel" aria-label="Ouvrir les outils">${icon("panelLeft")}</button><span class="page-tag">PAGE</span><button id="studio-current-page" class="studio-current-page" title="Gérer les pages"></button>`;
   $("#open-left-panel").onclick = () => openPanel("left");
@@ -12236,6 +12802,341 @@ duplicateBlock = function () {
       { parentId: f.parentId, index: f.index + 1 },
       "Bloc dupliqué.",
     );
+};
+
+
+/* Signatures des sites et page Idées & soutien. Licence MIT. */
+const COMMUNITY_TEMPLATE = "<!doctype html>\n<!--\nMIT License\n\nCopyright (c) 2026 Joavant (https://joavant.github.io/portfolio/)\nCopyright (c) 2026 bloclibre contributors\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n-->\n\n<html lang=\"fr\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <meta\n      name=\"description\"\n      content=\"Proposez vos idées pour améliorer bloclibre, suivez les demandes sur GitHub et soutenez son créateur si vous le souhaitez.\"\n    />\n    <meta name=\"theme-color\" content=\"#2d684f\" />\n    <meta name=\"referrer\" content=\"strict-origin-when-cross-origin\" />\n    <title>Idées & soutien — bloclibre</title>\n    <style>\n      /* Idées & soutien · bloclibre · Licence MIT. Polices système et SVG intégrés. */\n:root {\n  --ink: #263b2e;\n  --green: #2d684f;\n  --muted: #70836a;\n  --line: #dfe7d7;\n  --cream: #fafbf5;\n  --soft: #eff4e7;\n  --serif: Georgia, \"Times New Roman\", serif;\n  font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Arial, sans-serif;\n  color: var(--ink);\n  background: var(--cream);\n  font-synthesis: none;\n}\n* {\n  box-sizing: border-box;\n}\nhtml {\n  scroll-behavior: smooth;\n  scroll-padding-top: 30px;\n}\nbody {\n  margin: 0;\n}\na {\n  color: inherit;\n}\nbutton,\ninput,\nselect,\ntextarea {\n  font: inherit;\n}\nbutton,\na,\ninput,\nselect,\ntextarea {\n  -webkit-tap-highlight-color: transparent;\n}\na,\nbutton {\n  touch-action: manipulation;\n}\na:focus-visible,\nbutton:focus-visible,\ninput:focus-visible,\ntextarea:focus-visible,\nselect:focus-visible {\n  outline: 3px solid #8daf69;\n  outline-offset: 4px;\n}\nbutton {\n  cursor: pointer;\n}\nbutton:disabled {\n  opacity: 0.45;\n  cursor: not-allowed;\n}\nsvg {\n  width: 19px;\n  height: 19px;\n  flex-shrink: 0;\n}\nmain {\n  max-width: 1110px;\n  margin: auto;\n  padding: 0 30px;\n}\n.page-header {\n  max-width: 1290px;\n  margin: auto;\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  padding: 29px 38px;\n  border-bottom: 1px solid var(--line);\n  gap: 28px;\n}\n.community-brand {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  text-decoration: none;\n}\n.community-brand > strong {\n  font-size: 24px;\n  letter-spacing: -1.3px;\n  font-weight: 700;\n}\n.community-brand > strong > span {\n  color: #84a65f;\n}\n.community-brand > small {\n  font-size: 7px;\n  letter-spacing: 1.3px;\n  color: #7b916a;\n  margin: 3px 0 0 7px;\n  border-left: 1px solid var(--line);\n  padding-left: 14px;\n}\n.brand-mark {\n  height: 31px;\n  width: 31px;\n  background: var(--green);\n  border-radius: 9px;\n  display: grid;\n  grid-template-columns: 1fr 1fr;\n  gap: 3px;\n  padding: 8px;\n  transform: rotate(-4deg);\n}\n.brand-mark i {\n  background: #d8e8bd;\n  border-radius: 1px;\n}\n.brand-mark i:nth-child(2) {\n  opacity: 0.7;\n}\n.brand-mark i:nth-child(3) {\n  opacity: 0.8;\n}\n.page-header nav {\n  display: flex;\n  align-items: center;\n  gap: 26px;\n  font-size: 11px;\n  color: #6e8264;\n}\n.page-header nav a {\n  text-decoration: none;\n}\n.page-header nav a:hover {\n  color: var(--green);\n}\n.page-header nav .header-studio {\n  display: flex;\n  gap: 12px;\n  align-items: center;\n  border: 1px solid #cedbc1;\n  border-radius: 6px;\n  padding: 11px 13px;\n  color: var(--green);\n  font-size: 10px;\n}\n.header-studio svg {\n  width: 14px;\n  height: 14px;\n}\n.community-hero {\n  display: grid;\n  grid-template-columns: 1.2fr 1fr;\n  align-items: center;\n  gap: 40px;\n  padding: 83px 0 75px;\n}\n.eyebrow {\n  font-size: 8px;\n  font-weight: 600;\n  letter-spacing: 1.45px;\n  color: #637d52;\n  line-height: 1.8;\n  margin: 0 0 20px;\n}\n.eyebrow > span {\n  width: 5px;\n  height: 5px;\n  background: #8dad66;\n  display: inline-block;\n  border-radius: 50%;\n  margin-right: 7px;\n  vertical-align: middle;\n}\n.community-hero h1 {\n  font-size: clamp(48px, 5.6vw, 78px);\n  line-height: 0.99;\n  letter-spacing: -4.7px;\n  font-weight: 650;\n  margin: 0 0 25px;\n}\n.community-hero h1 em {\n  font-family: var(--serif);\n  font-weight: 400;\n  color: #738d58;\n  letter-spacing: -5px;\n}\n.hero-description {\n  font-size: 14px;\n  line-height: 1.95;\n  color: #617356;\n  max-width: 500px;\n  margin: 0 0 26px;\n}\n.hero-actions {\n  display: flex;\n  align-items: center;\n  gap: 20px;\n  flex-wrap: wrap;\n}\n.c-button {\n  display: inline-flex;\n  align-items: center;\n  justify-content: center;\n  gap: 10px;\n  min-height: 43px;\n  padding: 12px 17px;\n  border-radius: 6px;\n  font-size: 11px;\n  font-weight: 550;\n  line-height: 1.4;\n  text-decoration: none;\n  border: 1px solid transparent;\n  transition:\n    background 0.15s,\n    transform 0.15s;\n}\n.c-button.primary {\n  background: var(--green);\n  color: #f0f6df;\n  border-color: var(--green);\n}\n.c-button.primary:hover:not(:disabled) {\n  background: #24573f;\n  transform: translateY(-1px);\n}\n.c-button svg {\n  height: 15px;\n  width: 15px;\n}\n.c-button svg:last-child {\n  margin-left: 5px;\n  width: 14px;\n}\n.c-button.outline {\n  border-color: #c9d8ba;\n  background: transparent;\n  color: #597b42;\n}\n.c-button.outline:hover {\n  background: #eaf2df;\n}\n.hero-secondary {\n  font-size: 10px;\n  color: #647e51;\n  display: flex;\n  gap: 8px;\n  align-items: center;\n  text-decoration: none;\n}\n.hero-secondary svg {\n  width: 15px;\n  height: 15px;\n}\n.hero-note {\n  font-size: 9px;\n  color: #687e59;\n  margin: 16px 0 0;\n  line-height: 1.8;\n}\n.idea-illustration {\n  position: relative;\n  height: 315px;\n  max-width: 400px;\n  width: 100%;\n  margin-left: auto;\n}\n.idea-orbit {\n  position: absolute;\n  height: 276px;\n  width: 276px;\n  border-radius: 50%;\n  border: 1px dashed #cfddbc;\n  right: 25px;\n  top: 5px;\n  background: radial-gradient(#b4cba181 0.65px, transparent 0.65px);\n  background-size: 13px 13px;\n  transform: rotate(-12deg);\n}\n.coffee-card {\n  width: 168px;\n  height: 192px;\n  background: #dae7c4;\n  border: 1px solid #c7d8ac;\n  border-radius: 17px;\n  box-shadow: 0 15px 45px #4a6e3010;\n  position: absolute;\n  top: 83px;\n  left: 141px;\n  transform: rotate(8deg);\n  padding: 27px;\n  color: #587e3a;\n}\n.coffee-card > svg {\n  height: 49px;\n  width: 49px;\n  margin: 2px 0 18px;\n}\n.coffee-card > span {\n  font-size: 15px;\n  font-weight: 600;\n  line-height: 1.3;\n  letter-spacing: -0.5px;\n  display: block;\n}\n.coffee-card > i {\n  font-style: normal;\n  position: absolute;\n  right: 16px;\n  bottom: 20px;\n  font-size: 35px;\n  color: #91af69;\n}\n.floating-note {\n  position: absolute;\n  background: #fffef4;\n  border: 1px solid #e3e9d6;\n  border-radius: 9px;\n  box-shadow: 0 8px 28px #405d2910;\n  z-index: 2;\n}\n.floating-note > span {\n  font-size: 6px;\n  letter-spacing: 1.2px;\n  color: #9cab83;\n  display: block;\n  margin-bottom: 12px;\n}\n.note-one {\n  width: 190px;\n  top: 34px;\n  left: 24px;\n  transform: rotate(-8deg);\n  padding: 21px 20px 23px;\n}\n.note-one > b {\n  font-size: 20px;\n  letter-spacing: -0.8px;\n  font-weight: 550;\n  display: block;\n  white-space: nowrap;\n  color: #597246;\n}\n.note-one > i {\n  display: block;\n  width: 80%;\n  height: 3px;\n  border-radius: 3px;\n  background: #e4eacf;\n  margin-top: 12px;\n}\n.note-one > i:last-child {\n  width: 61%;\n  margin-top: 7px;\n}\n.note-two {\n  right: 2px;\n  bottom: 11px;\n  width: 200px;\n  transform: rotate(-3deg);\n  padding: 17px;\n  background: #eee9f7;\n  border-color: #e1d9ef;\n}\n.note-two > span {\n  color: #aca0c0;\n}\n.note-two > b {\n  font-size: 11px;\n  font-weight: 550;\n  color: #817194;\n}\n.note-two > svg {\n  width: 17px;\n  height: 17px;\n  vertical-align: middle;\n  margin-right: 6px;\n  color: #ad9ac2;\n}\n.note-two > span {\n  margin-bottom: 10px;\n}\n.hand-star {\n  position: absolute;\n  right: 13px;\n  top: 24px;\n  font-size: 39px;\n  color: #c6a878;\n  transform: rotate(9deg);\n}\n.community-values {\n  display: flex;\n  gap: 30px;\n  justify-content: space-between;\n  align-items: center;\n  padding: 22px 0;\n  border-top: 1px solid var(--line);\n  border-bottom: 1px solid var(--line);\n  font-size: 9px;\n  color: #647c54;\n}\n.community-values > span {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n}\n.community-values svg {\n  width: 15px;\n  height: 15px;\n  color: #97ac84;\n}\n.ideas-section {\n  padding: 76px 0 79px;\n}\n.section-heading {\n  display: flex;\n  justify-content: space-between;\n  align-items: flex-end;\n  gap: 45px;\n  margin-bottom: 33px;\n}\n.section-heading .eyebrow {\n  margin-bottom: 15px;\n}\n.section-heading h2 {\n  font-size: 42px;\n  letter-spacing: -1.8px;\n  line-height: 1.07;\n  font-weight: 600;\n  margin: 0;\n}\n.section-heading > p {\n  font-size: 12px;\n  color: #647950;\n  line-height: 1.9;\n  max-width: 295px;\n  margin: 0 0 4px;\n}\n.ideas-layout {\n  display: grid;\n  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);\n  gap: 25px;\n}\n.idea-form {\n  border: 1px solid #dfe9d2;\n  border-radius: 12px;\n  background: #fffefa;\n  padding: 29px;\n}\n.form-heading {\n  display: flex;\n  gap: 13px;\n  align-items: center;\n  padding-bottom: 23px;\n  border-bottom: 1px solid #eaf0e0;\n  margin-bottom: 23px;\n}\n.form-heading > span {\n  height: 38px;\n  width: 38px;\n  background: #edf4e2;\n  border: 1px solid #e2ecd6;\n  border-radius: 9px;\n  color: #8da970;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  flex-shrink: 0;\n}\n.form-heading h3 {\n  font-size: 16px;\n  font-weight: 550;\n  letter-spacing: -0.45px;\n  margin: 0 0 6px;\n}\n.form-heading p {\n  font-size: 10px;\n  line-height: 1.5;\n  color: #6b7e5a;\n  margin: 0;\n}\n.idea-form label {\n  display: block;\n  font-size: 10px;\n  font-weight: 500;\n  color: #5c734b;\n  line-height: 1.6;\n  margin-bottom: 18px;\n}\n.idea-form label > small {\n  font-size: 8px;\n  color: #6e805d;\n  font-weight: 400;\n  margin-left: 5px;\n}\n.idea-form label > span {\n  color: #92a778;\n}\n.idea-form input,\n.idea-form textarea,\n.idea-form select {\n  display: block;\n  width: 100%;\n  padding: 12px;\n  border: 1px solid #dce6cf;\n  border-radius: 6px;\n  margin-top: 8px;\n  background: #fdfef9;\n  color: #4e6840;\n  font-size: 12px;\n  line-height: 1.7;\n  min-width: 0;\n}\n.idea-form input::placeholder,\n.idea-form textarea::placeholder {\n  color: #6e7d61;\n}\n.idea-form select {\n  padding: 12px 9px;\n  height: 46px;\n  font-size: 11px;\n}\n.idea-form textarea {\n  resize: vertical;\n  min-height: 90px;\n}\n.form-row {\n  display: grid;\n  grid-template-columns: 1fr 1.45fr;\n  gap: 15px;\n}\n.privacy-note {\n  display: block;\n  padding: 13px 15px;\n  border-radius: 6px;\n  background: #f4f7ed;\n  border: 1px solid #e6eedb;\n  font-size: 9px;\n  line-height: 1.9;\n  color: #5f754c;\n  margin: 8px 0 23px;\n}\n.privacy-note svg {\n  width: 12px;\n  height: 12px;\n  vertical-align: middle;\n  margin-right: 5px;\n}\n.privacy-note strong {\n  font-weight: 650;\n}\n.form-actions {\n  display: flex;\n  gap: 18px;\n  align-items: center;\n  flex-wrap: wrap;\n}\n.form-actions .c-button {\n  font-size: 10px;\n}\n.copy-draft {\n  display: flex;\n  align-items: center;\n  gap: 7px;\n  font-size: 10px;\n  color: #667f50;\n  background: none;\n  border: 0;\n  padding: 8px 0;\n}\n.copy-draft svg {\n  width: 13px;\n  height: 13px;\n}\n.copy-draft:hover {\n  color: var(--green);\n}\n.form-explanation {\n  font-size: 9px;\n  color: #657b55;\n  line-height: 1.9;\n  margin: 16px 0 0;\n}\n.form-status {\n  font-size: 10px;\n  color: #4e7a3c;\n  line-height: 1.9;\n  margin: 12px 0 0;\n}\n.form-status:empty {\n  display: none;\n}\n.fallback-link {\n  font-size: 10px;\n  display: block;\n  margin-top: 10px;\n  color: #4b7737;\n}\n.fallback-link[hidden] {\n  display: none;\n}\n.ideas-aside {\n  display: flex;\n  flex-direction: column;\n  gap: 22px;\n}\n.follow-card {\n  background: #edf3e3;\n  border: 1px solid #dce7ce;\n  border-radius: 12px;\n  padding: 28px;\n}\n.card-icon {\n  display: inline-flex;\n  height: 38px;\n  width: 38px;\n  border: 1px solid #d5e3c4;\n  border-radius: 9px;\n  align-items: center;\n  justify-content: center;\n  color: #8aa571;\n  background: #f6faef;\n  margin-bottom: 23px;\n}\n.card-icon svg {\n  width: 19px;\n  height: 19px;\n}\n.follow-card .eyebrow {\n  font-size: 7px;\n  margin-bottom: 13px;\n}\n.follow-card h3 {\n  font-size: 28px;\n  letter-spacing: -1px;\n  line-height: 1.08;\n  font-weight: 550;\n  margin: 0 0 16px;\n}\n.follow-card > p:not(.eyebrow) {\n  font-size: 11px;\n  color: #60774c;\n  line-height: 1.9;\n  margin: 0 0 21px;\n}\n.follow-card .c-button {\n  font-size: 10px;\n  padding: 11px 13px;\n  gap: 11px;\n}\n.repo-label {\n  display: block;\n  font-size: 8px;\n  color: #637f50;\n  margin-top: 13px;\n  overflow-wrap: anywhere;\n}\n.unconfigured-label {\n  display: inline-block;\n  font-size: 9px;\n  border: 1px dashed #c7d9b3;\n  padding: 10px 12px;\n  border-radius: 5px;\n  color: #617b4e;\n  background: #f7faef;\n  line-height: 1.7;\n}\n.how-card {\n  padding: 9px 10px 0;\n}\n.how-card h3 {\n  font-size: 13px;\n  font-weight: 550;\n  color: #788e65;\n  margin: 0 0 17px;\n}\n.how-card ol {\n  padding: 0;\n  margin: 0;\n  list-style: none;\n}\n.how-card li {\n  display: flex;\n  gap: 13px;\n  align-items: flex-start;\n  margin: 0 0 16px;\n}\n.how-card li > b {\n  font-size: 9px;\n  font-weight: 500;\n  color: #9db38a;\n  padding-top: 3px;\n}\n.how-card li > span {\n  font-size: 11px;\n  color: #657d50;\n  line-height: 1.8;\n}\n.how-card > p {\n  font-size: 9px;\n  line-height: 1.9;\n  color: #738463;\n  margin: 20px 0 0;\n  padding-top: 16px;\n  border-top: 1px solid var(--line);\n}\n.support-section {\n  border: 1px solid #e7e3d3;\n  border-radius: 14px;\n  background: #f5f2e6;\n  display: flex;\n  align-items: center;\n  gap: 45px;\n  padding: 43px 47px;\n  position: relative;\n  overflow: hidden;\n}\n.support-symbol {\n  height: 132px;\n  width: 132px;\n  flex-shrink: 0;\n  border: 1px solid #dfddc5;\n  border-radius: 50%;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  position: relative;\n  background: #edeccb;\n}\n.support-symbol > svg {\n  height: 63px;\n  width: 63px;\n  color: #8b8b58;\n  transform: rotate(-8deg);\n}\n.support-symbol > span {\n  position: absolute;\n  font-size: 34px;\n  right: -7px;\n  bottom: -6px;\n  color: #b8ac70;\n}\n.support-copy .eyebrow {\n  font-size: 7px;\n  color: #a29c7d;\n  margin-bottom: 13px;\n}\n.support-copy h2 {\n  font-size: 34px;\n  letter-spacing: -1.4px;\n  line-height: 1.1;\n  font-weight: 550;\n  color: #6b6b47;\n  margin: 0 0 15px;\n}\n.support-copy > p:not(.eyebrow) {\n  font-size: 12px;\n  line-height: 1.95;\n  color: #746f50;\n  margin: 0 0 21px;\n  max-width: 620px;\n}\n.support-copy .c-button.primary {\n  background: #787d4e;\n  border-color: #787d4e;\n}\n.payment-note {\n  display: block;\n  font-size: 9px;\n  color: #7a7250;\n  line-height: 1.8;\n  max-width: 540px;\n  margin-top: 13px;\n}\n.donation-unavailable {\n  display: grid;\n  grid-template-columns: 20px 1fr;\n  align-items: center;\n  gap: 5px 9px;\n  font-size: 11px;\n  line-height: 1.8;\n  color: #756d45;\n}\n.donation-unavailable > svg {\n  height: 16px;\n  width: 16px;\n}\n.donation-unavailable > span {\n  grid-column: 2;\n  font-size: 10px;\n  color: #807655;\n}\n.community-closing {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  gap: 35px;\n  padding: 61px 0 58px;\n}\n.community-closing > p {\n  font-size: 32px;\n  line-height: 1.15;\n  letter-spacing: -1.2px;\n  font-weight: 500;\n  margin: 0;\n}\n.community-closing em {\n  font-family: var(--serif);\n  font-weight: 400;\n  color: #889b72;\n}\n.community-closing > a {\n  display: flex;\n  align-items: center;\n  gap: 14px;\n  color: #809b67;\n  text-decoration: none;\n  font-size: 11px;\n  white-space: nowrap;\n}\n.community-closing svg {\n  width: 17px;\n  height: 17px;\n}\n.page-footer {\n  max-width: 1290px;\n  margin: auto;\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  gap: 25px;\n  padding: 23px 38px;\n  border-top: 1px solid var(--line);\n  font-size: 8px;\n  color: #718362;\n  line-height: 1.7;\n}\n.skip-link {\n  position: fixed;\n  left: 20px;\n  top: -100px;\n  z-index: 10;\n  background: var(--green);\n  color: #fff;\n  padding: 13px 17px;\n  border-radius: 6px;\n  font-size: 12px;\n}\n.skip-link:focus {\n  top: 15px;\n}\n.fallback-content {\n  min-height: 100vh;\n  padding: 15vh 30px;\n  max-width: 760px;\n  line-height: 1.9;\n}\n.fallback-content h1 {\n  font-size: 44px;\n  letter-spacing: -2px;\n  line-height: 1.1;\n}\n@media (max-width: 1000px) {\n  .page-header {\n    padding: 24px 28px;\n  }\n  .page-header nav {\n    gap: 20px;\n  }\n  .community-hero {\n    gap: 20px;\n    padding-top: 65px;\n  }\n  .community-hero h1 {\n    font-size: 63px;\n    letter-spacing: -3.8px;\n  }\n  .community-hero h1 em {\n    letter-spacing: -3px;\n  }\n  .hero-description {\n    font-size: 12px;\n  }\n  .idea-illustration {\n    transform: scale(0.88);\n    transform-origin: right center;\n    margin-left: -30px;\n  }\n  .hero-actions {\n    gap: 18px;\n  }\n  .hero-actions .c-button {\n    font-size: 10px;\n    padding: 12px;\n  }\n  .hero-secondary {\n    font-size: 9px;\n  }\n  .community-values {\n    gap: 20px;\n    font-size: 8px;\n  }\n  .community-values > span {\n    gap: 7px;\n  }\n  .section-heading h2 {\n    font-size: 38px;\n  }\n  .section-heading > p {\n    max-width: 260px;\n    font-size: 11px;\n  }\n  .ideas-layout {\n    grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);\n    gap: 20px;\n  }\n  .idea-form {\n    padding: 23px;\n  }\n  .form-heading h3 {\n    font-size: 14px;\n  }\n  .follow-card {\n    padding: 23px;\n  }\n  .follow-card h3 {\n    font-size: 25px;\n  }\n  .form-row {\n    grid-template-columns: 1fr;\n  }\n  .form-row label {\n    margin-bottom: 15px;\n  }\n  .form-actions {\n    gap: 12px;\n  }\n  .support-section {\n    padding: 36px;\n    gap: 35px;\n  }\n  .support-copy h2 {\n    font-size: 30px;\n  }\n  .support-copy > p:not(.eyebrow) {\n    font-size: 11px;\n  }\n  .support-symbol {\n    width: 108px;\n    height: 108px;\n  }\n  .support-symbol > svg {\n    width: 51px;\n    height: 51px;\n  }\n  .page-footer {\n    padding: 22px 28px;\n    flex-wrap: wrap;\n  }\n}\n@media (max-width: 700px) {\n  main {\n    padding: 0 22px;\n  }\n  .page-header {\n    padding: 20px 22px;\n    gap: 16px;\n    flex-wrap: wrap;\n  }\n  .community-brand > small {\n    font-size: 6px;\n    letter-spacing: 1px;\n  }\n  .community-brand > strong {\n    font-size: 23px;\n  }\n  .page-header nav {\n    width: 100%;\n    gap: 24px;\n    font-size: 10px;\n  }\n  .page-header nav .header-studio {\n    margin-left: auto;\n    border: 0;\n    padding: 0;\n    font-size: 9px;\n    gap: 6px;\n  }\n  .header-studio svg {\n    width: 12px;\n    height: 12px;\n  }\n  .community-hero {\n    grid-template-columns: 1fr;\n    gap: 12px;\n    padding: 46px 0 33px;\n  }\n  .eyebrow {\n    font-size: 7px;\n    letter-spacing: 1px;\n    margin-bottom: 19px;\n  }\n  .community-hero h1 {\n    font-size: 65px;\n    letter-spacing: -3.9px;\n    line-height: 1.01;\n    margin-bottom: 22px;\n  }\n  .community-hero h1 em {\n    letter-spacing: -3px;\n  }\n  .hero-description {\n    font-size: 12px;\n    line-height: 1.95;\n    max-width: 100%;\n    margin-bottom: 23px;\n  }\n  .hero-description br {\n    display: none;\n  }\n  .hero-actions {\n    gap: 17px;\n  }\n  .hero-actions .c-button {\n    font-size: 10px;\n    gap: 8px;\n    padding: 12px 13px;\n    min-height: 43px;\n  }\n  .hero-secondary {\n    font-size: 9px;\n  }\n  .hero-note {\n    font-size: 8px;\n    max-width: 270px;\n    line-height: 1.9;\n  }\n  .idea-illustration {\n    height: 263px;\n    max-width: 340px;\n    transform: scale(0.84);\n    transform-origin: center center;\n    margin: -8px auto -13px;\n  }\n  .coffee-card {\n    left: 124px;\n    top: 75px;\n  }\n  .idea-orbit {\n    height: 255px;\n    width: 255px;\n    top: -6px;\n    right: 8px;\n  }\n  .note-one {\n    left: 4px;\n    top: 20px;\n  }\n  .note-two {\n    bottom: -1px;\n    right: -2px;\n  }\n  .hand-star {\n    right: -3px;\n    top: 9px;\n  }\n  .community-values {\n    flex-direction: column;\n    align-items: flex-start;\n    gap: 13px;\n    padding: 20px 0;\n    font-size: 9px;\n  }\n  .community-values > span {\n    gap: 11px;\n  }\n  .community-values svg {\n    width: 14px;\n    height: 14px;\n  }\n  .ideas-section {\n    padding: 45px 0 43px;\n  }\n  .section-heading {\n    flex-direction: column;\n    align-items: flex-start;\n    gap: 19px;\n    margin-bottom: 24px;\n  }\n  .section-heading .eyebrow {\n    font-size: 6.5px;\n    letter-spacing: 0.8px;\n    margin-bottom: 14px;\n  }\n  .section-heading h2 {\n    font-size: 37px;\n    letter-spacing: -1.6px;\n  }\n  .section-heading > p {\n    font-size: 11px;\n    max-width: 290px;\n    line-height: 1.9;\n    margin: 0;\n  }\n  .ideas-layout {\n    grid-template-columns: 1fr;\n    gap: 23px;\n  }\n  .idea-form {\n    padding: 22px 19px;\n    border-radius: 10px;\n  }\n  .form-heading {\n    gap: 10px;\n    padding-bottom: 19px;\n    margin-bottom: 20px;\n  }\n  .form-heading > span {\n    height: 34px;\n    width: 34px;\n    border-radius: 8px;\n  }\n  .form-heading h3 {\n    font-size: 13px;\n    letter-spacing: -0.25px;\n  }\n  .form-heading p {\n    font-size: 8px;\n    line-height: 1.7;\n    max-width: 205px;\n  }\n  .idea-form label {\n    font-size: 10px;\n  }\n  .idea-form input,\n  .idea-form textarea {\n    font-size: 12px;\n    padding: 11px;\n  }\n  .idea-form select {\n    height: 43px;\n    padding: 10px;\n    font-size: 11px;\n  }\n  .form-row {\n    gap: 0;\n  }\n  .privacy-note {\n    font-size: 8px;\n    line-height: 1.9;\n    padding: 12px;\n    margin: 5px 0 18px;\n  }\n  .form-actions {\n    gap: 9px;\n    flex-direction: column;\n    align-items: stretch;\n  }\n  .form-actions .c-button {\n    font-size: 10px;\n  }\n  .copy-draft {\n    font-size: 10px;\n    justify-content: center;\n    padding: 12px 0 0;\n  }\n  .form-explanation {\n    font-size: 8px;\n    line-height: 1.9;\n  }\n  .form-status {\n    font-size: 9px;\n  }\n  .follow-card {\n    padding: 24px;\n    border-radius: 10px;\n  }\n  .card-icon {\n    margin-bottom: 20px;\n  }\n  .follow-card h3 {\n    font-size: 28px;\n  }\n  .follow-card > p:not(.eyebrow) {\n    font-size: 11px;\n    max-width: 300px;\n  }\n  .how-card {\n    padding: 5px 8px 0;\n  }\n  .how-card li {\n    margin-bottom: 13px;\n  }\n  .how-card li > span {\n    font-size: 10px;\n  }\n  .support-section {\n    padding: 28px 23px;\n    flex-direction: column;\n    align-items: flex-start;\n    gap: 27px;\n    border-radius: 11px;\n  }\n  .support-symbol {\n    height: 77px;\n    width: 77px;\n  }\n  .support-symbol > svg {\n    height: 39px;\n    width: 39px;\n  }\n  .support-symbol > span {\n    font-size: 26px;\n    right: -6px;\n  }\n  .support-copy .eyebrow {\n    font-size: 6px;\n    line-height: 1.8;\n    letter-spacing: 0.9px;\n  }\n  .support-copy h2 {\n    font-size: 29px;\n    letter-spacing: -1px;\n  }\n  .support-copy > p:not(.eyebrow) {\n    font-size: 11px;\n    margin-bottom: 20px;\n  }\n  .donation-unavailable {\n    font-size: 10px;\n    grid-template-columns: 16px 1fr;\n    gap: 6px;\n  }\n  .donation-unavailable > span {\n    font-size: 9px;\n  }\n  .payment-note {\n    font-size: 8px;\n  }\n  .community-closing {\n    padding: 41px 0;\n    align-items: flex-start;\n    flex-direction: column;\n    gap: 24px;\n  }\n  .community-closing > p {\n    font-size: 28px;\n    letter-spacing: -0.8px;\n  }\n  .community-closing > a {\n    font-size: 10px;\n    gap: 11px;\n  }\n  .page-footer {\n    padding: 22px;\n    align-items: flex-start;\n    gap: 11px;\n    flex-direction: column;\n    font-size: 8px;\n  }\n  .fallback-content {\n    padding: 13vh 22px;\n  }\n  .fallback-content h1 {\n    font-size: 37px;\n  }\n}\n@media (prefers-reduced-motion: reduce) {\n  html {\n    scroll-behavior: auto;\n  }\n  * {\n    transition: none !important;\n  }\n}\n\n.creator-profile-link {\n  color: inherit;\n  font-weight: 600;\n  text-decoration: underline;\n  text-underline-offset: 3px;\n}\n.creator-profile-link:hover {\n  text-decoration-thickness: 2px;\n}\n.page-footer .creator-profile-link {\n  color: var(--green);\n}\n.fallback-creator {\n  font-size: 13px;\n  color: var(--muted);\n}\n\n    </style>\n  </head>\n  <body>\n    <a class=\"skip-link\" href=\"#community-main\">Aller aux idées</a>\n    <div id=\"community-root\">\n      <main class=\"fallback-content\">\n        <p class=\"eyebrow\">BLOCLIBRE · IDÉES & SOUTIEN</p>\n        <h1>Une idée vaut déjà un café.</h1>\n        <p>\n          Cette page permet de préparer une demande de fonctionnalité sur GitHub\n          et, quand un lien est configuré, de soutenir le créateur de bloclibre.\n        </p>\n        <p class=\"fallback-creator\">\n          Un outil libre créé par\n          <a\n            href=\"https://joavant.github.io/portfolio/\"\n            target=\"_blank\"\n            rel=\"noopener noreferrer\"\n            >Joavant</a\n          >\n          · Licence MIT.\n        </p>\n        <noscript\n          ><p>\n            Activez JavaScript pour préparer votre brouillon. Aucun message ni\n            paiement n’est effectué automatiquement. Le propriétaire peut\n            indiquer son dépôt dans le fichier public bloclibre.config.js.\n          </p></noscript\n        >\n      </main>\n    </div>\n    <script id=\"bloclibre-public-config\" src=\"bloclibre.config.js\"><\/script>\n    <script>\n      /* Page communauté de bloclibre · Licence MIT · Aucune API ni collecte cachée. */\nconst BloclibreCommunity = (() => {\n  \"use strict\";\n  const DEFAULT_CREATOR = Object.freeze({\n    creatorName: \"Joavant\",\n    portfolioUrl: \"https://joavant.github.io/portfolio/\",\n  });\n  const escape = (value) =>\n    String(value ?? \"\").replace(\n      /[&<>\"']/g,\n      (char) =>\n        ({\n          \"&\": \"&amp;\",\n          \"<\": \"&lt;\",\n          \">\": \"&gt;\",\n          '\"': \"&quot;\",\n          \"'\": \"&#39;\",\n        })[char],\n    );\n  const text = (value, max = 1000) =>\n    typeof value === \"string\" ? value.trim().slice(0, max) : \"\";\n  const art = {\n    arrow: '<path d=\"M5 12h14m-5-5 5 5-5 5\"/>',\n    idea: '<path d=\"M9 18h6m-5 3h4M8.5 15a6 6 0 1 1 7 0c-1 .8-1 1.5-1 3h-5c0-1.5 0-2.2-1-3Z\"/>',\n    github:\n      '<path d=\"M9 20c-5 1.5-5-2.5-7-3m14 6v-4a3.5 3.5 0 0 0-1-3c3-.4 6-1.5 6-6a5 5 0 0 0-1.5-3.5A4.5 4.5 0 0 0 19 3s-1.5-.5-4 1.5a12 12 0 0 0-6 0C6.5 2.5 5 3 5 3a4.5 4.5 0 0 0-.5 3.5A5 5 0 0 0 3 10c0 4.5 3 5.6 6 6a3.5 3.5 0 0 0-1 3v4\"/>',\n    coffee:\n      '<path d=\"M4 8h13v6a6.5 6.5 0 0 1-13 0V8Zm13 1h2a3 3 0 0 1 0 6h-2M3 21h16M7 2v3m4-3v3m4-3v3\"/>',\n    copy: '<rect x=\"8\" y=\"8\" width=\"13\" height=\"13\" rx=\"2\"/><path d=\"M16 8V3H3v13h5\"/>',\n    check: '<path d=\"m5 12 4 4L19 6\"/>',\n    heart:\n      '<path d=\"M20 5a5 5 0 0 0-7 0l-1 1-1-1a5 5 0 0 0-7 7l8 9 8-9a5 5 0 0 0 0-7Z\"/>',\n  };\n  const icon = (name) =>\n    `<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\">${art[name] || art.arrow}</svg>`;\n  function httpsUrl(raw) {\n    try {\n      const url = new URL(text(raw, 1500));\n      if (url.protocol !== \"https:\" || url.username || url.password) return \"\";\n      return url.href;\n    } catch (error) {\n      return \"\";\n    }\n  }\n  function repositoryUrl(raw) {\n    try {\n      const url = new URL(text(raw, 1000));\n      const parts = url.pathname.split(\"/\").filter(Boolean);\n      if (\n        url.protocol !== \"https:\" ||\n        url.hostname !== \"github.com\" ||\n        url.username ||\n        url.password ||\n        parts.length < 2\n      )\n        return \"\";\n      const owner = parts[0],\n        repo = parts[1].replace(/\\.git$/i, \"\");\n      if (\n        !/^[a-z0-9](?:[a-z0-9-]{0,38})$/i.test(owner) ||\n        !/^[a-z0-9_.-]{1,100}$/i.test(repo) ||\n        [\".\", \"..\"].includes(repo)\n      )\n        return \"\";\n      if (\n        parts.length > 2 &&\n        ![\"issues\", \"discussions\", \"pulls\"].includes(parts[2])\n      )\n        return \"\";\n      return `https://github.com/${owner}/${repo}`;\n    } catch (error) {\n      return \"\";\n    }\n  }\n  function inferRepository(href) {\n    try {\n      const url = new URL(href),\n        match = url.hostname.match(/^([a-z0-9-]+)\\.github\\.io$/i);\n      if (!match || url.protocol !== \"https:\") return \"\";\n      const segments = url.pathname.split(\"/\").filter(Boolean);\n      const first = segments[0] || \"\";\n      const rootFile =\n        segments.length === 1 &&\n        /\\.html?$/i.test(first) &&\n        !url.pathname.endsWith(\"/\");\n      const repo = !first || rootFile ? `${match[1]}.github.io` : first;\n      return repositoryUrl(`https://github.com/${match[1]}/${repo}`);\n    } catch (error) {\n      return \"\";\n    }\n  }\n  function publicBase(raw, href = \"\") {\n    let candidate = text(raw, 1500);\n    if (!candidate) {\n      try {\n        const here = new URL(href);\n        if (\n          here.protocol !== \"https:\" ||\n          /^(localhost|127\\.0\\.0\\.1|0\\.0\\.0\\.0|\\[::1\\])$/i.test(\n            here.hostname,\n          ) ||\n          /(?:\\.local|\\.e2b\\.app)$/i.test(here.hostname)\n        )\n          return \"\";\n        candidate = here.href;\n      } catch (error) {\n        return \"\";\n      }\n    }\n    const safe = httpsUrl(candidate);\n    if (!safe) return \"\";\n    const url = new URL(safe);\n    url.search = \"\";\n    url.hash = \"\";\n    if (/\\.html$/i.test(url.pathname))\n      url.pathname = url.pathname.slice(0, url.pathname.lastIndexOf(\"/\") + 1);\n    else if (!url.pathname.endsWith(\"/\")) url.pathname += \"/\";\n    return url.href;\n  }\n  function preferences(raw = DEFAULT_CREATOR) {\n    if (!raw || typeof raw !== \"object\" || Array.isArray(raw))\n      raw = DEFAULT_CREATOR;\n    return {\n      creatorName: text(raw.creatorName, 80),\n      portfolioUrl: text(raw.portfolioUrl, 1500),\n      publicUrl: text(raw.publicUrl, 1500),\n      githubRepository: text(raw.githubRepository, 1000),\n      donationUrl: text(raw.donationUrl, 1500),\n    };\n  }\n  function resolve(raw = DEFAULT_CREATOR, href = \"\") {\n    const saved = preferences(raw),\n      base = publicBase(saved.publicUrl, href);\n    const repository = saved.githubRepository\n      ? repositoryUrl(saved.githubRepository)\n      : inferRepository(base || href);\n    return {\n      ...saved,\n      creatorName: saved.creatorName || \"le créateur de bloclibre\",\n      portfolioUrl: httpsUrl(saved.portfolioUrl),\n      publicUrl: base,\n      githubRepository: repository,\n      donationUrl: httpsUrl(saved.donationUrl),\n      communityUrl: base ? new URL(\"communaute.html\", base).href : \"\",\n      detectedRepository: !saved.githubRepository && !!repository,\n    };\n  }\n  function creatorLink(config = DEFAULT_CREATOR) {\n    const name = text(config?.creatorName, 80) || \"le créateur de bloclibre\";\n    const url = httpsUrl(config?.portfolioUrl);\n    return url\n      ? `<a class=\"creator-profile-link\" href=\"${escape(url)}\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Portfolio de ${escape(name)} (nouvel onglet)\">${escape(name)}<span aria-hidden=\"true\"> ↗</span></a>`\n      : `<span class=\"creator-profile-name\">${escape(name)}</span>`;\n  }\n  function draft(values = {}) {\n    const kinds = {\n      feature: \"Nouvelle fonctionnalité\",\n      improvement: \"Amélioration\",\n      bug: \"Bug\",\n      accessibility: \"Accessibilité\",\n    };\n    const kind = kinds[values.kind] || kinds.feature;\n    const title = text(values.title, 100);\n    const body = `## ${kind}\\n\\n### Le besoin ou le problème\\n${text(values.need, 1000) || \"À compléter\"}\\n\\n### Ce que j’aimerais pouvoir faire\\n${text(values.solution, 1000) || \"À discuter ensemble\"}\\n\\n${text(values.context, 250) ? `### Contexte / exemple\\n${text(values.context, 250)}\\n\\n` : \"\"}---\\nBrouillon préparé depuis la page Idées & soutien de bloclibre. À relire avant publication. Ne pas partager de mot de passe, token ou donnée privée.`;\n    return {\n      title: `[${values.kind === \"bug\" ? \"Bug\" : \"Idée\"}] ${title || \"Une idée pour bloclibre\"}`,\n      body,\n    };\n  }\n  function issueUrl(repository, values) {\n    const repo = repositoryUrl(repository);\n    if (!repo) return \"\";\n    const d = draft(values),\n      url = new URL(`${repo}/issues/new`);\n    url.searchParams.set(\"title\", d.title);\n    url.searchParams.set(\"body\", d.body);\n    return url.href;\n  }\n  async function copyText(value) {\n    try {\n      await navigator.clipboard.writeText(value);\n      return true;\n    } catch (error) {\n      const textarea = document.createElement(\"textarea\");\n      textarea.value = value;\n      textarea.style.cssText = \"position:fixed;left:-9999px;top:0\";\n      document.body.append(textarea);\n      textarea.select();\n      let ok = false;\n      try {\n        ok = document.execCommand(\"copy\");\n      } catch (error) {}\n      textarea.remove();\n      return ok;\n    }\n  }\n  function mount(root, raw = DEFAULT_CREATOR, href = location.href) {\n    const cfg = resolve(raw, href),\n      repo = cfg.githubRepository,\n      support = cfg.donationUrl;\n    const repoLabel = repo\n      ? repo.replace(\"https://github.com/\", \"\")\n      : \"Dépôt GitHub à configurer\";\n    root.innerHTML = `\n    <header class=\"page-header\"><a class=\"community-brand\" ${cfg.publicUrl ? `href=\"${escape(cfg.publicUrl)}\" target=\"_blank\" rel=\"noopener noreferrer\"` : 'href=\"#community-main\"'}><span class=\"brand-mark\" aria-hidden=\"true\"><i></i><i></i><i></i><i></i></span><strong>bloclibre<span>.</span></strong><small>LE STUDIO LIBRE</small></a><nav aria-label=\"Navigation communauté\"><a href=\"#ideas\">Proposer une idée</a><a href=\"#support\">Soutenir</a>${cfg.publicUrl ? `<a class=\"header-studio\" href=\"${escape(cfg.publicUrl)}\" target=\"_blank\" rel=\"noopener noreferrer\">Ouvrir le studio ${icon(\"arrow\")}</a>` : \"\"}</nav></header>\n    <main id=\"community-main\">\n      <section class=\"community-hero\"><div><p class=\"eyebrow\"><span></span>FAISONS GRANDIR BLOCLIBRE, ENSEMBLE</p><h1>Une idée vaut<br>déjà un <em>café.</em></h1><p class=\"hero-description\">Le meilleur soutien, c’est de raconter ce qu’il vous manque.<br>Une petite friction, une grande envie : la suite du studio commence aussi avec vous.</p><div class=\"hero-actions\"><a class=\"c-button primary\" href=\"#ideas\">${icon(\"idea\")}Proposer une fonctionnalité ${icon(\"arrow\")}</a><a class=\"hero-secondary\" href=\"#support\">Ou offrir un café ${icon(\"coffee\")}</a></div><p class=\"hero-note\">Libre et gratuit. Donner n’est jamais obligatoire pour proposer une idée.</p></div><div class=\"idea-illustration\" aria-hidden=\"true\"><div class=\"idea-orbit\"></div><div class=\"floating-note note-one\"><span>UNE PETITE ENVIE</span><b>Et si on pouvait…</b><i></i><i></i></div><div class=\"coffee-card\">${icon(\"coffee\")}<span>Vos idées<br>font le reste.</span><i>✳</i></div><div class=\"floating-note note-two\"><span>À CONSTRUIRE ENSEMBLE</span>${icon(\"check\")}<b>Plus utile. Plus libre.</b></div><span class=\"hand-star\">✳</span></div></section>\n      <div class=\"community-values\"><span>${icon(\"idea\")}Les idées avant les dons</span><span>${icon(\"github\")}Des échanges publics sur GitHub</span><span>${icon(\"heart\")}Aucun service payant requis par le studio</span></div>\n      <section id=\"ideas\" class=\"ideas-section\"><div class=\"section-heading\"><div><p class=\"eyebrow\">01 · LES BONNES IDÉES N’ARRIVENT PAS TOUTES SEULES</p><h2>Qu’est-ce qu’on<br>améliore ensuite ?</h2></div><p>Décrivez ce que vous cherchez à faire, plutôt qu’une solution parfaite. On pourra en discuter sur GitHub.</p></div><div class=\"ideas-layout\"><form id=\"idea-form\" class=\"idea-form\"><div class=\"form-heading\"><span>${icon(\"idea\")}</span><div><h3>Votre idée, en quelques mots.</h3><p>Un brouillon clair, que vous relirez avant de le publier.</p></div></div><div class=\"form-row\"><label for=\"idea-kind\">De quoi s’agit-il ?<select id=\"idea-kind\" name=\"kind\"><option value=\"feature\">Nouvelle fonctionnalité</option><option value=\"improvement\">Amélioration</option><option value=\"bug\">Un bug à corriger</option><option value=\"accessibility\">Accessibilité</option></select></label><label class=\"title-field\" for=\"idea-title\">Un titre simple<input id=\"idea-title\" name=\"title\" maxlength=\"100\" required placeholder=\"Ex. Ajouter un bloc avant / après\"></label></div><label for=\"idea-need\">Quel besoin ou problème rencontrez-vous ? <span>*</span><textarea id=\"idea-need\" name=\"need\" rows=\"4\" maxlength=\"1000\" required placeholder=\"Aujourd’hui, quand j’essaie de…\"></textarea></label><label for=\"idea-solution\">Qu’aimeriez-vous pouvoir faire ? <small>Facultatif</small><textarea id=\"idea-solution\" name=\"solution\" rows=\"3\" maxlength=\"1000\" placeholder=\"Ce serait utile de pouvoir…\"></textarea></label><label for=\"idea-context\">Un exemple ou un contexte <small>Facultatif · public</small><input id=\"idea-context\" name=\"context\" maxlength=\"250\" placeholder=\"Un cas d’usage, un navigateur, une URL publique…\"></label><div class=\"privacy-note\">${icon(\"github\")}La proposition sera <strong>publique</strong> sur GitHub. Ne mettez ni mot de passe, ni token, ni donnée personnelle sensible.</div><div class=\"form-actions\"><button class=\"c-button primary\" id=\"submit-idea\" type=\"submit\" ${repo ? \"\" : \"disabled\"}>${icon(\"github\")}Préparer sur GitHub ${icon(\"arrow\")}</button><button class=\"copy-draft\" id=\"copy-idea\" type=\"button\">${icon(\"copy\")}Copier le brouillon</button></div><p class=\"form-explanation\">${repo ? \"Un compte GitHub est nécessaire pour publier. Ce formulaire ouvre une issue préremplie ; vous devrez la relire et la valider sur GitHub. Rien n’est envoyé automatiquement.\" : \"Aucun dépôt n’est encore configuré. Le créateur peut renseigner son URL dans bloclibre.config.js. En attendant, le brouillon peut être copié : il n’est pas transmis.\"}</p><p class=\"form-status\" id=\"idea-status\" role=\"status\" aria-live=\"polite\"></p><a id=\"idea-fallback-link\" class=\"fallback-link\" target=\"_blank\" rel=\"noopener noreferrer\" hidden>Ouvrir le brouillon sur GitHub ↗</a></form><aside class=\"ideas-aside\"><div class=\"follow-card\"><span class=\"card-icon\">${icon(\"github\")}</span><p class=\"eyebrow\">AVANT DE PROPOSER</p><h3>L’idée existe<br>peut-être déjà.</h3><p>Parcourez les demandes. Une réaction 👍 sur une idée existante aide à montrer ce qui vous serait utile.</p>${repo ? `<a class=\"c-button outline\" href=\"${escape(repo)}/issues\" target=\"_blank\" rel=\"noopener noreferrer\">Voir les demandes ${icon(\"arrow\")}</a><small class=\"repo-label\">${escape(repoLabel)}</small>` : '<span class=\"unconfigured-label\">Lien GitHub pas encore configuré</span>'}</div><div class=\"how-card\"><h3>Et après ?</h3><ol><li><b>01</b><span>Vous publiez votre proposition sur GitHub.</span></li><li><b>02</b><span>La discussion permet de préciser le besoin.</span></li><li><b>03</b><span>Les améliorations se construisent selon le temps et les contributions disponibles.</span></li></ol><p>Pas de vote fictif, pas de délai promis. Le suivi se fait dans les vraies discussions GitHub.</p></div></aside></div></section>\n      <section class=\"support-section\" id=\"support\"><div class=\"support-symbol\">${icon(\"coffee\")}<span>✳</span></div><div class=\"support-copy\"><p class=\"eyebrow\">02 · SI VOUS AVEZ ENVIE D’ALLER PLUS LOIN</p><h2>Un café pour la route ?</h2><p>Si bloclibre vous a fait gagner du temps, vous pouvez aussi soutenir ${creatorLink(cfg)}. C’est facultatif : vos idées restent les bienvenues, avec ou sans don.</p>${support ? `<a id=\"donation-link\" class=\"c-button primary\" href=\"${escape(support)}\" target=\"_blank\" rel=\"noopener noreferrer\">${icon(\"coffee\")}Offrir un café ${icon(\"arrow\")}</a><small class=\"payment-note\">Vous serez redirigé vers ${escape(new URL(support).hostname)}. Les montants, frais et conditions sont ceux de cette plateforme. Aucune carte ni transaction n’est traitée ici.</small>` : `<div class=\"donation-unavailable\" role=\"note\">${icon(\"coffee\")}Le soutien financier n’est pas encore ouvert.<span>En attendant, une bonne idée est déjà un très beau merci.</span></div>`}</div></section>\n      <section class=\"community-closing\"><p>Un outil libre est meilleur<br><em>quand il vous ressemble.</em></p><a href=\"#ideas\">Raconter mon idée ${icon(\"arrow\")}</a></section>\n    </main><footer class=\"page-footer\"><span>bloclibre Studio · Libre, ouvert, sans abonnement.<br>Créé par ${creatorLink(cfg)}</span><span>Aucun paiement ni message envoyé à votre insu.</span><span>© ${new Date().getFullYear()} · MIT</span></footer>`;\n    const form = root.querySelector(\"#idea-form\"),\n      status = root.querySelector(\"#idea-status\"),\n      fallback = root.querySelector(\"#idea-fallback-link\");\n    const values = () => Object.fromEntries(new FormData(form));\n    form.addEventListener(\"submit\", (event) => {\n      event.preventDefault();\n      if (!repo || !form.reportValidity()) return;\n      const url = issueUrl(repo, values());\n      if (url.length > 8000) {\n        status.textContent =\n          \"Le brouillon est trop long pour être transmis dans une URL. Copiez-le puis collez-le dans une nouvelle issue GitHub.\";\n        fallback.href = `${repo}/issues/new`;\n        fallback.textContent = \"Ouvrir une nouvelle issue vide sur GitHub ↗\";\n        fallback.hidden = false;\n        return;\n      }\n      fallback.href = url;\n      fallback.textContent = \"Ouvrir le brouillon sur GitHub ↗\";\n      fallback.hidden = false;\n      const link = document.createElement(\"a\");\n      link.href = url;\n      link.target = \"_blank\";\n      link.rel = \"noopener noreferrer\";\n      document.body.append(link);\n      link.click();\n      link.remove();\n      status.textContent =\n        \"GitHub doit s’ouvrir avec votre brouillon. Connectez-vous, relisez-le puis cliquez sur le bouton de publication sur GitHub. Rien n’a été envoyé automatiquement.\";\n    });\n    root.querySelector(\"#copy-idea\").addEventListener(\"click\", async () => {\n      const d = draft(values()),\n        ok = await copyText(`${d.title}\\n\\n${d.body}`);\n      status.textContent = ok\n        ? \"Brouillon copié. Il reste à le publier sur GitHub pour qu’il soit reçu.\"\n        : \"La copie n’est pas autorisée ici. Sélectionnez vos textes pour les conserver ; aucune proposition n’a été envoyée.\";\n    });\n    if (window.parent !== window)\n      document.addEventListener(\"keydown\", (event) => {\n        if (event.key === \"Escape\")\n          window.parent.postMessage({ type: \"bloclibre:close-community\" }, \"*\");\n      });\n    return cfg;\n  }\n  return {\n    escape,\n    creatorLink,\n    preferences,\n    resolve,\n    httpsUrl,\n    repositoryUrl,\n    inferRepository,\n    publicBase,\n    draft,\n    issueUrl,\n    mount,\n  };\n})();\n\nBloclibreCommunity.mount(document.getElementById(\"community-root\"), window.BLOCLIBRE_CREATOR);\n\n    <\/script>\n  </body>\n</html>\n";
+const CREATOR_PREFERENCE_KEY = `bloclibre.creator.v1:${PROJECT_SCOPE}`;
+const compiledCreatorPreferences = BloclibreCommunity.preferences(
+  window.BLOCLIBRE_CREATOR,
+);
+const creatorConfigFingerprint = JSON.stringify(compiledCreatorPreferences);
+let creatorPreferences = { ...compiledCreatorPreferences };
+try {
+  const saved = JSON.parse(
+    localStorage.getItem(CREATOR_PREFERENCE_KEY) || "null",
+  );
+  if (saved?.base === creatorConfigFingerprint)
+    creatorPreferences = BloclibreCommunity.preferences(saved.values);
+} catch (error) {
+  /* La configuration publique et la détection restent utilisables. */
+}
+function creatorContext() {
+  return BloclibreCommunity.resolve(creatorPreferences, location.href);
+}
+function updateStudioCreatorCredit() {
+  const credit = $(".open-source-note");
+  if (!credit) return;
+  const markup = `${icon("unlock")}<span>Studio 2.1.1 · MIT<br>Créé par ${BloclibreCommunity.creatorLink(creatorContext())}</span>`;
+  if (credit.innerHTML !== markup) credit.innerHTML = markup;
+}
+function publicCreatorScript(config = creatorPreferences) {
+  const json = JSON.stringify(BloclibreCommunity.preferences(config), null, 2)
+    .replace(/</g, "\\u003c")
+    .replace(/>/g, "\\u003e");
+  return `/* Configuration PUBLIQUE de bloclibre. Aucun secret ni projet privé dans ce fichier. Licence MIT. */\nwindow.BLOCLIBRE_CREATOR = ${json};\n`;
+}
+function communityDocument(config = creatorPreferences) {
+  const resolved = BloclibreCommunity.resolve(config, location.href);
+  const inline = publicCreatorScript(resolved).replace(
+    /<\/script/gi,
+    "<\\/script",
+  );
+  return COMMUNITY_TEMPLATE.replace(
+    /<script\b[^>]*id="bloclibre-public-config"[^>]*>\s*<\/script>/i,
+    () => `<script>${inline}<\/script>`,
+  );
+}
+function siteSignature(d, editor = false) {
+  const settings = d.settings || {},
+    showName = settings.showSiteName !== false,
+    showCredit = settings.showAttribution !== false;
+  if (!showName && !showCredit) return "";
+  const context = creatorContext();
+  const name = `<span class="bl-site-name">${esc(d.title || "Sans titre")}</span>`;
+  const credit = context.communityUrl
+    ? `<a class="bl-site-attribution" href="${esc(context.communityUrl)}" target="_blank" rel="noopener noreferrer">Créé avec <strong>bloclibre</strong><span aria-hidden="true"> ↗</span></a>`
+    : '<span class="bl-site-attribution">Créé avec <strong>bloclibre</strong></span>';
+  return `<div class="bl-site-signature" role="note" aria-label="Nom du site et outil de création"${editor ? ' data-site-signature title="Modifier ou retirer dans Thème → Nom & signature"' : ""}><div class="bl-site-signature-inner">${showName ? name : ""}${showName && showCredit ? '<span class="bl-signature-dot" aria-hidden="true">·</span>' : ""}${showCredit ? credit : ""}</div></div>`;
+}
+const signatureSiteBody = siteBody;
+siteBody = function (d, editor = false) {
+  const body = signatureSiteBody(d, editor),
+    site = renderContext?.site || d;
+  const mark = siteSignature(site, editor);
+  return mark ? body.replace(/<\/main>\s*$/, () => `${mark}\n</main>`) : body;
+};
+const signatureThemeInspector = renderThemeInspector;
+renderThemeInspector = function (el) {
+  signatureThemeInspector(el);
+  const wrapper = document.createElement("div");
+  wrapper.innerHTML = section(
+    "Nom & signature",
+    `<p class="inspector-help" style="margin-top:0">Le nom réel du projet est repris automatiquement sur toutes les pages. Ces deux mentions sont facultatives.</p><label class="checkbox-field"><input type="checkbox" data-setting="showSiteName"${doc.settings.showSiteName !== false ? " checked" : ""}>Afficher le nom de ce site</label><label class="checkbox-field"><input type="checkbox" data-setting="showAttribution"${doc.settings.showAttribution !== false ? " checked" : ""}>Afficher « Créé avec bloclibre »</label><div class="signature-inspector-preview"><strong${doc.settings.showSiteName === false ? " hidden" : ""}>${esc(doc.title || "Sans titre")}</strong><span data-signature-preview-credit${doc.settings.showAttribution === false ? " hidden" : ""}>Créé avec bloclibre</span><small data-signature-preview-empty${doc.settings.showSiteName === false && doc.settings.showAttribution === false ? "" : " hidden"}>Aucune mention affichée</small></div><p class="inspector-help">Décochez les deux options pour supprimer entièrement cette ligne. La signature n’est pas un filigrane imposé.</p><button class="button button-ghost button-small button-full" data-open-community>${icon("heart")}Idées & soutien du créateur</button>`,
+  );
+  const first = $(".inspector-section", el);
+  if (first) first.after(...wrapper.childNodes);
+  else el.append(...wrapper.childNodes);
+};
+const signatureUpdateMeta = updateMeta;
+updateMeta = function () {
+  signatureUpdateMeta();
+  updateStudioCreatorCredit();
+  try {
+    const fd = frame.contentDocument;
+    if (fd)
+      $$(".bl-site-name", fd).forEach(
+        (el) => (el.textContent = doc.title || "Sans titre"),
+      );
+  } catch (error) {}
+  $$(".signature-inspector-preview>strong").forEach((el) => {
+    el.textContent = doc.title || "Sans titre";
+    el.hidden = doc.settings.showSiteName === false;
+  });
+  $$("[data-signature-preview-credit]").forEach(
+    (el) => (el.hidden = doc.settings.showAttribution === false),
+  );
+  $$("[data-signature-preview-empty]").forEach(
+    (el) =>
+      (el.hidden = !(
+        doc.settings.showSiteName === false &&
+        doc.settings.showAttribution === false
+      )),
+  );
+};
+const signatureFrameReady = studioFrameReady;
+studioFrameReady = function (fd) {
+  signatureFrameReady(fd);
+  fd.addEventListener("click", (event) => {
+    if (!event.target.closest("[data-site-signature]")) return;
+    event.preventDefault();
+    inspectorTab = "theme";
+    renderInspector();
+    if (matchMedia("(max-width:1050px)").matches) openPanel("right");
+  });
+};
+function renderCommunityModal() {
+  const context = creatorContext();
+  $("#modal-root").innerHTML = modalShell(
+    "Vos idées font grandir bloclibre.",
+    "Les suggestions d’abord. Le café, seulement si vous en avez envie.",
+    "heart",
+    `<div class="community-modal-body"><iframe id="community-frame" title="Idées et soutien de bloclibre" sandbox="allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox" referrerpolicy="no-referrer"></iframe></div>`,
+    `<span class="modal-footer-note">${icon("shield")}${context.githubRepository ? "Vous relisez puis publiez votre proposition sur GitHub." : "Dépôt à configurer, ou détection automatique après hébergement sur github.io."}</span><button class="button button-light button-small" data-open-creator-settings>${icon("sliders")}Configurer mon installation</button>`,
+    "studio-community-modal",
+  );
+  $("#community-frame").srcdoc = communityDocument();
+}
+function creatorField(key, label, placeholder, help = "") {
+  return field(
+    label,
+    `<input class="control" data-creator-field="${key}" id="creator-${key}" value="${esc(creatorPreferences[key])}" placeholder="${esc(placeholder)}" maxlength="1500" ${key === "creatorName" ? "" : 'type="url"'} aria-label="${esc(label)}">`,
+    help,
+  );
+}
+function renderCreatorSettingsModal() {
+  const context = creatorContext();
+  $("#modal-root").innerHTML = modalShell(
+    "L’espace du créateur.",
+    "Configurez les vraies destinations publiques de votre installation, sans clé API.",
+    "sliders",
+    `<div class="modal-body"><div class="creator-config-notice">${icon("info")}Ces réglages concernent <strong>le constructeur bloclibre</strong>, pas le site personnel en cours. Ils sont publics : aucun mot de passe, token ou projet privé ici.</div><form id="creator-settings-form">${creatorField("creatorName", "Votre nom ou signature", "Joavant", "Il apparaît dans les crédits du studio et sur la page de soutien.")}${creatorField("portfolioUrl", "Lien vers votre portfolio", "https://joavant.github.io/portfolio/", "Facultatif. Rend votre nom cliquable dans les crédits. Ce n’est ni l’URL du constructeur, ni le dépôt pour les idées, ni un lien de don.")}${creatorField("publicUrl", "URL publique du constructeur", "https://pseudo.github.io/constructeur/", "Pas l’URL du site créé. Laissez vide pour détecter l’adresse HTTPS courante ; les fichiers locaux ne deviennent jamais un faux lien public.")}${creatorField("githubRepository", "Dépôt GitHub pour les idées", "https://github.com/pseudo/bloclibre", "Laissez vide sur github.io pour détecter le dépôt correspondant. Activez Issues dans les réglages de ce dépôt. Les visiteurs doivent valider leur proposition sur GitHub.")}${creatorField("donationUrl", "Lien pour offrir un café", "https://buymeacoffee.com/votre-profil", "Facultatif. Tant qu’il est vide, aucun paiement n’est proposé. Utilisez votre vrai lien HTTPS de soutien ; la plateforme traite les dons, pas bloclibre.")}<div class="creator-detection"><strong>Destinations actuellement résolues</strong><dl><dt>Portfolio du créateur</dt><dd>${context.portfolioUrl ? esc(context.portfolioUrl) : "Aucun lien — nom affiché sans lien."}</dd><dt>Page communauté</dt><dd>${context.communityUrl ? esc(context.communityUrl) : "Non définie hors hébergement HTTPS / configuration manuelle."}</dd><dt>Demandes GitHub</dt><dd>${context.githubRepository ? esc(context.githubRepository) : "Non défini — aucun message n’est transmis."}</dd><dt>Dons</dt><dd>${context.donationUrl ? esc(context.donationUrl) : "Non activés."}</dd></dl></div><p id="creator-config-status" class="inspector-help" role="status">Appliquer ne modifie que l’aperçu et ce navigateur. Pour tous vos visiteurs, téléchargez le fichier public et remplacez bloclibre.config.js à la racine de votre dépôt. Pas de compilation nécessaire.</p></form><div class="creator-publish-help"><strong>Pour publier ces réglages</strong><ol><li>Appliquez les valeurs et vérifiez l’aperçu.</li><li>Téléchargez <code>bloclibre.config.js</code>, ou le petit pack public.</li><li>Remplacez le fichier sur votre hébergement, puis rechargez la page publique.</li></ol><p>Le pack contient uniquement la configuration publique, la page communauté et un mode d’emploi. Aucun projet JSON, média personnel ou historique n’est inclus.</p><button type="button" class="button button-light button-small" data-download-community-pack>${icon("download")}Télécharger le pack communauté .zip</button></div></div>`,
+    `<button class="button button-light button-small" data-reset-creator>Réinitialiser l’aperçu</button><button class="button button-light button-small" data-download-creator-config>${icon("download")}Configuration .js</button><button class="button button-primary button-small" data-save-creator>${icon("check")}Appliquer</button>`,
+    "studio-creator-modal",
+  );
+}
+function captureCreatorSettings() {
+  const form = $("#creator-settings-form");
+  if (!form) return true;
+  const next = {};
+  for (const input of $$("[data-creator-field]", form)) {
+    const key = input.dataset.creatorField,
+      value = input.value.trim();
+    input.setCustomValidity("");
+    if (
+      value &&
+      key === "githubRepository" &&
+      !BloclibreCommunity.repositoryUrl(value)
+    )
+      input.setCustomValidity(
+        "Indiquez un vrai dépôt https://github.com/proprietaire/depot.",
+      );
+    else if (
+      value &&
+      key !== "creatorName" &&
+      key !== "githubRepository" &&
+      !BloclibreCommunity.httpsUrl(value)
+    )
+      input.setCustomValidity(
+        "Utilisez une URL HTTPS complète, sans identifiant ni mot de passe.",
+      );
+    if (!input.reportValidity()) return false;
+    next[key] = value;
+  }
+  creatorPreferences = BloclibreCommunity.preferences(next);
+  updateStudioCreatorCredit();
+  let persisted = true;
+  try {
+    localStorage.setItem(
+      CREATOR_PREFERENCE_KEY,
+      JSON.stringify({
+        base: creatorConfigFingerprint,
+        values: creatorPreferences,
+      }),
+    );
+  } catch (error) {
+    persisted = false;
+  }
+  scheduleCanvas(0);
+  const status = $("#creator-config-status");
+  if (status)
+    status.textContent = persisted
+      ? "Appliqué dans ce navigateur. Téléchargez puis publiez le fichier de configuration pour l’activer pour tous vos visiteurs."
+      : "Appliqué pour cette session seulement : stockage local indisponible. Téléchargez la configuration pour la conserver.";
+  return true;
+}
+function downloadCreatorConfig() {
+  if (!captureCreatorSettings()) return;
+  download(
+    publicCreatorScript(),
+    "bloclibre.config.js",
+    "text/javascript;charset=utf-8",
+  );
+  toast(
+    "Configuration publique téléchargée. Remplacez ce fichier à la racine de votre hébergement.",
+  );
+}
+function downloadCommunityPack() {
+  if (!captureCreatorSettings()) return;
+  const guide = `# Idées & soutien de bloclibre\n\nRemplacez bloclibre.config.js et communaute.html à la racine de votre installation du constructeur. Gardez votre index.html Studio 2.1 ou ultérieur. Aucun projet privé n’est inclus.\n\nActivez GitHub Issues dans le dépôt indiqué. Sans URL explicite, la détection fonctionne sur les adresses pseudo.github.io/depot/ (pas automatiquement sur un domaine personnalisé). Le visiteur ouvre un brouillon prérempli et doit le publier lui-même sur GitHub.\n\nUn lien de don vide laisse le soutien financier désactivé. Configurez votre vrai lien HTTPS de don lorsque votre compte est prêt. Aucun paiement n’est traité par le constructeur.\n\nLes paramètres sont publics, sans clé API ni token.\n`;
+  download(
+    zipArchive([
+      ["bloclibre.config.js", publicCreatorScript()],
+      ["communaute.html", COMMUNITY_TEMPLATE],
+      ["LIRE-CONFIGURATION.md", guide],
+      ["LICENSE", STUDIO_LICENSE],
+    ]),
+    "bloclibre-communaute.zip",
+    "application/zip",
+  );
+}
+const communityOpenModal = openModal;
+openModal = function (type) {
+  communityOpenModal(type);
+  if (type === "community") renderCommunityModal();
+  if (type === "creator-settings") renderCreatorSettingsModal();
+};
+const communityToggleMenu = toggleMenu;
+toggleMenu = function () {
+  communityToggleMenu();
+  const menu = $("#project-menu");
+  if (!menu.hidden && !$("[data-open-community]", menu))
+    menu.insertAdjacentHTML(
+      "beforeend",
+      `<hr><button data-open-community>${icon("heart")}Idées & soutien</button><button data-open-creator-settings>${icon("sliders")}Configurer mon installation</button>`,
+    );
+};
+const communityInitStudio = initStudio;
+initStudio = function () {
+  communityInitStudio();
+  updateStudioCreatorCredit();
+  const guide = $(".studio-rail [data-open-guide]");
+  guide?.insertAdjacentHTML(
+    "beforebegin",
+    `<button data-open-community class="rail-community" title="Idées & soutien" aria-label="Proposer une idée et soutenir le créateur de bloclibre">${icon("heart")}<span>Idées & soutien</span></button>`,
+  );
+  document.addEventListener("click", (event) => {
+    if (event.target.closest("[data-open-community]")) openModal("community");
+    if (event.target.closest("[data-open-creator-settings]"))
+      openModal("creator-settings");
+    if (event.target.closest("[data-save-creator]")) {
+      if (captureCreatorSettings()) {
+        toast(
+          "Réglages appliqués à l’aperçu. Publiez la configuration pour les partager.",
+        );
+        const status = $("#creator-config-status")?.textContent;
+        renderCreatorSettingsModal();
+        if (status) $("#creator-config-status").textContent = status;
+      }
+    }
+    if (event.target.closest("[data-download-creator-config]"))
+      downloadCreatorConfig();
+    if (event.target.closest("[data-download-community-pack]"))
+      downloadCommunityPack();
+    if (event.target.closest("[data-reset-creator]")) {
+      creatorPreferences = { ...compiledCreatorPreferences };
+      updateStudioCreatorCredit();
+      try {
+        localStorage.removeItem(CREATOR_PREFERENCE_KEY);
+      } catch (error) {}
+      scheduleCanvas(0);
+      renderCreatorSettingsModal();
+      toast("Aperçu remis à la configuration publiée.");
+    }
+  });
+  window.addEventListener("message", (event) => {
+    if (
+      modalState === "community" &&
+      event.source === $("#community-frame")?.contentWindow &&
+      event.data?.type === "bloclibre:close-community"
+    )
+      closeModal();
+  });
+  document.addEventListener("submit", (event) => {
+    if (event.target.id === "creator-settings-form") {
+      event.preventDefault();
+      captureCreatorSettings();
+    }
+  });
+};
+const communityCommands = buildCommands;
+buildCommands = function () {
+  const commands = communityCommands();
+  const query = commandQuery
+    .trim()
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "");
+  const extras = [
+    {
+      id: "community",
+      ico: "heart",
+      label: "Proposer une idée ou soutenir bloclibre",
+      desc: "GitHub Issues et café facultatif",
+      group: "Communauté",
+      run: () => openModal("community"),
+    },
+    {
+      id: "creator-settings",
+      ico: "sliders",
+      label: "Configurer les liens du créateur",
+      desc: "Dépôt GitHub, page publique et dons",
+      group: "Communauté",
+      run: () => openModal("creator-settings"),
+    },
+  ];
+  return [
+    ...commands,
+    ...extras.filter(
+      (item) =>
+        !query ||
+        `${item.label} ${item.desc}`
+          .toLowerCase()
+          .normalize("NFD")
+          .replace(/[\u0300-\u036f]/g, "")
+          .includes(query),
+    ),
+  ].slice(0, 25);
+};
+
+const creatorAboutModal = renderAboutModal;
+renderAboutModal = function () {
+  creatorAboutModal();
+  $(".about-description")?.insertAdjacentHTML(
+    "afterend",
+    `<p class="about-creator-credit">Créé par ${BloclibreCommunity.creatorLink(creatorContext())}</p>`,
+  );
 };
 
 
