@@ -1,141 +1,245 @@
-# bloclibre Studio
+# bloclibre Studio 2.1.1
 
-**Votre site. Votre code. Vos règles.**
+**Votre site, votre code, vos règles.** Un constructeur visuel de sites statiques, en français, pensé pour un portfolio personnel, un hackathon ou le lancement d’un projet.
 
-Un constructeur visuel de sites web statiques, en français, pour créer un portfolio, présenter un projet de hackathon ou lancer une vitrine personnelle — puis récupérer les fichiers prêts à publier.
+Créé par **[Joavant](https://joavant.github.io/portfolio/)**. Son nom est cliquable dans les crédits du studio, la fenêtre À propos et la page Idées & soutien. La licence reste MIT, sans attribution visible obligatoire sur les sites créés.
 
-**Gratuit · Open source MIT · Sans abonnement · Sans backend · Sans bibliothèque externe**
+**Gratuit · Open source MIT · Sans compte · Sans abonnement · Sans backend · Aucune dépendance d’exécution**
 
-Créé par **[Joavant](https://joavant.github.io/portfolio/)**.
+Composez des pages avec des blocs, personnalisez le rendu et emportez un vrai site HTML/CSS/JavaScript. L’éditeur est indépendant et non affilié à WordPress.
 
----
+## Commencer maintenant
 
-## Le principe
+Le fichier **`index.html` à la racine contient toute l’application**, déjà assemblée : aucun `npm install`, serveur ou outil de compilation n’est nécessaire pour l’utiliser. Pour publier aussi l’espace du créateur, conservez **`communaute.html`** et **`bloclibre.config.js`** à côté. Ce dernier est un petit fichier de configuration locale optionnel, pas une bibliothèque externe.
 
-Composez vos pages avec des blocs, modifiez leur contenu directement dans l’éditeur et personnalisez leur apparence. Quand le résultat vous convient, exportez votre site en HTML/CSS/JavaScript.
+- Ouvrez `index.html` dans un navigateur récent, **ou** hébergez-le sur GitHub Pages.
+- Cliquez sur le logo / l’icône dossier pour retrouver **Mes projets**.
+- Choisissez un modèle dans **Nouveau site**, puis remplacez ses contenus d’exemple.
+- **Ctrl / Cmd + S** télécharge le projet JSON, pour garder une vraie sauvegarde.
+- **Exporter le site → Site complet .zip** prépare les fichiers à publier.
 
-L’édition se fait dans votre navigateur. Aucun compte bloclibre, service cloud ou abonnement n’est nécessaire pour créer et exporter un site.
+Pour un parcours concret, consultez **[DEMARRAGE.md](DEMARRAGE.md)** : portfolio et hackathon, de la première page à la publication.
 
-Inspiré des éditeurs par blocs comme WordPress, bloclibre reste un projet indépendant : il ne s’agit ni d’un thème, ni d’une extension, ni d’un service affilié à WordPress.
+> **Deux `index.html`, deux usages différents.** Celui fourni ici est le **constructeur**. Celui du ZIP créé par l’export est **votre site final**. Publiez-les dans deux dépôts ou dossiers différents si vous souhaitez conserver les deux en ligne.
 
-## Fonctionnalités
+## Nouveau dans Studio 2.1
 
-| Fonctionnalité          | Détails                                                                                                 |
-| ----------------------- | ------------------------------------------------------------------------------------------------------- |
-| **Éditeur visuel**      | 31 types de blocs, édition directe des textes, glisser-déposer, duplication et historique.              |
-| **Sites multipages**    | Jusqu’à 25 pages par projet, page d’accueil au choix et navigation automatique.                         |
-| **Modèles et sections** | 6 modèles personnalisables, une page blanche et 17 sections prêtes à modifier.                          |
-| **Responsive**          | Aperçu ordinateur, tablette et mobile ; réglages de taille, d’espacement, de colonnes et de visibilité. |
-| **Personnalisation**    | Couleurs, polices système, fonds, dégradés, bordures, ombres, favicon et CSS personnalisé.              |
-| **Médias**              | Images locales, galerie, fichiers PDF/TXT et téléchargement de CV.                                      |
-| **Interactions**        | FAQ, onglets, agrandissement d’images, copie de code et compte à rebours.                               |
-| **Vidéos**              | Vidéos natives par URL ; lecteurs YouTube/Vimeo chargés uniquement après un clic.                       |
-| **Référencement**       | Titres et descriptions par page, métadonnées de partage, canoniques et sitemap lorsque configurés.      |
-| **Sauvegarde locale**   | Plusieurs projets, points de restauration et fichier JSON portable.                                     |
-| **Export libre**        | Page HTML autonome, fragment avec styles ou ZIP du site complet.                                        |
+- **Vrai nom du site + « Créé avec bloclibre »**, visibles par défaut sur toutes les pages. Modifiez le nom en haut ; retirez chaque mention indépendamment dans **Thème → Nom & signature**. Vos choix sont conservés dans les projets et tous les exports, sans lien visible imposé.
+- Page publique **Idées & soutien** (`communaute.html`), accessible aussi via l’icône cœur : propositions de fonctionnalités et améliorations en priorité, café facultatif en second.
+- **GitHub Issues** préremplies, avec relecture et publication par le visiteur. Détection du dépôt sur `github.io`, configuration manuelle sur domaine personnalisé. Aucun envoi automatique, aucun vote fictif, aucun token requis.
+- **Aucun paiement activé par défaut.** Sans véritable lien de don configuré, la page indique honnêtement que le soutien financier n’est pas encore ouvert.
+- Menu du projet → **Configurer mon installation** : aperçu local, téléchargement d’une configuration publique `.js` ou d’un pack communauté, à publier vous-même. Les destinations du créateur restent distinctes de l’URL du site créé.
 
-### Des bases pour différents projets
+Le guide **[COMMUNAUTE.md](COMMUNAUTE.md)** explique les réglages, la publication et l’activation future d’un véritable lien de soutien. Le constructeur reste gratuit et libre. Un compte GitHub n’est nécessaire que pour publier une idée sur GitHub, pas pour créer ou exporter un site.
 
-- **Portfolio créatif** : accueil, projets, parcours et contact.
-- **Hackathon** : présentation du projet, équipe et démonstration.
-- **Produit / SaaS** : bénéfices, fonctionnalités, offres et contact.
-- **Atelier créatif** : une vitrine pour un studio ou un indépendant.
-- **Portfolio éditorial** : une présentation visuelle de réalisations.
-- **Lancement** : une page pour faire découvrir une nouveauté.
-- **Page blanche** : pour partir de zéro.
+## Ce que Studio sait faire
 
-Chaque modèle crée un nouveau projet. Les textes, noms et chiffres de démonstration sont à remplacer par vos propres contenus.
+### Composer visuellement
 
-## Démarrer
+- **31 types de blocs**, édition directe des textes, inspecteur de contenu et de styles.
+- Glisser-déposer depuis la bibliothèque, la structure, les sections et la médiathèque.
+- Sections imbriquées, colonnes de 1 à 4, groupes de boutons, déplacement à la poignée.
+- Copier / couper / coller des blocs, copier / coller des styles, duplication et regroupement.
+- **17 sections prêtes à modifier**, plus vos propres composants enregistrés. Les composants insérés sont des **copies indépendantes**, pas des symboles liés.
+- Fil d’Ariane et structure pour retrouver les éléments imbriqués.
+- Annulation / rétablissement : jusqu’à 80 étapes, avec réduction de l’historique des projets lourds pour limiter la mémoire.
 
-1. Cliquer sur le [lien](https://joavant.github.io/Bloclibre/).
-2. Choisissez un modèle ou une page blanche.
-3. Ajoutez vos blocs, textes, images et liens.
-4. Vérifiez les différents formats dans **Aperçu**.
-5. Utilisez **Exporter le site → Site complet .zip** pour préparer la publication.
+### Construire un vrai site multipage
 
-> [!IMPORTANT]
-> Les projets sont enregistrés sur votre navigateur, pas dans un cloud. **Ctrl / Cmd + S** télécharge une sauvegarde JSON : gardez-en une copie hors du navigateur.
+- Jusqu’à **25 pages par projet** : ajouter, dupliquer, supprimer et réordonner.
+- Une page d’accueil `index.html`, les autres pages en `nom-de-page.html`.
+- Navigation automatique depuis les pages, sélection d’une page comme cible d’un bouton.
+- Réécriture des liens de blocs pris en charge lors d’un changement de slug / d’accueil. Vérifiez quand même les liens saisis dans du HTML libre et les URL absolues.
+- Navigation et pied de page synchronisables entre les blocs racine **déjà marqués comme synchronisés**. Une nouvelle page reprend les éléments partagés de la page active. On peut garder une page sans navigation ou sans pied de page.
+- Masquage d’une page dans la navigation et exclusion d’une page de l’export public.
+- Aperçu interactif : navigation entre pages, formats ordinateur / tablette / mobile.
 
-### Publier un site créé avec bloclibre
+### Personnaliser
 
-1. Dans le studio, exportez **Site complet .zip**.
-2. Décompressez cette archive.
-3. Déposez son contenu dans le dépôt destiné à votre site, en conservant le dossier `assets/` et les noms de fichiers.
-4. Activez GitHub Pages ou autre hebergeur et vérifiez le résultat en ligne.
+- Thème global : couleurs, polices système, police des titres, largeur, favicon et langue déclarée du site.
+- Par bloc : typographie, alignement, espacements, dégradé, fond image, voile, bordure, ombre, opacité et animation d’apparition.
+- Surcharges tablette / mobile : taille des textes, espacements, nombre de colonnes, ordre et visibilité.
+- Ancres, classes CSS et CSS personnalisé global ou par page. Les styles explicites d’un bloc restent prioritaires sur le thème global.
+- Mode focus et ambiance sombre de l’éditeur, indépendants des couleurs du site.
+- La langue déclarée change l’attribut `lang` ; elle ne traduit pas les textes ni les libellés des composants, qui sont en français par défaut.
 
-> [!NOTE]
-> Le `index.html` de ce dépôt est le **constructeur**. Celui du ZIP exporté est **votre site final**.
+### Médias, interactions et publication
 
-## Sauvegardes et exports
+- Médiathèque locale : jusqu’à 150 images ; photos optimisées dans le navigateur.
+- Bloc **Fichier / CV** : import local PDF ou TXT, ou URL de téléchargement.
+- Galerie avec agrandissement, FAQ native, onglets accessibles au clavier et copie de code.
+- Vidéo native par URL MP4 / WebM. YouTube / Vimeo intégrés **uniquement après un clic**, pas de lecteur tiers chargé à l’ouverture.
+- Compte à rebours dynamique avec date cible conservée en heure absolue.
+- Contact : formulaire qui **prépare un email dans la messagerie du visiteur**. Aucun envoi serveur n’est simulé. Une application de messagerie configurée est nécessaire ; un lien email direct est aussi affiché.
+- SEO par page : titre, description, `noindex`, URL canonique, métadonnées Open Graph, image de partage publique.
+- Vérification locale avant publication : titres, alternatives d’images, ancres, liens, descriptions, contenus de démonstration et contrastes indicatifs.
 
-| Format                  | Utilisation                                                                                                                     |
-| ----------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
-| **`.bloclibre.json`**   | Conserver et réimporter le projet éditable : pages, réglages, médias et composants.                                             |
-| **Page `.html`**        | Publier une page autonome, avec ses styles et ses interactions. Ses liens vers les autres pages nécessitent aussi ces fichiers. |
-| **Fragment + CSS**      | Intégrer le contenu d’une page dans une page existante.                                                                         |
-| **CSS / JavaScript**    | Consulter et copier les styles ou les interactions.                                                                             |
-| **Site complet `.zip`** | Publier les pages et leurs ressources organisées en fichiers.                                                                   |
+### Blocs inclus
 
-Le ZIP public exclut le JSON de travail et les pages marquées comme brouillons. Il contient notamment les pages publiées, les ressources utilisées, `robots.txt`, `.nojekyll`, une page 404 et la licence des composants. Un sitemap est ajouté si l’URL publique du site est renseignée.
+**Texte & essentiels** — Titre H1–H6, texte, image, bouton, badge.
 
-**Le HTML ou le ZIP public ne remplacent pas le JSON pour reprendre l’édition.** Gardez votre projet JSON à part, surtout s’il contient des données personnelles ou des contenus non publiés.
+**Structure** — Section, colonnes, séparateur, espacement, groupe de boutons, pied de page.
 
-## Nom du site et crédits
+**Portfolio** — Projet, compétences, parcours, réseaux & liens.
 
-Chaque site affiche par défaut **son vrai nom** et la mention **« Créé avec bloclibre »**. Ces deux éléments sont indépendamment désactivables dans **Thème → Nom & signature**.
+**Médias** — Galerie, fichier / CV, vidéo native, vidéo intégrée.
 
-Le nom du projet se modifie dans l’en-tête ou dans les réglages du thème. Il est repris sur les pages et dans les exports, sans être confondu avec le titre SEO d’une page.
+**Autres** — Liste, citation, carte, navigation, HTML libre filtré, code, FAQ, onglets, chiffre clé, compte à rebours, offre / tarif, formulaire email.
 
-## Idées, retours et contributions
+## Modèles fournis
 
-**Les idées de fonctionnalités sont la priorité.** Si quelque chose vous manque, ouvrez une issue dans l’onglet **Issues** de ce dépôt.
+| Modèle                    | Pages | Usage                                      |
+| ------------------------- | ----: | ------------------------------------------ |
+| Portfolio créatif         |     4 | Accueil, projets, à propos, contact        |
+| Le projet qui se démarque |     3 | Pitch de hackathon, équipe, démo           |
+| Un produit, une promesse  |     3 | Landing, fonctionnalités / offres, contact |
+| Atelier créatif           |     1 | Studio, artisan ou indépendant             |
+| Portfolio éditorial       |     1 | Présentation visuelle de réalisations      |
+| Lancement tout en douceur |     1 | Une nouveauté à faire découvrir            |
+| Page blanche              |     1 | Création entièrement libre                 |
 
-Pour une proposition, expliquez :
+**Créer depuis un modèle ajoute un nouveau projet** : le projet précédent n’est pas remplacé. Les noms, chiffres, illustrations et adresses de contact sont des exemples à personnaliser.
 
-- ce que vous cherchez à faire ;
-- la difficulté rencontrée ;
-- ce qui vous aiderait, avec un exemple si possible.
+## Les formats d’export
 
-Pour un bug, ajoutez les étapes de reproduction, le résultat attendu et le navigateur utilisé. Évitez de joindre un projet contenant des secrets ou des données personnelles.
+| Format                       | À quoi il sert                                                                                                                |
+| ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| **Projet `.bloclibre.json`** | Rééditer le site complet : pages, réglages, médias et composants. Imports v1 et v2 acceptés.                                  |
+| **Page `.html`**             | Une page autonome, styles et interactions inclus. Ses liens vers les autres pages nécessitent évidemment ces autres fichiers. |
+| **Fragment + CSS**           | Intégrer le contenu d’une page dans une autre page. Le script des interactions est inclus.                                    |
+| **CSS / JavaScript**         | Consulter et copier les styles de la page ou le moteur d’interactions partagé.                                                |
+| **Site complet `.zip`**      | Publier le site multipage organisé en fichiers.                                                                               |
 
-Les contributions au code, à la documentation et à l’accessibilité sont également les bienvenues via une pull request.
+Le ZIP contient les **pages publiées**, `assets/` (styles par page, script commun, images / PDF / TXT locaux utilisés), `.nojekyll`, `robots.txt`, `404.html`, la licence des composants et un guide de publication. Les médias identiques sont réutilisés. Un `sitemap.xml` est ajouté si l’URL publique a été renseignée dans **Thème → Publication & partage**.
 
-### La page Idées & soutien
+**Le projet JSON privé et les pages en brouillon ne sont pas inclus dans le ZIP public.** Le ZIP et le HTML exporté ne permettent pas de reconstruire automatiquement le projet éditable : gardez le JSON à part. Ne placez jamais des informations secrètes dans une page ou un fichier que vous publiez.
 
-La page `communaute.html` permet de préparer une demande GitHub. Le visiteur doit ensuite **se connecter, relire et publier lui-même son issue** : aucun envoi n’est simulé. Un compte GitHub est nécessaire pour publier une issue, mais pas pour créer un site avec bloclibre.
+Les images et documents locaux sont intégrés au HTML autonome puis extraits, lorsque possible, dans le ZIP. Les **URL distantes** ne sont pas téléchargées automatiquement : elles restent distantes et dépendent de leur hébergement et de leurs droits d’utilisation. Les vidéos ne sont pas importées dans le projet.
 
-Le dépôt peut être détecté sur `github.io` ou renseigné manuellement. L’existence du dépôt et l’activation d’Issues restent à vérifier par son propriétaire.
+## Mettre le constructeur sur GitHub Pages
 
-Le soutien financier est facultatif. Il n’existe aucun paiement intégré au studio : un éventuel don est traité par la plateforme externe choisie.
+Vous gardez la main sur le dépôt et le déploiement. Aucun accès à un compte n’est requis par l’éditeur.
 
-Les destinations publiques se règlent dans **Configurer mon installation** ou dans `bloclibre.config.js`, sans recompilation. Le portfolio du créateur, l’adresse du constructeur, le dépôt des idées et le lien de don sont des champs distincts.
+1. Décompressez l’archive du constructeur.
+2. Déposez le **contenu du dossier `bloclibre/`** à la racine de votre dépôt : notamment `index.html`, `communaute.html`, `bloclibre.config.js`, `.nojekyll` et `LICENSE`. Déposer uniquement le ZIP ne suffit pas.
+3. Dans **Settings → Pages**, choisissez **Deploy from a branch**.
+4. Choisissez votre branche, par exemple **main**, et **`/ (root)`**.
+5. Ouvrez l’adresse de publication indiquée par GitHub, par exemple `https://pseudo.github.io/constructeur/`.
 
-**Ne placez aucun mot de passe, token ou clé API dans ce fichier public.**.
+Le constructeur et ses exports utilisent des liens relatifs : ils fonctionnent à la racine ou sous un chemin de dépôt. Il n’y a ni CDN, ni clé API, ni serveur applicatif à configurer.
 
-## Développement
+Un workflow **facultatif et manuel** est fourni dans `.github/workflows/pages.yml`. Pour cette autre méthode, choisissez **GitHub Actions** comme source Pages et lancez « Publier bloclibre Studio » dans Actions. Le workflow assemble puis publie uniquement les fichiers publics de l’éditeur, pas les projets du navigateur. Ne combinez pas les deux méthodes pour le même déploiement.
 
-Le projet utilise du **HTML, du CSS et du JavaScript natifs**. Les fichiers publics sont déjà générés ; les outils suivants ne sont nécessaires que pour modifier les sources ou lancer les tests.
+Pour publier **votre site créé**, décompressez plutôt **le ZIP issu du bouton Exporter le site** et déposez son contenu dans le dépôt destiné à votre site.
 
+## Sauvegarde : comprendre ce qui est local
 
-## Limites à connaître
+- Les projets sont stockés dans **IndexedDB**, sur ce navigateur et cette origine web. Aucun projet n’est transmis à GitHub ou à un service bloclibre.
+- Les dépôts à des chemins différents utilisent des clés distinctes, afin d’éviter les mélanges accidentels.
+- Un secours `localStorage` est utilisé pour les petits projets si IndexedDB ne fonctionne pas. Les gros projets ne prétendent **jamais** être sauvegardés si aucun stockage adapté n’a réussi.
+- Si le stockage est refusé ou plein, le statut signale **Session non sauvegardée**. Les projets restent manipulables en mémoire pour la session, et l’export JSON reste possible.
+- L’icône horloge ouvre les **8 dernières versions locales** : points automatiques au plus toutes les trois minutes après une modification, et points manuels. Ces versions nécessitent IndexedDB et de l’espace disponible. Restaurer est annulable dans l’historique.
+- Effacer les données du navigateur, changer de navigateur, d’appareil, d’origine ou de chemin de dépôt ne transfère pas les projets. La navigation privée peut effacer les données à sa fermeture.
+- Il ne s’agit **ni d’un cloud, ni d’un coffre chiffré**. Gardez plusieurs copies JSON hors du navigateur. Évitez de modifier le même projet dans plusieurs onglets : il n’y a pas de fusion collaborative.
 
-- **Site statique** : pas de base de données distante, d’espace membre, de boutique avec paiement ou de publication automatique depuis le studio.
-- **Contact par email** : le formulaire prépare un message dans la messagerie du visiteur ; il n’envoie pas d’email depuis un serveur.
-- **Sauvegarde locale** : vider les données du navigateur, changer d’appareil ou utiliser la navigation privée peut faire perdre l’accès aux projets locaux. Conservez vos JSON.
-- **Ressources distantes** : les images et vidéos ajoutées par URL restent dépendantes de leur hébergement et de leurs droits d’utilisation.
-- **Contenu personnalisé** : le HTML libre est filtré. L’audit intégré est une aide, pas une certification de sécurité, de référencement ou d’accessibilité.
-- **Navigateurs** : les vérifications automatisées ont été réalisées sous Chromium.
+Les polices système, icônes et illustrations de départ sont incluses sans téléchargement externe. Ajouter une image distante, lire une vidéo tierce ou suivre un lien peut naturellement contacter le service choisi. L’éditeur n’ajoute pas de suivi analytique.
 
+## Raccourcis
+
+| Action                                        | Windows / Linux     | macOS                  |
+| --------------------------------------------- | ------------------- | ---------------------- |
+| Palette de commandes                          | Ctrl K              | ⌘ K                    |
+| Télécharger le projet JSON                    | Ctrl S              | ⌘ S                    |
+| Annuler / rétablir                            | Ctrl Z / Ctrl Maj Z | ⌘ Z / ⌘ Maj Z          |
+| Exporter                                      | Ctrl Maj E          | ⌘ Maj E                |
+| Dupliquer le bloc                             | Ctrl D              | ⌘ D                    |
+| Copier / couper / coller le bloc              | Ctrl C / X / V      | ⌘ C / X / V            |
+| Copier / coller le style                      | Ctrl Maj C / V      | ⌘ Maj C / V            |
+| Blocs / Sections / Pages / Structure / Médias | Alt 1 à 5           | Alt 1 à 5              |
+| Rechercher un bloc                            | /                   | /                      |
+| Supprimer le bloc                             | Suppr               | Suppr / retour arrière |
+| Fermer une fenêtre / quitter le focus         | Échap               | Échap                  |
+
+Les raccourcis de blocs s’appliquent **hors des champs de texte**. Dans un texte, copier / coller reste celui du texte. Le presse-papiers des blocs est interne au studio.
+
+## Limites assumées
+
+- C’est un **constructeur de sites statiques**, pas un WordPress complet : pas d’utilisateurs connectés, base de données distante, commentaires, commerce avec paiement, espace privé, envoi d’email serveur ou publication automatique.
+- Le statut « Brouillon », `noindex` et le masquage dans la navigation **ne sont pas des contrôles d’accès**. Un fichier publié est public. Le ZIP exclut effectivement les brouillons, mais une page HTML téléchargée individuellement reste exportable.
+- Le HTML libre est filtré : pas de scripts, iframes arbitraires, gestionnaires d’événements ou formulaires personnalisés. Utilisez les blocs dédiés. Le CSS personnalisé ne constitue pas un environnement de code totalement isolé ; n’importez que des projets de confiance.
+- L’audit est une aide, pas une certification SEO / accessibilité. Les contrastes hérités de fonds complexes nécessitent une vérification humaine.
+- Garde-fous : 400 blocs / 10 niveaux par page, 25 pages, 150 images, 60 composants, imports JSON de 50 Mo maximum. Images de 10 Mo maximum avant traitement, PDF / TXT locaux de 8 Mo maximum. La capacité réelle dépend aussi du navigateur et de la mémoire.
+- Les photos PNG/JPEG/WebP/AVIF sont réduites à 1 800 px maximum puis converties en WebP. Les GIF restent animés ; les SVG sont conservés en vectoriel avec retrait du contenu actif et des références externes lors de l’import / de l’extraction. Vérifiez vos visuels après import.
+- Un navigateur récent est requis. Les validations ont été réalisées sous **Chromium** ; Safari et Firefox n’ont pas été exécutés dans cette livraison. L’ouverture directe en `file://` fonctionne dans l’environnement testé, mais les politiques de stockage et de presse-papiers varient : l’hébergement statique est préférable pour un usage régulier.
+- La page Idées & soutien nécessite JavaScript pour préparer les brouillons ; sans JS, elle affiche une explication, pas un formulaire inopérant.
+- Sans JavaScript, le contenu public des sites créés et les liens restent consultables ; les onglets montrent leurs contenus, les FAQ restent natives. Compte à rebours, lecteur tiers, copie et agrandissement nécessitent le script fourni.
+
+## Sources et assemblage
+
+```text
+bloclibre/
+├── index.html                  Application autonome, déjà assemblée
+├── communaute.html             Page publique Idées & soutien, déjà assemblée
+├── bloclibre.config.js          Destinations publiques optionnelles du créateur
+├── .nojekyll                   Marqueur pour l’hébergement statique
+├── README.md                   Fonctionnalités et fonctionnement
+├── DEMARRAGE.md                Parcours portfolio / hackathon
+├── COMMUNAUTE.md               Vrai nom, suggestions GitHub et soutien facultatif
+├── VALIDATION.md               Périmètre des vérifications de cette livraison
+├── LICENSE                     Licence MIT du code et des illustrations originales
+├── build.py                    Assembleur Python standard
+├── package.json                Outils de test facultatifs, pas de dépendance runtime
+├── tests/check.py              Assemblage et analyse statique sans dépendance Python
+├── tests/smoke.cjs              11 scénarios navigateur essentiels
+├── tests/community.cjs          17 groupes signatures / communauté / configuration
+├── tests/creator.cjs            5 groupes crédits Joavant / portfolio / MIT
+├── src/
+│   ├── index.template.html     Coquille française de l’éditeur
+│   ├── community.template.html / community.css / community-core.js
+│   │                           Page communauté et résolveurs partagés
+│   ├── app.css / app.js        Base de l’éditeur et opérations de blocs
+│   ├── studio-model.js         Schéma v2, types, modèles et sections
+│   ├── studio-render.js        HTML, thèmes, responsive et métadonnées
+│   ├── studio-data.js          Projets, sauvegardes, versions et ZIP natif
+│   ├── studio-ui.js            Panneaux et inspecteurs
+│   ├── studio-tools.js         Modèles, exports, commandes et audit
+│   ├── studio-actions.js       Actions, événements et initialisation
+│   ├── studio-community.js / studio-community.css
+│   │                           Signature des sites et réglages du créateur
+│   ├── studio.css             Interface Studio
+│   └── site-runtime.js / site-studio.css   Interactions et styles publics
+└── .github/workflows/pages.yml Déploiement manuel facultatif
+```
+
+Après modification des sources :
+
+```sh
+python3 build.py
+```
+
+L’assembleur injecte les modules Studio dans le noyau dans un ordre déterministe (communauté, modèle, rendu, données, interface, outils, actions et intégration), intègre les styles / scripts du site comme chaînes sûres, et reconstruit `index.html` **ainsi que `communaute.html`**. Le fichier public `bloclibre.config.js` est laissé intact. Il échoue si un marqueur attendu manque. Ne modifiez pas seulement `index.html` : ces changements seraient écrasés à la reconstruction.
+
+Serveur local **facultatif** :
+
+```sh
+python3 -m http.server 8000 --bind 0.0.0.0
+# Ouvrir http://localhost:8000
+```
+
+Tests navigateur **facultatifs**, Node 20+ et Python étant installés :
+
+```sh
+npm install
+npx playwright install chromium
+# Sous Linux, si nécessaire : npx playwright install-deps chromium
+# Laisser le serveur local ci-dessus ouvert dans un autre terminal.
+npm test
+```
+
+Les tests utilisent par défaut `http://127.0.0.1:8000`. L’adresse est configurable avec `BASE_URL`. Les dépendances de `package.json` sont uniquement des outils de développement et ne sont jamais chargées par le constructeur ou les sites exportés. Les tests communauté et créateur interceptent les destinations externes : ils ne soumettent aucune issue ni aucun paiement. Le lien de portfolio est vérifié sans charger le site tiers automatiquement.
 
 ## Licence
 
-bloclibre est distribué sous **[licence MIT](LICENSE)**.
+Code de bloclibre, icônes et illustrations vectorielles originales : **MIT**, voir `LICENSE`. La notice crédite Joavant et conserve la mention des contributeurs bloclibre. Vous pouvez utiliser, modifier et héberger l’outil, y compris commercialement, en conservant la notice de licence du logiciel lors de sa redistribution. Les exports conservent une notice technique, sans filigrane ni lien visible obligatoire.
 
-Vous pouvez utiliser, modifier et redistribuer le code, y compris commercialement, dans le respect de cette licence et en conservant les notices de licence et de copyright. Aucune obligation d’affichage visible n’est ajoutée aux sites exportés.
-
-Vos textes, photos, logos et documents restent soumis à leurs droits et licences propres.
-
----
-
-**Créé par [Joavant](https://joavant.github.io/portfolio/) — un outil libre, pensé pour laisser la place à vos idées.**
+Vos textes, photos, logos et documents vous appartiennent ou restent soumis à leurs licences propres. La licence du constructeur ne vous donne pas de droits sur des médias tiers que vous ajoutez.
