@@ -656,7 +656,7 @@ renderAboutModal = function () {
   const p = $(".about-license");
   if (p)
     p.innerHTML =
-      "bloclibre Studio 2.2.0 · Licence MIT · Icônes et illustrations originales.<br>Multipage, projets locaux et export ZIP natif.<br>Indépendant, non affilié à WordPress.";
+      "bloclibre Studio 2.2.1 · Licence MIT · Icônes et illustrations originales.<br>Multipage, projets locaux et export ZIP natif.<br>Indépendant, non affilié à WordPress.";
 };
 const coreShortcuts = renderShortcutsModal;
 renderShortcutsModal = function () {

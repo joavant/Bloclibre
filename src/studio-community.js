@@ -27,7 +27,7 @@ function creatorContext() {
 function updateStudioCreatorCredit() {
   const credit = $(".open-source-note");
   if (!credit) return;
-  const markup = `${icon("unlock")}<span>Studio 2.2.0 · MIT<br>Créé par ${BloclibreCommunity.creatorLink(creatorContext())}</span>`;
+  const markup = `${icon("unlock")}<span>Studio 2.2.1 · MIT<br>Créé par ${BloclibreCommunity.creatorLink(creatorContext())}</span>`;
   if (credit.innerHTML !== markup) credit.innerHTML = markup;
 }
 function publicCreatorScript(config = creatorPreferences) {
@@ -42,7 +42,13 @@ function communityDocument(config = creatorPreferences) {
     /<\/script/gi,
     "<\\/script",
   );
+  // Sans base explicite, srcdoc hérite de l’URL du studio : un simple
+  // #fragment rechargerait alors l’éditeur dans cette iframe isolée.
+  // Les destinations externes de cette page sont déjà des URL absolues.
   return COMMUNITY_TEMPLATE.replace(
+    /<head>/i,
+    '<head><base href="about:srcdoc">',
+  ).replace(
     /<script\b[^>]*id="bloclibre-public-config"[^>]*>\s*<\/script>/i,
     () => `<script>${inline}</script>`,
   );

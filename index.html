@@ -11878,7 +11878,7 @@ renderAboutModal = function () {
   const p = $(".about-license");
   if (p)
     p.innerHTML =
-      "bloclibre Studio 2.2.0 · Licence MIT · Icônes et illustrations originales.<br>Multipage, projets locaux et export ZIP natif.<br>Indépendant, non affilié à WordPress.";
+      "bloclibre Studio 2.2.1 · Licence MIT · Icônes et illustrations originales.<br>Multipage, projets locaux et export ZIP natif.<br>Indépendant, non affilié à WordPress.";
 };
 const coreShortcuts = renderShortcutsModal;
 renderShortcutsModal = function () {
@@ -12326,7 +12326,7 @@ function initStudio() {
   $(".template-promo").innerHTML =
     `<span class="promo-icon">${icon("sparkles")}</span><span><strong>Pas besoin de partir de zéro.</strong><small>6 modèles pour lancer votre site</small></span><span>${icon("arrowRight")}</span>`;
   $(".open-source-note").innerHTML =
-    `${icon("unlock")}Studio 2.2.0 · Open source · À vous.`;
+    `${icon("unlock")}Studio 2.2.1 · Open source · À vous.`;
   $(".workspace-location").innerHTML =
     `<button class="icon-button mobile-add" id="open-left-panel" aria-label="Ouvrir les outils">${icon("panelLeft")}</button><span class="page-tag">PAGE</span><button id="studio-current-page" class="studio-current-page" title="Gérer les pages"></button>`;
   $("#open-left-panel").onclick = () => openPanel("left");
@@ -12827,7 +12827,7 @@ function creatorContext() {
 function updateStudioCreatorCredit() {
   const credit = $(".open-source-note");
   if (!credit) return;
-  const markup = `${icon("unlock")}<span>Studio 2.2.0 · MIT<br>Créé par ${BloclibreCommunity.creatorLink(creatorContext())}</span>`;
+  const markup = `${icon("unlock")}<span>Studio 2.2.1 · MIT<br>Créé par ${BloclibreCommunity.creatorLink(creatorContext())}</span>`;
   if (credit.innerHTML !== markup) credit.innerHTML = markup;
 }
 function publicCreatorScript(config = creatorPreferences) {
@@ -12842,7 +12842,13 @@ function communityDocument(config = creatorPreferences) {
     /<\/script/gi,
     "<\\/script",
   );
+  // Sans base explicite, srcdoc hérite de l’URL du studio : un simple
+  // #fragment rechargerait alors l’éditeur dans cette iframe isolée.
+  // Les destinations externes de cette page sont déjà des URL absolues.
   return COMMUNITY_TEMPLATE.replace(
+    /<head>/i,
+    '<head><base href="about:srcdoc">',
+  ).replace(
     /<script\b[^>]*id="bloclibre-public-config"[^>]*>\s*<\/script>/i,
     () => `<script>${inline}<\/script>`,
   );
