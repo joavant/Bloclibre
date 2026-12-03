@@ -2,7 +2,7 @@
 
 **Votre site, votre code, vos règles.** Un constructeur visuel de sites statiques, en français, pensé pour un portfolio personnel, un hackathon ou le lancement d’un projet.
 
-Créé par **[Joavant](https://joavant.github.io/portfolio/)**. Son nom est cliquable dans les crédits du studio, la fenêtre À propos et la page Idées & retours. La licence reste MIT, sans attribution visible obligatoire sur les sites créés.
+Créé par **[Joavant](https://joavant.github.io/portfolio/)**.
 
 **Gratuit · Open source MIT · Sans compte · Sans abonnement · Sans backend · Aucune dépendance d’exécution**
 
@@ -10,9 +10,6 @@ Composez des pages avec des blocs, personnalisez le rendu et emportez un vrai si
 
 ## Commencer maintenant
 
-Le fichier **`index.html` à la racine contient toute l’application**, déjà assemblée : aucun `npm install`, serveur ou outil de compilation n’est nécessaire pour l’utiliser. Pour publier aussi l’espace du créateur, conservez **`communaute.html`** et **`bloclibre.config.js`** à côté. Ce dernier est un petit fichier de configuration locale optionnel, pas une bibliothèque externe.
-
-- Ouvrez `index.html` dans un navigateur récent, **ou** hébergez-le sur GitHub Pages.
 - Cliquez sur le logo / l’icône dossier pour retrouver **Mes projets**.
 - Choisissez un modèle dans **Nouveau site**, puis remplacez ses contenus d’exemple.
 - **Ctrl / Cmd + S** télécharge le projet JSON, pour garder une vraie sauvegarde.
@@ -20,7 +17,7 @@ Le fichier **`index.html` à la racine contient toute l’application**, déjà 
 
 Pour un parcours concret, consultez **[DEMARRAGE.md](DEMARRAGE.md)** : portfolio et hackathon, de la première page à la publication.
 
-> **Deux `index.html`, deux usages différents.** Celui fourni ici est le **constructeur**. Celui du ZIP créé par l’export est **votre site final**. Publiez-les dans deux dépôts ou dossiers différents si vous souhaitez conserver les deux en ligne.
+> **Deux `index.html`, deux usages différents.** Celui fourni ici est le **constructeur**. Celui du ZIP créé par l’export est **votre site final**.
 
 ## Un espace pour vos idées · Studio 2.2
 
